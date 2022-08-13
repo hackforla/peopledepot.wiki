@@ -26,7 +26,7 @@
 
    [<img src="https://user-images.githubusercontent.com/1160105/184472799-0e04514c-35f3-4526-a656-0bbfe4e27db3.png" width="500" />](https://user-images.githubusercontent.com/1160105/184472799-0e04514c-35f3-4526-a656-0bbfe4e27db3.png)
 
-1. Identify and copy associated [tables](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=1228509670)
+1. Identify and copy [associated tables](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=1228509670)
 
    [<img src="https://user-images.githubusercontent.com/1160105/184472808-3b4a5edc-b644-477d-894d-e443fffcb1f6.png" width="500" />](https://user-images.githubusercontent.com/1160105/184472808-3b4a5edc-b644-477d-894d-e443fffcb1f6.png)
 
