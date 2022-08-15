@@ -26,8 +26,12 @@
 
    1. Note any fields that exists only in the ERD
 
+   ![Examine data fields circled](https://user-images.githubusercontent.com/1160105/184559927-120f0c64-58dc-481b-ade1-34dda3078de4.png)
+
 1. Manually compare associated table with [ERD][ERD] and check off tables in the issue
 
    1. Note any tables that exist only in the ERD
+
+   ![Examine associated tables circled](https://user-images.githubusercontent.com/1160105/184559938-9ea6a467-884f-4bce-84a4-43ed56774cdc.png)
 
 [ERD]: https://lucid.app/lucidchart/ac2f3e81-00d2-4257-b1fc-266d7f0a4cbe/view?page=0_0#
