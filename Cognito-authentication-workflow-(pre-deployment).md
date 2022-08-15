@@ -1,3 +1,7 @@
+This is a temporary solution until we can deploy a dev environment for PeopleDepot.
+
+There's a few manual steps and the login is good for only an hour at a time.
+
 1. Login or register for a cognito account
 
    [<img src="https://user-images.githubusercontent.com/1160105/184449364-e3bba6e9-ced5-498f-a0e6-0c93c8a036fb.png" width="500" />](https://user-images.githubusercontent.com/1160105/184449364-e3bba6e9-ced5-498f-a0e6-0c93c8a036fb.png)
