@@ -1,4 +1,4 @@
-# Roadmap (ideas that need to go into issues)
+# Ideas that should be made into issues
 
 1. We need to create a **guide for adding new models** to the code. Step by step
 	+ make an example for seeding data into the database. This would go into the guide for adding models
