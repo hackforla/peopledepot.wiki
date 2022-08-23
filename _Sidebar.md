@@ -5,7 +5,7 @@ Usage guides
 
 Contributing Guides
  - [How to add a Create Table issue](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)
- - How to add a new model
+ - [How to add a new model](https://github.com/fyliu/peopledepot/blob/recurring_event-model/docs/how-to/add-model-and-api-endpoints.md) (temporary, since it's hosted on a fork with code examples from an issue branch)
 
 [Resources and Links](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links)
  - [API Endpoints](https://github.com/hackforla/peopledepot/wiki/API-Endpoints)
