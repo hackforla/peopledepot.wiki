@@ -1,3 +1,5 @@
+1. Create a new issue using the [Create Table form](https://github.com/hackforla/peopledepot/issues/new?assignees=&labels=feature%3A+table+creation%2Crole%3A+back+end%2Csize%3A+2pt&template=create-table-issue-form.yml&title=Create+Table%3A+%5Bname+of+table%5D)
+
 1. Identify the [table description](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=1228509670)
 
    ![Identify the description](https://user-images.githubusercontent.com/1160105/184472523-b209e0cc-c8e9-4210-904d-11d7e524c6e3.png)
