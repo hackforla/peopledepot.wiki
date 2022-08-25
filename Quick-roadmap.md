@@ -8,7 +8,7 @@
 
    [Tables to add for VRMS](https://github.com/hackforla/peopledepot/issues/25)
 
-1. **Onboarding** documentation
+1. [**Onboarding** documentation](https://github.com/hackforla/peopledepot/issues/27)
 	+ recommended tools
 	+ vscode plugins
 		* hadolint
