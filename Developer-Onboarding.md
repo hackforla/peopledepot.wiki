@@ -13,3 +13,12 @@ Currently, we need to build out the database to support the VRMS project, as des
 We need help and have guides to do the following:
 1. [Create issues to create new tables](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)
 1. [Write code to create models and API endpoints](https://github.com/fyliu/peopledepot/blob/recurring_event-model/docs/how-to/add-model-and-api-endpoints.md)
+
+## General onboarding checklist
+reference [Website team pre-work template](https://github.com/hackforla/website/issues/new?assignees=&labels=Feature%3A+Onboarding%2FContributing.md%2C+prework%2C+size%3A+1pt&template=pre-work-template--dev.md&title=Pre-work+Checklist%3A+Developer%3A+%5Breplace+brackets+with+your+name%5D)
+- onboarding meeting, getting added to hackforla
+- slack channel: #people-depot
+- google calendar invites (?)
+- self-add to team roster (?)
+- github add to write group
+- 1password (?)
