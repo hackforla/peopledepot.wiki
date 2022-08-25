@@ -3,11 +3,6 @@
 Follow these guides to get started with the project
 
 1. [How to build and run the project](https://github.com/fyliu/peopledepot/blob/recurring_event-model/docs/contributing.md).
-   1. For now, the latest code is in https://github.com/fyliu/peopledepot.git. You will need to create a git remote to that repo and checkout the recurring_event-model branch to see the current progress. The main repo should be updated with the latest code soon.
-      1. [after cloning the hackforla/peopledepot repo and cd'ing into the directory]
-      1. git remote add fang https://github.com/fyliu/peopledepot.git
-      1. git checkout fang/recurring_event-model
-      1. [continue with the .env.dev setup]
 1. [How to authenticate with Cognito and work with the API](https://github.com/hackforla/peopledepot/wiki/Cognito-authentication-workflow-(pre-deployment))
 
 
