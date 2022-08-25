@@ -4,48 +4,9 @@
 	+ make an example for seeding data into the database. This would go into the guide for adding models
 	+ documentation and examples
 
-1. We need to plan and **track the creation of tables**. I propose using meta/master issues
+1. ~~We need to plan and **track the creation of tables**. I propose using meta/master issues~~
 
-	+ Tables for VRMS
-
-		* user
-		* project
-		* recurring-event
-		* permission
-			- permission_history - for old permisisons, rather than delete
-		* check_in
-
-		* helpers
-			- permission-related
-				+ permission_type
-				+ role
-			- user-related
-				+ role
-				+ user_status_type
-				+ practice_area
-				+ user_availability
-					* day_of_week
-				+ user_check - replaces term of use consent
-					* check_type
-			- project-related
-				+ leadership_type
-				+ technology
-					* project_technology_xref
-				+ project_url
-				+ location
-				+ program_area
-					* project_program_area_xref
-					* project_program_area_status
-			- recurring_event-related
-				+ event_type
-				+ brigade
-				+ frequency
-				+ event_type
-				+ event
-					* event_history - for old events, rather than delete
-
-	+ Tables for Website
-	+ Tables for CivicTechJobs
+   [Tables to add for VRMS](https://github.com/hackforla/peopledepot/issues/25)
 
 1. **Onboarding** documentation
 	+ recommended tools
