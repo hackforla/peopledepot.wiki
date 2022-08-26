@@ -1,3 +1,5 @@
+1. Check [this issue](https://github.com/hackforla/peopledepot/issues/25) to find the next table that needs to be created.
+
 1. Create a new issue using the [Create Table form](https://github.com/hackforla/peopledepot/issues/new?assignees=&labels=feature%3A+table+creation%2Crole%3A+back+end%2Csize%3A+2pt&template=create-table-issue-form.yml&title=Create+Table%3A+%5Bname+of+table%5D)
 
 1. Identify the [table description](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=1228509670)
