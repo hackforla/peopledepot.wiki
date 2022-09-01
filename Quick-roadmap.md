@@ -1,4 +1,5 @@
 # Ideas that should be made into issues
+1. We need to discuss [CRUD](https://github.com/hackforla/peopledepot/wiki/CRUD-and-Permissions-on-People-Depot) wiki page (Bonnie made it) and how it interacts with the notes Fang has added under this section `"**Documentation** is the "frontend" of PeopleDepot.`
 
 1. We need to create a **guide for adding new models** to the code. Step by step
 	+ make an example for seeding data into the database. This would go into the guide for adding models
