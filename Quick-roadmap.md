@@ -6,8 +6,8 @@
 	+ documentation and examples
 
 1. ~~We need to plan and **track the creation of tables**. I propose using meta/master issues~~
-
-   [Tables to add for VRMS](https://github.com/hackforla/peopledepot/issues/25)
+   - [Tables to add for VRMS](https://github.com/hackforla/peopledepot/issues/25)
+   - [The spreadsheet that has all the tables and their priority for tracking](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=1228509670)
 
 1. [**Onboarding** documentation](https://github.com/hackforla/peopledepot/issues/27)
 	+ recommended tools
