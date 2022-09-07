@@ -1,5 +1,9 @@
 1. Check [this issue](https://github.com/hackforla/peopledepot/issues/25) to find the next table that needs to be created.
 
+   1. Or the [tables spreadsheet](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=1228509670) for rows that don't already have an issue created
+
+   1. Always update the spreadsheet as the single source of truth.
+
 1. Create a new issue using the [Create Table form](https://github.com/hackforla/peopledepot/issues/new?assignees=&labels=feature%3A+table+creation%2Crole%3A+back+end%2Csize%3A+2pt&template=create-table-issue-form.yml&title=Create+Table%3A+%5Bname+of+table%5D)
 
 1. Identify the [table description](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/edit#gid=1228509670)
@@ -33,6 +37,15 @@
    ![Examine data fields circled](https://user-images.githubusercontent.com/1160105/184559927-120f0c64-58dc-481b-ade1-34dda3078de4.png)
 
 1. Manually compare associated table with [ERD][ERD] and check off tables in the issue
+
+   1. You will have to **visually trace** all the lines connecting the table to another table. These are the related tables. Sometimes there's no line but there's a FK for the data field, which means it's still a relationship. Please make a note of these since it is missing a line connecting it to the other table.
+
+      1. There are 4 related tables for permission. 3 of the FK (Foreign Keys) reference the same user table.
+         ![2022-09-07 12 58 01 lucid app 22d7f662de93](https://user-images.githubusercontent.com/1160105/188991609-308775df-63aa-477d-97bf-90134daf174c.png)
+
+
+      1. See also how permission_type has 1-to-many relationships with permission and permission_history. Same for the role table. Think of the cross end as a "1", and the chicken feet end as "many".
+         ![2022-09-07 14 53 24 lucid app 5eddaf669c49](https://user-images.githubusercontent.com/1160105/188991621-dc8cad27-a570-447f-9607-2fa5d607811b.png)
 
    1. Note any tables that exist only in the ERD
 
