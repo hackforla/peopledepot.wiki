@@ -1,6 +1,6 @@
 ## Instructions
 
-- The title of the page should start with `DR:`. For example, see [DR: Use an existing add on converter called Docs to Markdown](https://github.com/hackforla/website/wiki/DR:-Use-an-existing-add-on-converter-called-Docs-to-Markdown).
+- The title of the page should start with `DR:`. For example, see [DR: Use automated API client generator to create language specific libraries](https://github.com/hackforla/peopledepot/wiki/DR:-Use-automated-API-client-generator-to-create-language-specific-libraries).
 
 ## Template
 
@@ -15,4 +15,4 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 
 ## Records
 
-- Links to DR pages. Remove this item when the first DR link is added.
+- [DR: Use automated API client generator to create language specific libraries](https://github.com/hackforla/peopledepot/wiki/DR:-Use-automated-API-client-generator-to-create-language-specific-libraries)
