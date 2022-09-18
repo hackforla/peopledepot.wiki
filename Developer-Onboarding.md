@@ -17,11 +17,13 @@ We need help and have guides to do the following:
 We have an issue to keep track of tables creation progress for VRMS
 1. [Tables to add for VRMS](https://github.com/hackforla/peopledepot/issues/25)
 
-## General onboarding checklist
-reference [Website team pre-work template](https://github.com/hackforla/website/issues/new?assignees=&labels=Feature%3A+Onboarding%2FContributing.md%2C+prework%2C+size%3A+1pt&template=pre-work-template--dev.md&title=Pre-work+Checklist%3A+Developer%3A+%5Breplace+brackets+with+your+name%5D)
-- onboarding meeting, getting added to hackforla
-- slack channel: #people-depot
-- google calendar invites (?)
-- self-add to team roster (?)
-- github add to write group
-- 1password (?)
+## Development tools
+
+1. VS Code or other code editor
+   1. Plugins (for VS Code)
+      1. Remote Development (or at least Remote - Containers) - allows Code to use the environment inside a docker container
+      1. Pylance - python language support. Supports black code formatter if it's installed
+      1. Markdown Preview Enhanced - for previewing markdown, with support for diagrams, including mermaid and plantuml
+      1. ShellCheck - lint for shell scripts
+      1. hadolint - lint for Dockerfile
+1. ModHeader browser plugin - for setting authentication header
