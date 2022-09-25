@@ -4,7 +4,8 @@ Follow these guides to get started with the project
 
 1. [How to build and run the project](https://github.com/fyliu/peopledepot/blob/initial-data-migration-36/docs/contributing.md).
 1. [How to authenticate with Cognito and work with the API](https://github.com/hackforla/peopledepot/wiki/Cognito-authentication-workflow-(pre-deployment))
-1. There's other helpful pages in the wiki, such as how to guides, and the resources page, but as much as possible, they're linked below for convenience. Please post any problems in the slack channel so we can fix/improve the pages. Or better yet, help in fixing them yourself.
+
+There's other helpful pages in the wiki, such as how to guides, and the resources page, but as much as possible, they're linked below for convenience. Please post any problems in the slack channel so we can fix/improve the pages. Or better yet, help in fixing them yourself.
 
 ## Work to be done
 
