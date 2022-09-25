@@ -19,11 +19,40 @@ We have an issue to keep track of tables creation progress for VRMS
 
 ## Development tools
 
-1. VS Code or other code editor
+For Windows, the best way is to install wsl and vscode in the order suggested [here](https://code.visualstudio.com/docs/remote/wsl). Then install git from wsl.
+
+1. [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+1. POSIX-style shell (bash is a common one)
+   1. Linux and OSX already comes with one
+   1. Windows
+      1. Install wsl or wsl2 with Ubuntu.
+      1. Alternatively, install git with git-bash shell
+1. VS Code (preferred because of the plugins below) or other code editor
    1. Plugins (for VS Code)
-      1. Remote Development (or at least Remote - Containers) - allows Code to use the environment inside a docker container
-      1. Pylance - python language support. Supports black code formatter if it's installed
+      1. Remote Development (or at least Remote - Containers) - allows Code to use the environment inside a docker container for discovering code issues. Otherwise, it will think all the django imports are missing.
+      1. Pylance - python language support. Also supports black code formatter if it's installed
       1. Markdown Preview Enhanced - for previewing markdown, with support for diagrams, including mermaid and plantuml
       1. ShellCheck - lint for shell scripts
       1. hadolint - lint for Dockerfile
+1. Docker Desktop and Docker-compose
+   1. It's best to install
 1. ModHeader browser plugin - for setting authentication header
+
+
+## Developer Resources
+
+- Python
+   1. testdriven.io
+- Django
+   1. djangoproject.com
+   1. https://docs.djangoproject.com/en/4.1/intro/tutorial01/
+- Django REST Framework
+   1. django-rest-framework.org
+   1. https://www.django-rest-framework.org/tutorial/quickstart/
+   1. https://www.django-rest-framework.org/tutorial/1-serialization/
+
+## Troubleshooting
+
+1. Windows without a development environment
+   - Install WSL or WSL2. Ubuntu is good if you don't know what to choose
+   - Instructions from VS Code on how to set up
