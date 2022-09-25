@@ -2,7 +2,7 @@
 
 Follow these guides to get started with the project
 
-1. [How to build and run the project](https://github.com/fyliu/peopledepot/blob/recurring_event-model/docs/contributing.md).
+1. [How to build and run the project](https://github.com/fyliu/peopledepot/blob/initial-data-migration-36/docs/contributing.md).
 1. [How to authenticate with Cognito and work with the API](https://github.com/hackforla/peopledepot/wiki/Cognito-authentication-workflow-(pre-deployment))
 
 
