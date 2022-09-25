@@ -7,7 +7,7 @@ Usage guides
 
 Contributing Guides
  - [How to add a Create Table issue](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)
- - [How to add a new model](https://github.com/fyliu/peopledepot/blob/recurring_event-model/docs/how-to/add-model-and-api-endpoints.md) (temporary, since it's hosted on a fork with code examples from an issue branch)
+ - [How to add a new model](https://github.com/fyliu/peopledepot/blob/initial-data-migration-36/docs/how-to/add-model-and-api-endpoints.md) (temporary, since it's hosted on a fork with code examples from an issue branch)
  - [How to add a migration for initial data](https://github.com/fyliu/peopledepot/blob/initial-data-migration-36/docs/how-to/create-initial-data-migrations.md) (temporarily hosted in a fork)
 
 [Resources and Links](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links)
