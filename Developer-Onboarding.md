@@ -4,18 +4,26 @@ Follow these guides to get started with the project
 
 1. [How to build and run the project](https://github.com/fyliu/peopledepot/blob/initial-data-migration-36/docs/contributing.md).
 1. [How to authenticate with Cognito and work with the API](https://github.com/hackforla/peopledepot/wiki/Cognito-authentication-workflow-(pre-deployment))
-
+1. There's other helpful pages in the wiki, such as how to guides, and the resources page, but as much as possible, they're linked below for convenience. Please post any problems in the slack channel so we can fix/improve the pages. Or better yet, help in fixing them yourself.
 
 ## Work to be done
 
 Currently, we need to build out the database to support the VRMS project, as described in the [temporary roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)
 
 We need help and have guides to do the following:
+
 1. [~~Create issues for creating new tables~~](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)
 1. [Write code to create models and API endpoints](https://github.com/fyliu/peopledepot/blob/recurring_event-model/docs/how-to/add-model-and-api-endpoints.md)
 
-We have an issue to keep track of tables creation progress for VRMS
-1. [Tables to add for VRMS](https://github.com/hackforla/peopledepot/issues/25)
+What issues to work on
+
+1. There are `good first issue` issues in the [Project board][project board]'s Prioritized Backlog. What makes them "easy" is they are generally tables/models/that can stand alone, without relationships to other models.
+
+1. After finishing one of those, the next issue to work on might be a table/model that relates to your first one. These usually have a single relationship. See the [ERD](https://lucid.app/lucidchart/ac2f3e81-00d2-4257-b1fc-266d7f0a4cbe/view?page=0_0#) to see which one it is. For the `language` model, it would be the `project_language_xref` model.
+
+1. Another type of model comes with initial data. These are very similar to the `good first issue` issues except for the extra data that need to be coded in. There's a guide on [how to add migration files for initial data](https://github.com/fyliu/peopledepot/blob/initial-data-migration-36/docs/how-to/create-initial-data-migrations.md) to help in doing that.
+
+1. Lastly, there's the rest of the models.
 
 ## Development tools
 
@@ -35,24 +43,19 @@ For Windows, the best way is to install wsl and vscode in the order suggested [h
       1. ShellCheck - lint for shell scripts
       1. hadolint - lint for Dockerfile
 1. Docker Desktop and Docker-compose
-   1. It's best to install
 1. ModHeader browser plugin - for setting authentication header
 
-
-## Developer Resources
+## Developer Learning Resources
 
 - Python
    1. testdriven.io
 - Django
    1. djangoproject.com
-   1. https://docs.djangoproject.com/en/4.1/intro/tutorial01/
+   1. <https://docs.djangoproject.com/en/4.1/intro/tutorial01/>
 - Django REST Framework
    1. django-rest-framework.org
-   1. https://www.django-rest-framework.org/tutorial/quickstart/
-   1. https://www.django-rest-framework.org/tutorial/1-serialization/
+   1. <https://www.django-rest-framework.org/tutorial/quickstart/>
+   1. <https://www.django-rest-framework.org/tutorial/1-serialization/>
 
-## Troubleshooting
 
-1. Windows without a development environment
-   - Install WSL or WSL2. Ubuntu is good if you don't know what to choose
-   - Instructions from VS Code on how to set up
+[project board]: https://github.com/fyliu/peopledepot/blob/initial-data-migration-36/docs/how-to/create-initial-data-migrations.md
