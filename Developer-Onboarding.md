@@ -14,7 +14,7 @@ Currently, we need to build out the database to support the VRMS project, as des
 We need help and have guides to do the following:
 
 1. [~~Create issues for creating new tables~~](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)
-1. [Write code to create models and API endpoints](https://github.com/fyliu/peopledepot/blob/recurring_event-model/docs/how-to/add-model-and-api-endpoints.md)
+1. [Write code to create models and API endpoints](https://github.com/fyliu/peopledepot/blob/initial-data-migration-36/docs/how-to/add-model-and-api-endpoints.md)
 
 What issues to work on
 
