@@ -1,10 +1,11 @@
 ## Workshop Part 2 Prerequisites:
 Attendees should have completed Workshop Part 1 or successfully completed all items on our [environment setup list](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-1#workshop-part-1). 
 
-- Additional resources (read if you want to, but not required)
 * Basic knowledge of Git (link)
 * Docker (link)
 * Django Rest Framework (link)
+
+- Additional resources (read if you want to, but not required)
 
 ## Overview
 This portion of the workshop will work through the steps for creating a PostgreSQL database table using Django, creating an API endpoint with the Django REST Framework (DRF), and writing tests using Pytest.
