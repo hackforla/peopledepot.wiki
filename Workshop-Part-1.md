@@ -1,11 +1,13 @@
 ## Workshop Part 1 Development Environment Setup
-Workshop attendees will be provided support for the initial set up of the development environment during Part I of the Workshop. This workshop is for people who have not been able to successfully complete the following environment setup:
+This workshop is for people who have not been able to successfully complete the following environment setup:
 
 - a public GitHub account with two-factor authentication (2FA) setting on 
 - Git installed on your computer
 - A text editor. [VS Code](https://code.visualstudio.com/download) is recommended, but feel free to use a text editor of your choice.
 - Docker and Docker-compose installed/downloaded from the internet
 - Basic knowledge of Python – see lessons [here](https://github.com/hackforla/data-science/wiki/Introduction-to-Programming-with-Python#lessons)
+
+We will help troubleshoot any issues setting up the development environment in order to work on Part 2 of the Workshop. Issues setting up environment happen to a lot of new developers or people switching to new computers.
 
 ## **Setting up the development environment**
 
