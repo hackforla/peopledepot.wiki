@@ -2,7 +2,10 @@
 Workshop attendees will be provided support for the initial set up of the development environment during Part I of the Workshop. You will need the following to get started:
 
 - a public GitHub account with two-factor authentication (2FA) setting on 
+- Git installed on your computer
 - A text editor. [VS Code](https://code.visualstudio.com/download) is recommended, but feel free to use a text editor of your choice.
+- Docker and Docker-compose installed/downloaded from the internet
+- Basic knowledge of Python – see lessons [here](https://github.com/hackforla/data-science/wiki/Introduction-to-Programming-with-Python#lessons)
 
 ## **Setting up the development environment**
 
