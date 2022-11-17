@@ -1,5 +1,5 @@
 ## Workshop Part 1
-Workshop attendees will be provided support for the initial set up of the development environment during Part I of the Workshop. You will need the following to get started:
+Workshop attendees will be provided support for the initial set up of the development environment during Part I of the Workshop. This workshop is for people who have not been able to successfully complete the following environment setup:
 
 - a public GitHub account with two-factor authentication (2FA) setting on 
 - Git installed on your computer
