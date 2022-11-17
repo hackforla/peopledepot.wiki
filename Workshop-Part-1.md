@@ -95,7 +95,7 @@ upstream        https://github.com/hackforla/peopledepot.git (push)
 ```
 
 ### **1.5 Dev setup (5): Set up Docker**
-Install or make sure [docker][docker-install] and [docker-compose][docker-compose-install] are installed on your computer
+Install or make sure [docker][[docker-install](https://docs.docker.com/get-docker/)] and [docker-compose][[docker-compose-install](https://docs.docker.com/compose/install/)] are installed on your computer
 ```bash
     docker -v
     docker-compose -v
@@ -106,3 +106,46 @@ The recommended installation method for your operating system can be found [here
 More on using Docker and the concepts of containerization:
 
 * [Get started with Docker](https://docs.docker.com/get-started/)
+
+### **1.6 Dev setup (6): Build and run the project locally with the script**
+
+**IMPORTANT:** Please make sure the `Docker Desktop` application is **running on your computer** before you run the bash commands below. Running `docker container ls` should list the peopledepot-web `image`, e.g.:
+   <img width="1698" alt="docker_ls_screenshot" src="https://user-images.githubusercontent.com/52610573/202492098-dd030a3b-12e5-4ccd-9d3e-65c13adaf953.png">
+
+1. Create an .env.dev file from .env.dev-sample
+
+    ```bash
+    cp .env.dev-sample .env.dev
+    ```
+
+2. Build and run the project via the script
+
+    ```bash
+    ./scripts/buildrun.sh
+    ```
+
+2. Create a super user for logging into the web admin interface
+
+    ```bash
+    docker-compose exec web python manage.py createsuperuser
+    ```
+
+3. Browse to the web admin interface at `http://localhost:8000/admin/` and confirm the admin site is running. Use the credentials you created in Step 2 (above) to log in.
+
+#### **1.6.a Stopping Docker**
+
+To stop the service-container, but not destroy it (often sufficient for day-to-day work):
+
+```bash
+docker-compose stop
+```
+
+To stop and destroy the service container:
+```bash
+docker-compose down
+```
+
+Add the `-v` flag to destroy the data volumes as well:
+```bash
+docker-compose down -v
+```
