@@ -18,7 +18,7 @@ Try to set up your development environment using our instructions.  If you get s
    <details> <summary>Set up the development environment</summary>
 
    - [Setting up the development environment](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-1#setting-up-the-development-environment)
-   - 1.1[Join the Repository Team](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-1#11-dev-setup-1-join-the-repository-team)
+   - 1.1 [Join the Repository Team](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-1#11-dev-setup-1-join-the-repository-team)
    - 1.2 [Installing Git](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-1#12-dev-setup-2-installing-git)
    - 1.3 [Fork the Repository](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-1#13-dev-setup-3-fork-the-repository)
    - 1.4 [Clone a Copy on your computer](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-1#14-dev-setup-4-clone-create-a-copy-on-your-computer)
