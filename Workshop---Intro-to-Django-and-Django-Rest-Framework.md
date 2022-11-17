@@ -10,7 +10,7 @@
    - 1.5 [Set up Docker](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-1#15-dev-setup-5-set-up-docker)
 
    </details>
-- [Workshop Part 2](https://github.com/hackforla/peopledepot/wiki/_new#workshop-part-2)
+- [Workshop Part 2](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-2)
 
 
 
