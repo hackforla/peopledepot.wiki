@@ -1,4 +1,4 @@
-## Workshop Part 1
+## Workshop Part 1 Development Environment Setup
 Workshop attendees will be provided support for the initial set up of the development environment during Part I of the Workshop. This workshop is for people who have not been able to successfully complete the following environment setup:
 
 - a public GitHub account with two-factor authentication (2FA) setting on 
