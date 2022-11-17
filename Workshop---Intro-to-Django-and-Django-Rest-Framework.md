@@ -1,3 +1,7 @@
+## Workshop Overview
+**Prework**
+Try to set up your development environment using our instructions.  If you get stuck in any step, signup for our ‘Development Environment setup troubleshooting’ workshop #1
+
 ## **Workshop Table of Contents**
 - [Workshop Part 1](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-1)
    <details> <summary>Set up the development environment</summary>
