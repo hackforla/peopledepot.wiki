@@ -15,7 +15,7 @@ Try to set up your development environment using our instructions.  If you get s
 
 ## **Workshop Table of Contents**
 - [Workshop Part 1](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-1)
-   <details> <summary>Set up the development environment</summary>
+   <details> <summary>Setting up the development environment</summary>
 
    - [Setting up the development environment](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-1#setting-up-the-development-environment)
    - 1.1 [Join the Repository Team](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-1#11-dev-setup-1-join-the-repository-team)
