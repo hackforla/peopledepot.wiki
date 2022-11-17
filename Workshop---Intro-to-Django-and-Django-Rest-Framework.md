@@ -1,5 +1,16 @@
 ## Workshop Overview
-**Prework**
+Come to the PeopleDepot workshop to:
+- work with Django and the Django Rest Framework
+- create database tables using ORM
+- create API endpoints 
+- write tests with Pytest
+- use Docker
+- contribute to a project on GitHub
+- collaborate with a team
+
+**All levels are welcome!**  We have broken the workshop into two parts to accommodate all levels. See below for details.
+
+## **Prework**
 Try to set up your development environment using our instructions.  If you get stuck in any step, signup for our ‘Development Environment setup troubleshooting’ workshop #1
 
 ## **Workshop Table of Contents**
@@ -15,9 +26,3 @@ Try to set up your development environment using our instructions.  If you get s
 
    </details>
 - [Workshop Part 2](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-2)
-
-
-
-## Workshop Part 2
-**Prerequisites:**
-Attendees should have completed Workshop Part 1 or successfully completed all items on our [environment setup list](https://github.com/hackforla/peopledepot/wiki/Workshop-Part-1#workshop-part-1).
