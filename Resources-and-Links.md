@@ -16,7 +16,7 @@
 ## Stakeholders
 ### Projects that will use People Depot (read)
 - Hack for LA website hackforla.org
-## Projects that will use People Depot (read and write)
+### Projects that will use People Depot (read and write)
 - VRMS
 - Tables
 - Civic Tech Jobs
