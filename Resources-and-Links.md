@@ -13,11 +13,10 @@
 ## Other Data
 - [Google Tables onboarding data](https://tables.area120.google.com/u/0/workspace/bHKoRlcCZyubeRsnie2OgH/table/a8Fi8xyvbbq0gWnJv5p_tB) - access granted by Bonnie on a Need to know basis.  All this data will move to People Depot in the future.
 
-
-## List of projects that will use People Depot (read)
+## Stakeholders
+### Projects that will use People Depot (read)
 - Hack for LA website hackforla.org
-
-## List of projects that will use People Depot (read and write)
+## Projects that will use People Depot (read and write)
 - VRMS
 - Tables
 - Civic Tech Jobs
