@@ -16,7 +16,7 @@ We need help and have guides to do the following:
 1. [~~Create issues for creating new tables~~](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)
 1. [Write code to create models and API endpoints](https://github.com/hackforla/peopledepot/blob/main/docs/how-to/add-model-and-api-endpoints.md)
 
-What issues to work on
+What issues to work on:
 
 1. There are [`good first issue`](https://github.com/hackforla/peopledepot/projects/1?card_filter_query=label%3A%22good+first+issue%22) issues in the [Project board][project board]'s Prioritized Backlog. What makes them "easy" is they are generally tables/models/that can stand alone, without relationships to other models.
 
@@ -46,7 +46,7 @@ For Windows, the best way is to install wsl and vscode in the order suggested [h
 1. Docker Desktop and Docker-compose
 1. ModHeader browser plugin - for setting authentication header
 
-## Developer Learning Resources
+## Developer learning resources
 
 - Python
    1. testdriven.io
