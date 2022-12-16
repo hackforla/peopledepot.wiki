@@ -33,7 +33,7 @@ Use the openapi-generator to generate the **API client library** for use by any 
 
 - It makes developers too comfortable with the higher level abstraction. This approach abstracts away the REST API calls, which is good, but if beginning developers only know this easier way, they may have a harder time working with raw calls to API endpoints in the future. They will have to learn or re-learn how to do it the harder way.
 
-#### Feasibility Determination
+## Feasibility determination
 
 This solution is technically feasible and easy to implement. We're trying to decide if its impact is something we can live with, versus not doing it.
 
