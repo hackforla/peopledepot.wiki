@@ -1,1 +1,1 @@
-Welcome to the peopledepot wiki!!
+Welcome to the PeopleDepot Wiki!!
