@@ -13,8 +13,8 @@ Contributing Guides
  - [How to add a migration for initial data](https://github.com/fyliu/peopledepot/blob/development/docs/how-to/create-initial-data-migrations.md) (temporarily hosted in a fork)
 
 [Resources and Links](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links)
- - [People Depo Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields) 
+ - [Requirements for People Depot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1) - [People Depo Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields) 
  - [People Depo API Endpoints](https://github.com/hackforla/peopledepot/wiki/API-Endpoints)
  - [Other related data](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#other-data)
  - [Stakeholder's that will use People Depot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)
-- [Requirements for People Depot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)
+
