@@ -17,3 +17,4 @@ Contributing Guides
  - [People Depo API Endpoints](https://github.com/hackforla/peopledepot/wiki/API-Endpoints)
  - [Other related data](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#other-data)
  - [Stakeholder's that will use People Depot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)
+- [Requirements for People Depot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)
