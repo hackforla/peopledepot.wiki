@@ -1,5 +1,7 @@
 Click Pages above to see all documentation in alphabetic order.  The below list organizes the documentation and excludes some less critical documentation.
 
+[Home](https://github.com/hackforla/peopledepot/wiki/)
+
 [Quick Roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)
 
 [Onboarding](https://github.com/hackforla/peopledepot/wiki/Developer-Onboarding)
