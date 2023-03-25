@@ -1,6 +1,6 @@
 # Resources and Links
 
-## People Depo
+## People Depot
 
 ### Table & Fields
 - [Entity Relationship Diagram (ERD)](https://lucid.app/lucidchart/ac2f3e81-00d2-4257-b1fc-266d7f0a4cbe/view)
