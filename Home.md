@@ -18,5 +18,4 @@ Resources and Links
  - [People Depot API Endpoints](https://github.com/hackforla/peopledepot/wiki/API-Endpoints)
  - [Other related data](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#other-data)
  - [Stakeholder's that will use People Depot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)
-
-[Figma](https://www.figma.com/file/4wbRoHbXpzrTF6gsJgUpKv/People-Depot?node-id=0%3A1&t=lEfgPEwCiFZElFjg-0)
+ - [PeopleDepot @ Figma](https://www.figma.com/file/4wbRoHbXpzrTF6gsJgUpKv/People-Depot?node-id=0%3A1&t=lEfgPEwCiFZElFjg-0)
