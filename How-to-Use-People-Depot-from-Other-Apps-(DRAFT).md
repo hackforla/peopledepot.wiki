@@ -1,13 +1,9 @@
 [Terminology](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#terminology)
 
 [Functionality](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#functionality)
-
 - [User Sign Up](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#user-sign-up)
-
 - [App User Roles](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#app-user-roles)
-
 - [People Depot Admin Role](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#people-depot-admin-role)
-
 - [Example: KnowledgeBase Roles](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#example-knowledgebase-roles)
 
 [Technical](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#technical)
