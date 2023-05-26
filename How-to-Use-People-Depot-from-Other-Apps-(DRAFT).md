@@ -87,6 +87,7 @@ For every model created in PeopleDepot, Django automatically seeds separate role
 | PD |User Role, User Role Assignment|Create, View, Delete| `<app_label>`.admin|Question: Should app admins be restricted to create/view/delte only roles specific to the app|
 | KB |Article / User Assignment|view|public ||
 | KB |Article / User Assignment|create, delete|Updates are not applicable to this model|| PD |Practice Area|view|public||
+| KB |Practice Area|view| public||
 | KB |Article / Practice Area assignment|view| public||
 | KB |Article / Practice Area assignment|create, delete| kb.admin, kb.maintainer|Updates are not applicable for this model|
 
