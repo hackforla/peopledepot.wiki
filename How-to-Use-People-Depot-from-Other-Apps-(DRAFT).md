@@ -59,19 +59,27 @@ Users request a specific role to an app.  By default, roles for an app include a
 ## Django Roles and Permissions
 PeopleDepot uses Django based security with users, roles, and permissions.  Django also includes security groups are redundant for people depot needs, so only roles will be used.  
 
-## Sign Up (technical)
-See Functional - sign up.
+## Sign Up Implementation
+When signing up for an app, the user will be redirected to the People Depot sign in 
 
-## Sign in (technical)
+## Sign In Implementation
+When signing into an app, the user will be redirected to the People Depot sign in.  The app will use the token to retrieve privileges for the user and to access PeopleDepot data.
 
 
-## People Depot Roles and Permissions
+## Django / People Depot Roles and Permissions
+PeopleDepot uses Django users, roles, and permissions.  Django also includes security groups, which are redundant for people depot needs, so only roles will be used.  
+
 For every model created in PeopleDepot, Django automatically seeds separate roles that grant create, update, delete, and view privileges.  The permission names are in the format `<app label].<operation>_<model name>_privilege`.  For instance, default permissions related to practice_area include: pd.add_practice_area, pd.update_practice_area, pd.delete_practice_area, pd.view_practice_area. 
 
 ## App Specific Roles and Permissions
-- Custom permissions will be created in PeopleDepot for app specific model permission and other app specific permissions.  Example app specific permissions: kb.add_document, kb.update_document, kb.delete_document, kb.view_document, and kb.do_something_special
-- Roles for each app will be be added to PD with naming convention <app label>.<role>.  
-- APIs:
+- Custom permissions will be created in PeopleDepot for app specific model permission and other app specific permissions.  
+- Roles for each app will be be added to PD with naming convention <app label>.<role>.  Example KnowledgeBase roles: kb.admin, kb.maintainer.  KnowledgeBase does not use kb.read as read privileges to kb data is public.
+
+## Example: KnowledgeBase Roles and Permissions
+
+- PeopleDepot roles will include: kb.admin, kb.maintainer.  kb.read is not needed as all data in KnowledgeBase is public.
+- Example privileges: kb.add_article, kb.update_article, kb.delete_article, kb.view_article, and kb.do_something_special
+- Example model role privileges:
 
 | App Owner | Model | Privilege | Granted to | Notes |
 |-----------|-------|-----------|------------|-------|
@@ -83,7 +91,6 @@ For every model created in PeopleDepot, Django automatically seeds separate role
 | KB |Article / Practice Area assignment|create, delete| kb.admin, kb.maintainer|Updates are not applicable for this model|
 
 
-## Log In to HackForLA App (H4LA App) via PeopleDepot
 
 
 
