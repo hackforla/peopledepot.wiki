@@ -51,7 +51,7 @@ For every model created in PeopleDepot, Django automatically seeds separate role
 - APIs:
 
 | App Owner | Model | Privilege | Granted to | Notes |
-|-------|-----------|------------|-------|
+|-----------|-------|-----------|------------|-------|
 | PD |User|view|`<app_label>`.admin, kb.maintainer||
 | PD |User Role, User Role Assignment|Create, View, Delete| `<app_label>`.admin||
 | PD |Practice Area|view|kb.admin, kb.maintainer, kb.viewer||
