@@ -15,7 +15,10 @@
 # Terminology
 # Functionality
 ## User Sign Up
-Users sign themselves up for a generic People Depot account using either a custom built form provided by the app or a People Depot sign up form.
+Users sign themselves up for a generic People Depot account using either a custom built form provided by the app or a People Depot sign up form.  The sign in can use direct people depot credentials or single sign on (which is then linked to a people depot account).
+
+## User Sign In
+Users sign in using a generic People Depot account using either a custom built form provided by the app or a People Depot sign up form.  Sign in can use either People Depot credentials or single sign on credentials.
 
 ## People Depot Admin Role
 Users assigned the people depot app admin role will have admin privileges to all apps.
