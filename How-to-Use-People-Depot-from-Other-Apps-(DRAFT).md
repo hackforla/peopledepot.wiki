@@ -2,8 +2,8 @@
 
 [Functionality](#functionality)
 - [User Sign Up](#user-sign-up)
-- [App User Roles](#app-user-roles)
 - [People Depot Admin Role](#people-depot-admin-role)
+- [App User Roles](#app-user-roles)
 - [Example: KnowledgeBase Roles](#example-knowledgebase-roles)
 
 [Technical](#technical)
@@ -27,18 +27,18 @@ Users assigned the people depot app admin role will have admin privileges to all
 
 Users request a specific role to an app.  By default, roles for an app include admin, maintainer, or viewer, but each app can have additional roles.  Viewer role is required if you have sensitive data that should be restricted to app users. 
 
-- admin:
+- `<app_label>`.admin:
   - view all users
   - view user role assignments for all assignments (PD)
   - assign and deassign app specific roles to users (PD)
   - create, update, and delete all data that is maintained by the app (app specific and PD)
-- maintainer
-  - create, update, and delete all data that is maintained by the app (app specific and PD)
+- '<app_label>`.maintainer
+  - create, update, and delete all data that is maintained by the app (app specific and PD data used by the app)
 - viewer 
-  - view all data maintained by the app (app specific and DP)
+  - view all data maintained by the app (app specific and PD)
 
 ## Example: KnowledgeBase Roles 
-- admin:
+- kb.admin:
   - User role assignment
     - view all users (PD)
     - view user role assignments for all assignments (PD)
@@ -48,9 +48,9 @@ Users request a specific role to an app.  By default, roles for an app include a
     - create, update, and delete document records (KB)
     - associate and deassociate users, practice areas, program areas, and technologies to documents (KB / PD for LOVs)
     - create, update, and archive practice areas, program areas, and technologies (PD)
-- maintainer
+- kb.maintainer
   - App data (see admin)
-- viewer 
+- kb.viewer 
   - view all documents (KB)
   - view document associations for user, practice areas, program areas, and technologies (PD)
 
@@ -58,6 +58,12 @@ Users request a specific role to an app.  By default, roles for an app include a
 
 ## Django Roles and Permissions
 PeopleDepot uses Django based security with users, roles, and permissions.  Django also includes security groups are redundant for people depot needs, so only roles will be used.  
+
+## Sign Up (technical)
+See Functional - sign up.
+
+## Sign in (technical)
+
 
 ## People Depot Roles and Permissions
 For every model created in PeopleDepot, Django automatically seeds separate roles that grant create, update, delete, and view privileges.  The permission names are in the format `<app label].<operation>_<model name>_privilege`.  For instance, default permissions related to practice_area include: pd.add_practice_area, pd.update_practice_area, pd.delete_practice_area, pd.view_practice_area. 
