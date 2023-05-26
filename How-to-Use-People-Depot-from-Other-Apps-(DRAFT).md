@@ -53,12 +53,12 @@ For every model created in PeopleDepot, Django automatically seeds separate role
 | App Owner | Model | Privilege | Granted to | Notes |
 |-----------|-------|-----------|------------|-------|
 | PD |User|view|`<app_label>`.admin, kb.maintainer||
-| PD |User Role, User Role Assignment|Create, View, Delete| `<app_label>`.admin||
-| PD |Practice Area|view|kb.admin, kb.maintainer, kb.viewer||
+| PD |User Role, User Role Assignment|Create, View, Delete| `<app_label>`.admin|Question: Should app admins be restricted to create/view/delte only roles specific to the app|
+| KB |Article / User Assignment|view|public ||
+| KB |Article / User Assignment|create, delete|Updates are not applicable to this model|| PD |Practice Area|view|public||
+| KB |Article / Practice Area assignment|view| public||
+| KB |Article / Practice Area assignment|create, delete| kb.admin, kb.maintainer|Updates are not applicable for this model|
 
-  - User API create privilege is public, as anyone can sign up for an account
-  - User role assignment API will allow users with an admin role for any app to associate and deassociate roles from users
-  - Based on app privilege requirements for specific apps, each app specific role will be granted the PD and app specific table privileges required by that app (and any other required custom privileges).
 
 ## Log In to HackForLA App (H4LA App) via PeopleDepot
 
