@@ -1,14 +1,26 @@
 [Terminology](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#terminology)
+
 [Functionality](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#functionality)
+
 [User Sign Up](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#user-sign-up)
+
 [App User Roles](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#app-user-roles)
+
 [People Depot Admin Role](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#people-depot-admin-role)
+
 [Example: KnowledgeBase Roles](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#example-knowledgebase-roles)
+
 [Technical](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#technical)
+
+***
 [Django Roles and Permissions](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#django-roles-and-permissions)
+
 [People Depot Roles and Permissions](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#people-depot-roles-and-permissions)
+
 [App Specific Roles and Permissions](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#app-specific-roles-and-permissions)
+
 [Log In to HackForLA App (H4LA App) via PeopleDepot](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#log-in-to-hackforla-app-h4la-app-via-peopledepot)
+
 
 # Terminology
 # Functionality
