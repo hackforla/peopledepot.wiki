@@ -1,22 +1,24 @@
-[Terminology](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#terminology)
+[Terminology](#terminology)
 
-[Functionality](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#functionality)
-- [User Sign Up](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#user-sign-up)
-- [App User Roles](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#app-user-roles)
-- [People Depot Admin Role](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#people-depot-admin-role)
-- [Example: KnowledgeBase Roles](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#example-knowledgebase-roles)
+[Functionality](#functionality)
+- [User Sign Up](#user-sign-up)
+- [App User Roles](#app-user-roles)
+- [People Depot Admin Role](#people-depot-admin-role)
+- [Example: KnowledgeBase Roles](#example-knowledgebase-roles)
 
-[Technical](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#technical)
-- [Django Roles and Permissions](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#django-roles-and-permissions)
-- [People Depot Roles and Permissions](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#people-depot-roles-and-permissions)
-- [App Specific Roles and Permissions](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#app-specific-roles-and-permissions)
-- [Log In to HackForLA App (H4LA App) via PeopleDepot](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-(DRAFT)#log-in-to-hackforla-app-h4la-app-via-peopledepot)
-
+[Technical](#technical)
+- [Django Roles and Permissions](#django-roles-and-permissions)
+- [People Depot Roles and Permissions](#people-depot-roles-and-permissions)
+- [App Specific Roles and Permissions](#app-specific-roles-and-permissions)
+- [Log In to HackForLA App (H4LA App) via PeopleDepot](#log-in-to-hackforla-app-h4la-app-via-peopledepot)
 
 # Terminology
 # Functionality
 ## User Sign Up
 Users sign themselves up for a generic People Depot account using either a custom built form provided by the app or a People Depot sign up form.
+
+## People Depot Admin Role
+Users assigned the people depot app admin role will have admin privileges to all apps.
 
 ## App User Roles
 
@@ -31,9 +33,6 @@ Users request a specific role to an app.  By default, roles for an app include a
   - create, update, and delete all data that is maintained by the app (app specific and PD)
 - viewer 
   - view all data maintained by the app (app specific and DP)
-
-## People Depot Admin Role
-Users assigned the people depot app admin role will have admin privileges to all apps.
 
 ## Example: KnowledgeBase Roles 
 - admin:
