@@ -32,7 +32,7 @@ Users request a specific role to an app.  By default, roles for an app include a
   - view user role assignments for all assignments (PD)
   - assign and deassign app specific roles to users (PD)
   - create, update, and delete all data that is maintained by the app (app specific and PD)
-- '<app_label>`.maintainer
+- `<app_label>`.maintainer
   - create, update, and delete all data that is maintained by the app (app specific and PD data used by the app)
 - viewer 
   - view all data maintained by the app (app specific and PD)
