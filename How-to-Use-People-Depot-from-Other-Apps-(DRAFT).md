@@ -77,7 +77,7 @@ For every model created in PeopleDepot, Django automatically seeds separate role
 
 ## Example: KnowledgeBase Roles and Permissions
 
-- PeopleDepot roles will include: kb.admin, kb.maintainer.  kb.read is not needed as all data in KnowledgeBase is public.
+- PeopleDepot roles will include: kb.admin, kb.maintainer, kb.viewer.
 - Example privileges: kb.add_article, kb.update_article, kb.delete_article, kb.view_article, and kb.do_something_special
 - Example model role privileges:
 
@@ -91,7 +91,11 @@ For every model created in PeopleDepot, Django automatically seeds separate role
 | KB |Article / Practice Area assignment|view| public||
 | KB |Article / Practice Area assignment|create, delete| kb.admin, kb.maintainer|Updates are not applicable for this model|
 
+## Django admin security implementation for KB
+Django admin enforces the Django roles and privileges through the UI.  If the user does not have privileges to add for instance, no Add option will be displayed.
 
+## Django Rest API for KB
+Any Django Rest API created for KB will need to enforce the role and privilege security in the code for that API.
 
 
 
