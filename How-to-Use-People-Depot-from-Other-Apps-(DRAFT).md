@@ -92,7 +92,7 @@ For every model created in PeopleDepot, Django automatically seeds separate role
 | KB |Article / Practice Area assignment|create, delete| kb.admin, kb.maintainer|Updates are not applicable for this model|
 
 ## Django admin security implementation for KB
-Django admin enforces the Django roles and privileges through the UI.  If the user does not have privileges to add for instance, no Add option will be displayed.
+Django admin enforces the Django roles and privileges through the UI.  For example, if the user does not have privileges to add, no Add option will be displayed.
 
 ## Django Rest API for KB
 Any Django Rest API created for KB will need to enforce the role and privilege security in the code for that API.
