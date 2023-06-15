@@ -10,7 +10,7 @@ Onboarding
 - [Product Onboarding](https://github.com/hackforla/peopledepot/wiki/Onboarding-Product)
 
 Usage guides
- - [How to authenticate with cognito (pre-deployment)](https://github.com/hackforla/peopledepot/wiki/Cognito-authentication-workflow-(pre-deployment))
+ - [How to authenticate with cognito (pre-deployment for local development)](https://github.com/hackforla/peopledepot/wiki/Cognito-authentication-workflow-(pre-deployment))
 
 Contributing Guides
  - [How to add a Create Table issue](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)
