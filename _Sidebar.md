@@ -19,8 +19,8 @@ Contributing Guides
 
 [Resources and Links](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links)
  - [Requirements for People Depot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1) 
- - [People Depo Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields) 
- - [People Depo API Endpoints](https://github.com/hackforla/peopledepot/wiki/API-Endpoints)
+ - [People Depot Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields) 
+ - [People Depot API Endpoints](https://github.com/hackforla/peopledepot/wiki/API-Endpoints)
  - [Other related data](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#other-data)
  - [Stakeholder's that will use People Depot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)
 
