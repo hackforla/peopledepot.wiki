@@ -63,4 +63,8 @@ And here’s that same fixture as YAML:
     last_name: McCartney
 You’ll store this data in a fixtures directory inside your app.
 
-Loading data is easy: just call manage.py loaddata <fixturename>, where <fixturename> is the name of the fixture file you’ve created.
+# Methods for Loading Data
+## Manually Loading Data
+```
+python3 manage.py loaddata <filename>.json
+```, where <fixturename> is the name of the fixture file you’ve created.
