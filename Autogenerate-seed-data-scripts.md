@@ -87,8 +87,49 @@ You’ll store this data in a fixtures directory inside your app.
 # Methods for Loading Data
 ## Manually Loading Data
 - Run a script or run commands from terminal to load data.
+
+Example script:
 ```
 source scripts/set_dev.sh
 python3 manage.py loaddata <json data directory>/<filename>.json
 ```
-## 
+## Modify migration
+Method 1: Create a script migrate-and-seed.sh that calls both migrate and seeddata.  This script can only be executed once for a database.
+```
+scrips/dev-settings.sh
+python3 manage.py migrate
+python3 <seed data script path>/seeddata.py # seeddata.py includes all the loaddata statements
+```
+Method 2: Modify existing migration script to include call to seeddata.py.  This can be useful if the schema has already been implemented and you want to just run migration.
+
+For instance, let's say you add a new model books and then run makemigrations.  You can modify 0002_books.py to populate books.
+```
+... (create book model)
+python3 manage.py loaddata <path to json data file>/book.json
+```
+
+Method 3: Create a new migration script
+
+Example code:
+```
+Script name: 0003_load_books.py
+
+from django.db import migrations
+
+def loadJsonData(app, schema_editor):
+    print("Loading JSON data for books")
+    python3 manage.py loaddata <path to json data file>/book.json
+
+    
+class Migration(migrations.Migration):
+
+
+    dependencies = [
+        ("knowledgebase", "0002_books"),
+    ]
+
+    operations = [
+        migrations.RunPython(loadJsonData),
+    ]
+
+
