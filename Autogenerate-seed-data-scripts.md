@@ -88,5 +88,7 @@ You’ll store this data in a fixtures directory inside your app.
 ## Manually Loading Data
 - Run a script or run commands from terminal to load data.
 ```
+source scripts/set_dev.sh
 python3 manage.py loaddata <json data directory>/<filename>.json
 ```
+## 
