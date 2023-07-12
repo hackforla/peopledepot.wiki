@@ -135,4 +135,7 @@ class Migration(migrations.Migration):
         migrations.RunPython(loadJsonData),
     ]
 
+# Resources
+- [django 3.1 docs on initializing data](https://docs.djangoproject.com/en/3.1/howto/initial-data/)
+- [Automating Data Seed for Tests](https://rmdra08.medium.com/automate-data-seeding-in-tests-for-django-applications-67369373d6b9)
 
