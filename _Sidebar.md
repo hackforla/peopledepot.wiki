@@ -17,8 +17,10 @@ Contributing Guides
  - [How to add a new model](https://github.com/hackforla/peopledepot/blob/main/docs/how-to/add-model-and-api-endpoints.md)
  - [How to add a migration for initial data from spreadsheet](https://github.com/fyliu/peopledepot/blob/development/docs/how-to/create-initial-data-migrations.md) (temporarily hosted in a fork)
 
-Drafts
-- [Security groups and privileges](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps-DRAFT)
+Draft
+- [Security groups and privileges for dependent apps](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps)
+- [Auto generating seed data scripts from data - generic, non-people depot specific](https://github.com/hackforla/peopledepot/wiki/Autogenerate-seed-data-scripts)
+
 
 [Resources and Links](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links)
  - [Requirements for People Depot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1) 
