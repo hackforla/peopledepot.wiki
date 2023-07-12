@@ -128,7 +128,7 @@ class Migration(migrations.Migration):
 
 
     dependencies = [
-        ("knowledgebase", "0002_books"),
+        ("knowledgebase", "0006_books"),
     ]
 
     operations = [
