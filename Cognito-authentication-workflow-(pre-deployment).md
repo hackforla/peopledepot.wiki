@@ -29,7 +29,7 @@ There's a few manual steps and the login is good for only an hour at a time.
 
    [<img src="https://user-images.githubusercontent.com/1160105/184449777-36f95985-9e19-4010-ba5f-6f9eb3324c2b.png" width="500" />](https://user-images.githubusercontent.com/1160105/184449777-36f95985-9e19-4010-ba5f-6f9eb3324c2b.png)
 
-1. Explore APIs using [Swagger](https://localhost:8000/api/schema/swagger-ui)
+1. Explore APIs using [Swagger](http://localhost:8000/api/schema/swagger-ui)
 
    [<img src="https://user-images.githubusercontent.com/1160105/184449905-43a95335-20b8-4bf4-8a1b-10b95b7c48be.png" width="500" />](https://user-images.githubusercontent.com/1160105/184449905-43a95335-20b8-4bf4-8a1b-10b95b7c48be.png)
 
