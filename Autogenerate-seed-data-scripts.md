@@ -1,5 +1,3 @@
-These instructions are based on [django 3.1 docs on initializing data](https://docs.djangoproject.com/en/3.1/howto/initial-data/).  The article describes how to autogenerate json from data, save it in a fixtures folder, use the fixture when running tests, and use the dumpdata command to populate data when migrating data.  The article does not clearly separate these three topics, but the information is there.
-
 # Setup
 These are general steps.  Your application may have more specific steps.  The steps presume you have set up the development environment for the app.
 
