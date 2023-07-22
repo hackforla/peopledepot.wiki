@@ -36,9 +36,9 @@ Examples:
 ```
 python3 manage.py dumpdata knowledgebase.gdocs > fixtures/knowledgebase-gdocs.json
 python3 manage.py dumpdata auth > auth.json
-python3 manage.py dumpdata > alldata.json # note: this will also include log data which you should manually delete
+python3 manage.py dumpdata > alldata.json 
 ```
-Here's an example for what a simple Person model might look like in JSON:
+Here's an example for what data for people model might look like in JSON:
 
 ```
 [
@@ -64,23 +64,12 @@ Here's an example for what a simple Person model might look like in JSON:
 ## Autogenerate Security Groups and Permissions (Authentication and Authorization) JSON
 `python3 manage.py dumpdata auth > auth.json`
 
+Remove unneeded data.
 
 ## Edit JSON file
-- **Format document**: Use your editor's autoformat for better readability.
-- **REMOVE NON-JSON**: The JSON file may have output that is generated before the JSON data.
-And here’s that same fixture as YAML:
-
-- model: myapp.person
-  pk: 1
-  fields:
-    first_name: John
-    last_name: Snow
-- model: myapp.person
-  pk: 2
-  fields:
-    first_name: Paul
-    last_name: McCartney
-You’ll store this data in a fixtures directory inside your app.
+- Format document**: Use your editor's autoformat for better readability.
+- Remove extraneous non-json**: The JSON file may have output that is generated before the JSON data.
+- Remove data for models if you don't want the data to be included.
 
 # Methods for Loading Data
 ## Manually Loading Data
