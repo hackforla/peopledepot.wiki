@@ -98,7 +98,7 @@ For instance, let's say you add a new model books and then run makemigrations.  
 python3 manage.py loaddata <path to json data file>/book.json
 ```
 
-Method 3: Create a new sequenced load script
+Method 3: Create a new sequenced load script.  The script name should start with a sequence that comes after the last script. For example,if the last script is 0007_people.py and you want a script to load books data, you could call the script 0008_load_books.py.
 
 Example code:
 ```
