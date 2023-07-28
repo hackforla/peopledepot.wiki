@@ -1,8 +1,12 @@
-# Data Sharing
-KB will maintain a local copy of the data.  PD data for shared data tables must be populated before Knowledgebase data is seeded.  The install script f  The APIs can be coded into an application or data in the data tables from People Depot can 
 # Functionality
+
+## Data Sharing
+KB will replicate a local copy of the shared PD data.  KB maintainers will use the Django Admin UI to make changes to non-shared data.  Another option is to create an app that uses the KB API when access to the data is required.  The replication option was selected because Django Admin cannot use APIs to access data.  
+
+The replicated data will be read only from the KB Django Admin UI.  Using web hooks, any shared data changes in PD will replicate to PD.
+
 ## User Sign Up
-Users sign themselves up for a People Depot account using either a People Depot sign up form or an app specific form which creates an account in People Depot.  The sign up can connect to single sign on or to People Depot.  Note People Depot does not currently include requirements - this is TBD based on meeting with Bonnie.
+Users signing themselves up through PD will first use PD single sign up.  Information provided during sign up will populate the PD users table which is then replicated to PD.  During the sign up, the user will be prompted for level of access they require - admin, maintainer, or view.  This will generate a request in 
 
 ## User Sign In
 Users sign in using either a People Depot sign up form or an app specific form which creates an account in People Depot.  The sign up can connect to single sign on or to People Depot.  Note People Depot does not currently include requirements - this is TBD based on meeting with Bonnie.
