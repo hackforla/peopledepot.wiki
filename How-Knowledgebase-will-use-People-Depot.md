@@ -1,18 +1,5 @@
-[Terminology](#terminology)
-
-[Functionality](#functionality)
-- [User Sign Up](#user-sign-up)
-- [People Depot Admin Role](#people-depot-admin-role)
-- [App User Roles](#app-user-roles)
-- [Example: KnowledgeBase Roles](#example-knowledgebase-roles)
-
-[Technical](#technical)
-- [Django Roles and Permissions](#django-roles-and-permissions)
-- [People Depot Roles and Permissions](#people-depot-roles-and-permissions)
-- [App Specific Roles and Permissions](#app-specific-roles-and-permissions)
-- [Log In to HackForLA App (H4LA App) via PeopleDepot](#log-in-to-hackforla-app-h4la-app-via-peopledepot)
-
-# Terminology
+# Data Sharing
+KB will maintain a local copy of the data.  PD data for shared data tables must be populated before Knowledgebase data is seeded.  The install script f  The APIs can be coded into an application or data in the data tables from People Depot can 
 # Functionality
 ## User Sign Up
 Users sign themselves up for a People Depot account using either a People Depot sign up form or an app specific form which creates an account in People Depot.  The sign up can connect to single sign on or to People Depot.  Note People Depot does not currently include requirements - this is TBD based on meeting with Bonnie.
