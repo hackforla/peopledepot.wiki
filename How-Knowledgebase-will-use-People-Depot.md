@@ -6,29 +6,11 @@ KB will replicate a local copy of the shared PD data.  KB maintainers will use t
 The replicated data will be read only from the KB Django Admin UI.  Using web hooks, any shared data changes in PD will replicate to PD.
 
 ## User Sign Up
-Users signing themselves up through PD will first use PD single sign up.  Information provided during sign up will populate the PD users table which is then replicated to PD.  During the sign up, the user will be prompted for level of access they require - admin, maintainer, or view.  This will generate a request in 
+Users signing themselves up through KB will first sign up through SSO.  Information provided during sign up will populate the PD users table which is then replicated to PD.  During the sign up, the user will be prompted for level of access they require - admin, maintainer, or view.  This will generate a request in PD and will be approved by a PD or KB administrator.
 
 ## User Sign In
-Users sign in using either a People Depot sign up form or an app specific form which creates an account in People Depot.  The sign up can connect to single sign on or to People Depot.  Note People Depot does not currently include requirements - this is TBD based on meeting with Bonnie.
+After a user has signed up and admin, maintain, or view access granted, a user can sign into KB.  Users signing into KB will sign in using SSO.  The user will be able to view, update, create, and delete KB document metadata stored in a KB data table.  The document record can be associated with PD data including users, practice areas, program areas, technologies, and tools.
 
-## People Depot Admin Role
-Users assigned the people depot app admin role will have admin privileges to all apps.
-
-## App User Roles
-
-Users request a specific role to an app.  By default, roles for an app include admin, maintainer, or viewer, but each app can have additional roles.  Viewer role is required if you have sensitive data that should be restricted to app users. 
-
-- `<app_label>`.admin:
-  - view all users
-  - view user role assignments for all assignments (PD)
-  - assign and deassign app specific roles to users (PD)
-  - create, update, and delete all data that is maintained by the app (app specific and PD)
-- `<app_label>`.maintainer
-  - create, update, and delete all data that is maintained by the app (app specific and PD data used by the app)
-- viewer 
-  - view all data maintained by the app (app specific and PD)
-
-## Example: KnowledgeBase Roles 
 - kb.admin:
   - User role assignment
     - view all users (PD)
@@ -45,10 +27,11 @@ Users request a specific role to an app.  By default, roles for an app include a
   - view all documents (KB)
   - view document associations for user, practice areas, program areas, and technologies (PD)
 
+
 # Technical
 
-## Django Roles and Permissions
-PeopleDepot uses Django based security with users, roles, and permissions.  Django also includes security groups are redundant for people depot needs, so only roles will be used.  
+## Django Groups and Permissions
+PeopleDepot uses Django based security with users, groups, and permissions.  A Django group can be thought of as a role or access level.  Django also has roles, which are very similar to groups, but are not provided by default.
 
 ## Sign Up Implementation
 When signing up for an app, the user will be redirected to the People Depot sign in 
