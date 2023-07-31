@@ -1,3 +1,22 @@
+# Acronyms
+- Knowledgebase - KB
+- People Depot - PD
+- Meta data records - MDR
+
+# Overview
+The KB system maintains meta data about MDR, including associations with PD and KB specific data.  The KB data includes
+- Users (authors)
+- Practice Area
+- Program Area
+TBD if this is PD data:
+- Technologies
+- Tools
+
+KB also maintains a list of phases that can be assigned to a meta document record (MDR).
+
+
+
+
 # Functionality
 
 ## Data Sharing
