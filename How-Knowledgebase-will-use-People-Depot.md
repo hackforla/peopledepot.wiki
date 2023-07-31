@@ -36,6 +36,19 @@ After a user has signed up and admin, maintain, or view access granted, a user c
 
 # Technical
 
+## GitHub Issues for PD
+- New table: user role requests.
+  - Table
+    - foreign key to user and role. 
+    - reason
+    - status (pending, approved, rejected)
+    - response
+  - UI: user screen should show user role requests for the selected user
+- Populate user role if role request is approved
+- Log of data changes for Practice Area, Program Area, Users, Roles, Permissions, User Roles and Tools.
+- Web hook to. notify subscribers of changes
+- Prevent hard delete of Practice Area, Program Area, User, and Tools.
+
 ## Data Replication
 Using Django web hooks, shared PD data will be replicated to the KB database.  Except for KB related role assignments, data will be read only to admins.  KB users will be able to maintain or view data using the Django admin screen.
 
