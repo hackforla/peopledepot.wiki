@@ -4,25 +4,11 @@
 - Meta document records - MDR
 
 # Overview
-The KB system maintains meta data about documents in MDRs and associations of the MDR with PD and KB specific data.  The KB data includes
-- Users (authors)
-- Practice Area
-- Program Area
-TBD if this is PD data:
-- Technologies
-- Tools
+The KB system maintains meta data about documents in MDRs.  There are two ways KB uses PD data.
 
-KB also maintains a list of phases that can be assigned to a meta document record (MDR).
-
-
-
+User and security is set up in PD.  A KB MDR can be associated with users, practice areas, program areas, and tools, all maintained by PD.
 
 # Functionality
-
-## Data Sharing
-KB will replicate a local copy of the shared PD data.  KB maintainers will use the Django Admin UI to make changes to non-shared data.  Another option is to create an app that uses the KB API when access to the data is required.  The replication option was selected because Django Admin cannot use APIs to access data.  
-
-The replicated data will be read only from the KB Django Admin UI.  Using web hooks, any shared data changes in PD will replicate to PD.
 
 ## User Sign Up
 Users signing themselves up through KB will first sign up through SSO.  Information provided during sign up will populate the PD users table which is then replicated to PD.  During the sign up, the user will be prompted for level of access they require - admin, maintainer, or view.  This will generate a request in PD and will be approved by a PD or KB administrator.
@@ -33,6 +19,7 @@ After a user has signed up and admin, maintain, or view access granted, a user c
 - kb.admin:
   - User role assignment
     - view all users (PD)
+    - view all practice areas, program 
     - view user role assignments for all assignments (PD)
     - assign and deassign Knowledgebase roles to users (PD)
   - App data
@@ -43,34 +30,30 @@ After a user has signed up and admin, maintain, or view access granted, a user c
 - kb.maintainer
   - App data (see admin)
 - kb.viewer 
-  - view all documents (KB)
-  - view document associations for user, practice areas, program areas, and technologies (PD)
+  - view all MDRs (KB)
+  - view document associations for user, practice areas, program areas, and tools (KB /PD)
 
 
 # Technical
 
-## Django Groups and Permissions
-PeopleDepot uses Django based security with users, groups, and permissions.  A Django group can be thought of as a role or access level.  Django also has roles, which are very similar to groups, but are not provided by default.
+## Data Replication
+Using Django web hooks, shared PD data will be replicated to the KB database.  Except for KB related role assignments, data will be read only to admins.  KB users will be able to maintain or view data using the Django admin screen.
+
+NOTE: Another option is to create an app that uses the KB API when access to the data is required.  The replication option was selected because Django Admin cannot use APIs to access data.  
+
+## Django Roles and Permissions
+KB uses Django based security with users, roless, and permissions.  
 
 ## Sign Up Implementation
-When signing up for an app, the user will be redirected to the People Depot sign in 
+When signing up for an app, the user will be redirected to the SSO for PD.
 
 ## Sign In Implementation
-When signing into an app, the user will be redirected to the People Depot sign in.  The app will use the token to retrieve privileges for the user and to access PeopleDepot data.
+When signing into an app, the user will be redirected to the SSO for PD.  The app will use the token to retrieve privileges for the user and to access replicated PDP data.
 
-
-## Django / People Depot Roles and Permissions
-PeopleDepot uses Django users, roles, and permissions.  Django also includes security groups, which are redundant for people depot needs, so only roles will be used.  
-
-For every model created in PeopleDepot, Django automatically seeds separate roles that grant create, update, delete, and view privileges.  The permission names are in the format `<app label].<operation>_<model name>_privilege`.  For instance, default permissions related to practice_area include: pd.add_practice_area, pd.update_practice_area, pd.delete_practice_area, pd.view_practice_area. 
-
-## App Specific Roles and Permissions
-- Custom permissions will be created in PeopleDepot for app specific model permission and other app specific permissions.  
-- Roles for each app will be be added to PD with naming convention <app label>.<role>.  Example KnowledgeBase roles: kb.admin, kb.maintainer.  KnowledgeBase does not use kb.read as read privileges to kb data is public.
 
 ## Example: KnowledgeBase Roles and Permissions
 
-- PeopleDepot roles will include: kb.admin, kb.maintainer, kb.viewer.
+- People Depot roles will include: kb.admin, kb.maintainer, kb.viewer.
 - Example privileges: kb.add_article, kb.update_article, kb.delete_article, kb.view_article, and kb.do_something_special
 - Example model role privileges:
 
