@@ -14,7 +14,7 @@ User and security is set up in PD.  A KB MDR can be associated with users, pract
 Users signing themselves up through KB will first sign up through SSO.  Information provided during sign up will populate the PD users table which is then replicated to PD.  During the sign up, the user will be prompted for level of access they require - admin, maintainer, or view.  This will generate a request in PD and will be approved by a PD or KB administrator.
 
 ## User Sign In
-After a user has signed up and admin, maintain, or view access granted, a user can sign into KB.  Users signing into KB will sign in using SSO.  The user will be able to view, update, create, and delete KB document metadata stored in a KB data table.  The document record can be associated with PD data including users, practice areas, program areas, technologies, and tools.
+After a user has signed up and admin, maintain, or view access granted, a user can sign into KB.  Users signing into KB will sign in using SSO.  The user will be able to view, update, create, and delete MDRs.  A MDR can be associated with PD data including users, practice areas, program areas, technologies, and tools.
 
 - kb.admin:
   - User role assignment
@@ -24,14 +24,14 @@ After a user has signed up and admin, maintain, or view access granted, a user c
     - assign and deassign Knowledgebase roles to users (PD)
   - App data
     - view all users
-    - create, update, and delete document records (KB)
-    - associate and deassociate users, practice areas, program areas, and technologies to documents (KB / PD for LOVs)
+    - create, update, and delete MDRS (KB)
+    - associate and deassociate users, practice areas, program areas, and technologies to MDRs (KB / PD for LOVs)
     - create, update, and archive practice areas, program areas, and technologies (PD)
 - kb.maintainer
   - App data (see admin)
 - kb.viewer 
   - view all MDRs (KB)
-  - view document associations for user, practice areas, program areas, and tools (KB /PD)
+  - view MDR Associations for user, practice areas, program areas, and tools (KB /PD)
 
 
 # Technical
