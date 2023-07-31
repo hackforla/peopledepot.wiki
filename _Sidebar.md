@@ -18,7 +18,7 @@ Contributing Guides
  - [How to add a migration for initial data from spreadsheet](https://github.com/fyliu/peopledepot/blob/development/docs/how-to/create-initial-data-migrations.md) (temporarily hosted in a fork)
 
 Draft
-- [Security groups and privileges for dependent apps](https://github.com/hackforla/peopledepot/wiki/How-to-Use-People-Depot-from-Other-Apps)
+- [How-Knowledgebase-will-use-People-Depot](https://github.com/hackforla/peopledepot/wiki/How-Knowledgebase-will-use-People-Depot)
 - [Auto generating seed data scripts from data - generic, non-people depot specific](https://github.com/hackforla/peopledepot/wiki/Autogenerate-seed-data-scripts)
 
 
