@@ -4,9 +4,9 @@
 - Meta document records - MDR
 
 # Overview
-The KB system maintains meta data about documents in MDRs.  There are two ways KB uses PD data.
-
-User and security is set up in PD.  A KB MDR can be associated with users, practice areas, program areas, and tools, all maintained by PD.
+The KB system maintains meta data about documents in MDRs.  There are two ways KB uses PD data:
+   - User and security is set up in PD.  
+   - A KB MDR can be associated with users, practice areas, program areas, and tools, all maintained by PD.
 
 # Functionality
 
