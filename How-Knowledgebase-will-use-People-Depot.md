@@ -11,7 +11,7 @@ The KB system maintains meta data about documents in MDRs.  There are two ways K
 # Functionality
 
 ## User Sign Up
-Users signing themselves up through KB will first sign up through SSO.  Information provided during sign up will populate the PD users table which is then replicated to PD.  During the sign up, the user will be prompted for level of access they require - admin, maintainer, or view.  This will generate a request in PD and will be approved by a PD or KB administrator.
+Users signing themselves up through KB will first sign up through SSO.  Information provided during sign up will populate the PD users table using an API which is then replicated to PD.  During the sign up, the user will be prompted for level of access they require - admin, maintainer, or view.  This will generate a request in PD and will be approved by a PD or KB administrator.  Once the request is approved, the user will be assigned the appropriate role.  KB will replicate the role assignment through PD APIs.
 
 ## User Sign In
 After a user has signed up and admin, maintain, or view access granted, a user can sign into KB.  Users signing into KB will sign in using SSO.  The user will be able to view, update, create, and delete MDRs.  A MDR can be associated with PD data including users, practice areas, program areas, technologies, and tools.
@@ -33,6 +33,8 @@ After a user has signed up and admin, maintain, or view access granted, a user c
   - view all MDRs (KB)
   - view MDR Associations for user, practice areas, program areas, and tools (KB /PD)
 
+## Change Password
+Users can change password in the KB app which will change the password in PD.  Password will not be stored in PD.
 
 # Technical
 
@@ -50,12 +52,12 @@ After a user has signed up and admin, maintain, or view access granted, a user c
 - Prevent hard delete of Practice Area, Program Area, User, and Tools.
 
 ## Data Replication
-Using Django web hooks, shared PD data will be replicated to the KB database.  Except for KB related role assignments, data will be read only to admins.  KB users will be able to maintain or view data using the Django admin screen.
+Using Django web hooks, shared PD data will be replicated to the KB database.  Replicated data will be read only.  KB users will be able to maintain or view non-PD data using the Django admin screen.
 
 NOTE: Another option is to create an app that uses the KB API when access to the data is required.  The replication option was selected because Django Admin cannot use APIs to access data.  
 
 ## Django Roles and Permissions
-KB uses Django based security with users, roless, and permissions.  
+KB uses Django Admin to enforce security.  The security is based on users, roles, and permissions.  
 
 ## Sign Up Implementation
 When signing up for an app, the user will be redirected to the SSO for PD.
