@@ -18,7 +18,6 @@ Contributing Guides
 Draft
 
 - [How-Knowledgebase-will-use-People-Depot](https://github.com/hackforla/peopledepot/wiki/How-Knowledgebase-will-use-People-Depot)
-- [Auto generating seed data scripts from data - generic, non-people depot specific](https://github.com/hackforla/peopledepot/wiki/Autogenerate-seed-data-scripts)
 
 Resources and Links
  - [Requirements for People Depot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)
