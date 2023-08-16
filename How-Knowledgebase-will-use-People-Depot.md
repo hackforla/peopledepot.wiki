@@ -27,25 +27,16 @@ A MDR can be associated with PD data including users, practice areas, program ar
 | User role assignment | View author related info for all users (PD) | X | X | |
 || View, approve, and disapprove requests for KB role | (PD) |||
 || Assign and de-assign KB roles | X |||
-| App Data || View all practice areas, program areas and tools (PD) | X | X | X |
-||
-
-- kb.admin:
-  - User role assignment
-    - view all users (PD)
-    - view all practice areas, program 
-    - view user role assignments for all assignments (PD)
-    - assign and deassign Knowledgebase roles to users (PD)
-  - App data
-    - view all users
-    - create, update, and delete MDRS (KB)
-    - associate and deassociate users, practice areas, program areas, and technologies to MDRs (KB / PD for LOVs)
-    - create, update, and archive practice areas, program areas, and technologies (PD)
-- kb.maintainer
-  - App data (see admin)
-- kb.viewer 
-  - view all MDRs (KB)
-  - view MDR Associations for user, practice areas, program areas, and tools and data for the associations (KB /PD)
+| App Data | | View author related info for all users (PD) | X | X | |
+|| View all practice areas, program areas and tools (PD) | X | X | X |
+|| Create, update, and archive MDRs (PD) | X | X | X |
+|| Associate and deassociate users, practice areas, program areas, and technologies (KB, PD) | X | X ||
+|| Create, update, and archive tools and phases | X | X | X |
+|| View MDRs and associations for the MDRs (KB, PD) | X | X | X |
+|| View | View MDR and details of associations for the MDRs (KB, PD) |  X | X | X |
+|| View author info of users associated with an MDR (PD) | X | X | X |
+|| View practice areas, program areas, and technologies (PD) | X | X | X |
+|| View phases and tools | X | X | X |
 
 ## Change Password
 Users can change password in the KB app which will change the password in PD.  Password will not be stored in PD.
