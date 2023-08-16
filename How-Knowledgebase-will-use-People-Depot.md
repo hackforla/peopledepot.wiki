@@ -25,15 +25,15 @@ A MDR can be associated with PD data including users, practice areas, program ar
 | Category | Privilege | Admin | Maintainer | Viewer |
 |-----|-----|----|-----|-----|
 | User role assignment | View author related info for all users (PD) | X | X | |
-|| View, approve, and disapprove requests for KB role | (PD) |||
-|| Assign and de-assign KB roles | X |||
-| App Data | | View author related info for all users (PD) | X | X | |
+|| View, approve, and disapprove requests for KB role (PD) | X | | |
+|| Assign and de-assign KB roles (PD) | X |||
+| Update App Data| View author related info for all users (PD) | X | X | |
 || View all practice areas, program areas and tools (PD) | X | X | X |
 || Create, update, and archive MDRs (PD) | X | X | X |
-|| Associate and deassociate users, practice areas, program areas, and technologies (KB, PD) | X | X ||
-|| Create, update, and archive tools and phases | X | X | X |
+|| Associate and de-associate users, practice areas, program areas, and technologies (KB, PD) | X | X ||
+|| Create, update, and archive tools and phases (PD) | X | X | X |
 || View MDRs and associations for the MDRs (KB, PD) | X | X | X |
-|| View | View MDR and details of associations for the MDRs (KB, PD) |  X | X | X |
+| View App Data | View MDR and details of associations for the MDRs (KB, PD) |  X | X | X |
 || View author info of users associated with an MDR (PD) | X | X | X |
 || View practice areas, program areas, and technologies (PD) | X | X | X |
 || View phases and tools | X | X | X |
