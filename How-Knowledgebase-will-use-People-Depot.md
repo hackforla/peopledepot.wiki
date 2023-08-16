@@ -11,10 +11,24 @@ The KB system maintains meta data about documents in MDRs.  There are two ways K
 # Functionality
 
 ## User Sign Up
-Users signing themselves up through KB will first sign up through SSO.  Information provided during sign up will populate the PD users table using an API which is then replicated to PD.  During the sign up, the user will be prompted for level of access they require - admin, maintainer, or view.  This will generate a request in PD and will be approved by a PD or KB administrator.  Once the request is approved, the user will be assigned the appropriate role.  KB will replicate the role assignment through PD APIs.
+When accessing the KB system, users can choose to sign up, sign in. or get view only access to PD data.  
 
-## User Sign In
-After a user has signed up and admin, maintain, or view access granted, a user can sign into KB.  Users signing into KB will sign in using SSO.  The user will be able to view, update, create, and delete MDRs.  A MDR can be associated with PD data including users, practice areas, program areas, technologies, and tools.
+Users signing themselves up through KB will first sign up through SSO.  Information provided during sign up will populate both the KB and PD users table.  During the sign up, the user will be prompted for level of access if they require admin or maintainer privileges.  The user can select one of
+
+If the select an option, this will generate a request in PD and will be approved by a PD or KB administrator.  Once the request is approved, the user will be assigned the appropriate role which is then replicated to KB.
+
+## User Sign In 
+
+Users with admin role will be able to assign KB privileges to users and approve requests for KB privileges.
+A MDR can be associated with PD data including users, practice areas, program areas, technologies, and tools.
+
+| Category | Privilege | Admin | Maintainer | Viewer |
+|-----|-----|----|-----|-----|
+| User role assignment | View author related info for all users (PD) | X | X | |
+|| View, approve, and disapprove requests for KB role | (PD) |||
+|| Assign and de-assign KB roles | X |||
+| App Data || View all practice areas, program areas and tools (PD) | X | X | X |
+||
 
 - kb.admin:
   - User role assignment
@@ -31,7 +45,7 @@ After a user has signed up and admin, maintain, or view access granted, a user c
   - App data (see admin)
 - kb.viewer 
   - view all MDRs (KB)
-  - view MDR Associations for user, practice areas, program areas, and tools (KB /PD)
+  - view MDR Associations for user, practice areas, program areas, and tools and data for the associations (KB /PD)
 
 ## Change Password
 Users can change password in the KB app which will change the password in PD.  Password will not be stored in PD.
