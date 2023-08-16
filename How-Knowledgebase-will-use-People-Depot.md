@@ -19,8 +19,20 @@ If the select an option, this will generate a request in PD and will be approved
 
 ## User Sign In 
 
-Users with admin role will be able to assign KB privileges to users and approve requests for KB privileges.
-A MDR can be associated with PD data including users, practice areas, program areas, technologies, and tools.
+User sign in will be through SSO.  Any KB roles associated with the user will be gathered.
+
+## Privileges
+Anonymous users or users with no KB role will be able to view all data used by PD except user information.  Viewers will be restricted to seeing author info for users assigned as an author to a PDR.
+
+Users with Maintainer role will be able to
+- view all data as above, 
+- create, update, and archive/delete MDRs and associations to the MDRs.  
+- view author info for all users
+- create, update, and archive/delete technologies and phases
+
+Admin will be able to do all above as well as maintain requests and roles for users.
+
+The above is detailed in the below table.
 
 | Category | Privilege | Admin | Maintainer | Viewer |
 |-----|-----|----|-----|-----|
@@ -43,19 +55,6 @@ Users can change password in the KB app which will change the password in PD.  P
 
 # Technical
 
-## GitHub Issues for PD
-- New table: user role requests.
-  - Table
-    - foreign key to user and role. 
-    - reason
-    - status (pending, approved, rejected)
-    - response
-  - UI: user screen should show user role requests for the selected user
-- Populate user role if role request is approved
-- Log of data changes for Practice Area, Program Area, Users, Roles, Permissions, User Roles and Tools.
-- Web hook to. notify subscribers of changes
-- Prevent hard delete of Practice Area, Program Area, User, and Tools.
-
 ## Data Replication
 Using Django web hooks, shared PD data will be replicated to the KB database.  Replicated data will be read only.  KB users will be able to maintain or view non-PD data using the Django admin screen.
 
@@ -68,16 +67,16 @@ KB uses Django Admin to enforce security.  The security is based on users, roles
 When signing up for an app, the user will be redirected to the SSO for PD.
 
 ## Sign In Implementation
-When signing into an app, the user will be redirected to the SSO for PD.  The app will use the token to retrieve privileges for the user and to access replicated PDP data.
+When signing into an app, the user will be redirected to the SSO for PD.  PD will retrieve the roles which are replicated from KB to PD.
 
 
 ## Example: KnowledgeBase Roles and Permissions
 
-- People Depot roles will include: kb.admin, kb.maintainer, kb.viewer.
+- People Depot roles will include: kb.admin and kb.maintainer, kb.viewer.
 - Example privileges: kb.add_article, kb.update_article, kb.delete_article, kb.view_article, and kb.do_something_special
 - Example model role privileges:
 
-| App Owner | Model | Privilege | Granted to | Notes |
+| App Owner | Model | Role | Granted to | Notes |
 |-----------|-------|-----------|------------|-------|
 | PD |User|view|`<app_label>`.admin, kb.maintainer||
 | PD |User Role, User Role Assignment|Create, View, Delete| `<app_label>`.admin|Question: Should app admins be restricted to create/view/delte only roles specific to the app|
@@ -88,10 +87,10 @@ When signing into an app, the user will be redirected to the SSO for PD.  The ap
 | KB |Article / Practice Area assignment|create, delete| kb.admin, kb.maintainer|Updates are not applicable for this model|
 
 ## Django admin security implementation for KB
-Django admin enforces the Django roles and privileges through the UI.  For example, if the user does not have privileges to add, no Add option will be displayed.
+Django admin enforces the Django roles and privileges through the UI.  For example, if the user does not have privileges to add, no Add option will be displayed.  A new view will be created
 
 ## Django Rest API for KB
-Any Django Rest API created for KB will need to enforce the role and privilege security in the code for that API.
+Any Django Rest API created for KB will need to enforce the functional security.
 
 
 
