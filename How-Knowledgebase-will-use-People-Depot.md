@@ -9,17 +9,18 @@ The KB system maintains meta data about documents in MDRs.  There are two ways K
    - A KB MDR can be associated with users, practice areas, program areas, and tools, all maintained by PD.
 
 # Functionality
+When accessing the KB system, users can choose to sign up, sign in, or skip with view only access to PD data.  
 
 ## User Sign Up
-When accessing the KB system, users can choose to sign up, sign in. or get view only access to PD data.  
 
-Users signing themselves up through KB will first sign up through SSO.  Information provided during sign up will populate both the KB and PD users table.  During the sign up, the user will be prompted for level of access if they require admin or maintainer privileges.  The user can select one of
-
-If the select an option, this will generate a request in PD and will be approved by a PD or KB administrator.  Once the request is approved, the user will be assigned the appropriate role which is then replicated to KB.
+Users signing themselves up through KB will be directed to SSO.  Information provided during sign up will populate both the KB and PD users table.  During the sign up, the user will be prompted to select either admin or maintainer for requested level of access.  This will generate a request in PD and will be approved by a PD or KB administrator.  Once the request is approved, the user will be assigned the appropriate role which is then replicated to KB.
 
 ## User Sign In 
 
-User sign in will be through SSO.  Any KB roles associated with the user will be gathered.
+User sign in will sign in through SSO.  Any KB roles associated with the user will be gathered.
+
+## User Skipping Sign In
+Users choosing to skip sign in will have view only access to PD.
 
 ## Privileges
 Anonymous users or users with no KB role will be able to view all data used by PD except user information.  Viewers will be restricted to seeing author info for users assigned as an author to a PDR.
@@ -30,7 +31,7 @@ Users with Maintainer role will be able to
 - view author info for all users
 - create, update, and archive/delete technologies and phases
 
-Admin will be able to do all above as well as maintain requests and roles for users.
+Admin will be able to do all above as well as maintain requests and roles for users.  
 
 The above is detailed in the below table.
 
@@ -56,12 +57,15 @@ Users can change password in the KB app which will change the password in PD.  P
 # Technical
 
 ## Data Replication
-Using Django web hooks, shared PD data will be replicated to the KB database.  Replicated data will be read only.  KB users will be able to maintain or view non-PD data using the Django admin screen.
+When KB is installed, any data in KB will be replicated to PD.  Using Django web hooks, shared PD data will be replicated real time to the KB database.  Replicated data will be read only.  KB users will be able to maintain or view non-PD data using the Django admin screen.
 
-NOTE: Another option is to create an app that uses the KB API when access to the data is required.  The replication option was selected because Django Admin cannot use APIs to access data.  
+NOTE: Another option is to create an app that uses the KB API when access to the data is required.  The replication option was selected because Django Admin cannot use APIs to access data and it is a very convenient UI.  The data replication option also makes it easier to use the app for a standalone system. 
 
 ## Django Roles and Permissions
-KB uses Django Admin to enforce security.  The security is based on users, roles, and permissions.  
+KB uses Django Admin to enforce security.  The security is based on users, roles, and permissions.  A user can be assigned one or more roles.   A role is associated with permissions.  A user's security is based on all the permissions for all the user's roles.
+
+## Roles vs Groups
+Django Roles and Groups work the same.  Both roles and groups are associated with permissions and users, so both are good for controlling privilege.  The concept of "roles" is based on what role do they have in regards to the database.  A group is a more generic concept that applies to the physical world, like "teachers" or "students".
 
 ## Sign Up Implementation
 When signing up for an app, the user will be redirected to the SSO for PD.
@@ -69,14 +73,13 @@ When signing up for an app, the user will be redirected to the SSO for PD.
 ## Sign In Implementation
 When signing into an app, the user will be redirected to the SSO for PD.  PD will retrieve the roles which are replicated from KB to PD.
 
-
 ## Example: KnowledgeBase Roles and Permissions
 
 - People Depot roles will include: kb.admin and kb.maintainer, kb.viewer.
 - Example privileges: kb.add_article, kb.update_article, kb.delete_article, kb.view_article, and kb.do_something_special
 - Example model role privileges:
 
-| App Owner | Model | Role | Granted to | Notes |
+| App Owner | Model | Role | Gransted to | Notes |
 |-----------|-------|-----------|------------|-------|
 | PD |User|view|`<app_label>`.admin, kb.maintainer||
 | PD |User Role, User Role Assignment|Create, View, Delete| `<app_label>`.admin|Question: Should app admins be restricted to create/view/delte only roles specific to the app|
