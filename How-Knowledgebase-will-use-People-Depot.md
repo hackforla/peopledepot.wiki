@@ -6,14 +6,14 @@
 # Overview
 The KB system maintains meta data about documents in MDRs.  There are two ways KB uses PD data:
    - User and security is set up in PD.  
-   - A KB MDR can be associated with users, practice areas, program areas, and tools, all maintained by PD.
+   - A MDR can be associated with users, practice areas, program areas, and tools, all maintained by PD.  A MDR can also be associated with a phase and with one or more technologies, both maintained by KB.
 
 # Functionality
 When accessing the KB system, users can choose to sign up, sign in, or skip with view only access to PD data.  
 
 ## User Sign Up
 
-Users signing themselves up through KB will be directed to SSO.  Information provided during sign up will populate both the KB and PD users table.  During the sign up, the user will be prompted to select either admin or maintainer for requested level of access.  This will generate a request in PD and will be approved by a PD or KB administrator.  Once the request is approved, the user will be assigned the appropriate role which is then replicated to KB.
+Users signing themselves up through KB will be directed to SSO.  Information provided during sign up will populate both the KB and PD users table.  During the sign up, the user will be prompted to select either admin or maintainer for requested level of access for PD.  This will generate a request in PD and will be approved by a PD or KB administrator.  Once the request is approved, the user will be assigned the appropriate role which is then replicated to KB.
 
 ## User Sign In 
 
