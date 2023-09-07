@@ -61,11 +61,13 @@ When KB is installed, any data in KB will be replicated to PD.  Using Django web
 
 NOTE: Another option is to create an app that uses the KB API when access to the data is required.  The replication option was selected because Django Admin cannot use APIs to access data and it is a very convenient UI.  The data replication option also makes it easier to use the app for a standalone system. 
 
-## Django Roles and Permissions
-KB uses Django Admin to enforce security.  The security is based on users, roles, and permissions.  A user can be assigned one or more roles.   A role is associated with permissions.  A user's security is based on all the permissions for all the user's roles.
+## Django Roles / Groups and Permissions
+KB uses Django Admin to enforce security.  The security is currently based on users, groups, and permissions.  In the future, security will be based on roles instead of groups.  A user will be assigned one or more roles.   A role is associated with permissions.  A user's security is based on all the permissions for all the user's roles.
 
 ## Roles vs Groups
-Django Roles and Groups work the same.  Both roles and groups are associated with permissions and users, so both are good for controlling privilege.  The concept of "roles" is based on what role do they have in regards to the database.  A group is a more generic concept that applies to the physical world, like "teachers" or "students".
+Django Roles and Groups work the same.  Both roles and groups are associated with permissions and users, so both are good for controlling privilege.  The concept of "roles" is based on what role do they have in regards to the database.  A group is a more generic concept that applies to the physical world, likes "teachers" or "students".
+
+Groups are enabled out of the box.  PD will be configured to disable groups and enable roles.
 
 ## Sign Up Implementation
 When signing up for an app, the user will be redirected to the SSO for PD.
