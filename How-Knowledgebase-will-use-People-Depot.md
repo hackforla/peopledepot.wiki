@@ -11,44 +11,51 @@ The KB system maintains meta data about documents in MDRs.  There are two ways K
 # Functionality
 When accessing the KB system, users can choose to sign up, sign in, or skip with view only access to PD data.  
 
-## User Sign Up
+## User Sign Up Through KB
 
-Users signing themselves up through KB will be directed to SSO.  Information provided during sign up will populate both the KB and PD users table.  During the sign up, the user will be prompted to select either admin or maintainer for requested level of access for PD.  This will generate a request in PD and will be approved by a PD or KB administrator.  Once the request is approved, the user will be assigned the appropriate role which is then replicated to KB.
+Users signing themselves up through KB will be directed to SSO.  Information provided during sign up will populate both the KB and PD users table.  During the sign up, the user will be prompted to select admin, maintainer, approver, or create MDR for requested level of access for PD.  Admin, mainter, approver,  will generate a request in PD and will be approved by a PD or KB administrator.  Once the request is approved, the user will be assigned the appropriate role which is then replicated to KB.
+
+## User Sign Up Through Other Apps
+
+Users who have signed up through other apps must have been granted Hack4LA access (is_staff flag = true) either by an admin when creating an account or when reviewing accounts created through self service.
+
 
 ## User Sign In 
 
 User sign in will sign in through SSO.  Any KB roles associated with the user will be gathered.
 
-## User Skipping Sign In
-Users choosing to skip sign in will have view only access to PD.
-
 ## Privileges
-Anonymous users or users with no KB role will be able to view all data used by PD except user information.  Viewers will be restricted to seeing author info for users assigned as an author to a PDR.
+Only users with a PD account will have access to KB.  These users will be able to view all data used by MDR, create an MDR, associate data with the MDR, and update an MDR they added.
 
 Users with Maintainer role will be able to
 - view all data as above, 
 - create, update, and archive/delete MDRs and associations to the MDRs.  
-- view author info for all users
+- view and update author info for all users
 - create, update, and archive/delete technologies and phases
 
+Approvers will be able to do everything a maintainer can, as well as 
 Admin will be able to do all above as well as maintain requests and roles for users.  
 
 The above is detailed in the below table.
 
-| Category | Privilege | Admin | Maintainer | Viewer |
+| Roles | Privilege | Admin | Approver | MDR Creator |
 |-----|-----|----|-----|-----|
-| User role assignment | View author related info for all users (PD) | X | X | |
-|| View, approve, and disapprove requests for KB role (PD) | X | | |
-|| Assign and de-assign KB roles (PD) | X |||
-| Update App Data| View author related info for all users (PD) | X | X | |
-|| View all practice areas, program areas and tools (PD) | X | X | X |
-|| Create, update, and archive MDRs (PD) | X | X | X |
-|| Associate and de-associate users, practice areas, program areas, and technologies (KB, PD) | X | X ||
-|| Create, update, and archive tools and phases (PD) | X | X | X |
-|| View MDRs and associations for the MDRs (KB, PD) | X | X | X |
-| View App Data | View MDR and details of associations for the MDRs (KB, PD) |  X | X | X |
-|| View author info of users associated with an MDR (PD) | X | X | X |
-|| View practice areas, program areas, and technologies (PD) | X | X | X |
+| User role assignment | 
+| Admin, Approver, Maintainer | View and update author related info for all users (PD) | X | X | X |
+| Admin | View, approve, and disapprove requests for KB role (PD) | X | 
+| Admin | Assign and de-assign KB roles (PD) | X |
+| Update App Data | 
+! Admin, Approver, Maintainer | View author related info for all users (PD) | X | X | X |
+| All | View all practice areas, program areas and tools (PD) | X | X | X |
+| All | Create MDRs (PD) | X | X | X | X |
+| All | Update and archive MDR created by self, including assocations  with practice areas, program areas, and technologies (KB, PD) | X | X | X |
+| Admin, Approver, Maintainer | Update and archive any MDR, including assocations  with practice areas, program areas, and technologies (KB, PD) | X | X | X |
+| Admin, Approver, Maintainer | Create, update, and archive tools and phases (PD) | X | X | X |
+| View Privijlges
+| All | View MDRs and associations for the MDRs (KB, PD) | X | X | X | X |
+| All | View App Data | View MDR and details of associations for the MDRs (KB, PD) |  X | X | X | X |
+| All | View author info of users associated with an MDR (PD) | X | X | X | X |
+| All | View practice areas, program areas, and technologies (PD) | X | X | X | X |
 || View phases and tools | X | X | X |
 
 ## Change Password
