@@ -38,7 +38,7 @@ Admin will be able to do all above as well as maintain requests and roles for us
 
 The above is detailed in the below table.
 
-| Roles | Privilege | Admin | Approver | MDR Creator |
+| Roles | Privilege | Admin | Approver | Maintainer | Default |
 |-----|-----|----|-----|-----|
 | User role assignment | 
 | Admin, Approver, Maintainer | View and update author related info for all users (PD) | X | X | X |
@@ -56,7 +56,7 @@ The above is detailed in the below table.
 | All | View App Data | View MDR and details of associations for the MDRs (KB, PD) |  X | X | X | X |
 | All | View author info of users associated with an MDR (PD) | X | X | X | X |
 | All | View practice areas, program areas, and technologies (PD) | X | X | X | X |
-|| View phases and tools | X | X | X |
+| All | View phases and tools | X | X | X | X |
 
 ## Change Password
 Users can change password in the KB app which will change the password in PD.  Password will not be stored in PD.
