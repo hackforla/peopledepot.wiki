@@ -39,7 +39,7 @@ Admin will be able to do all above as well as maintain requests and roles for us
 The above is detailed in the below table.
 
 | Roles | Privilege | Admin | Approver | Maintainer | Default |
-|-----|-----|----|-----|-----|
+|-----|-----|----|-----|-----|----|
 | User role assignment | 
 | Admin, Approver, Maintainer | View and update author related info for all users (PD) | X | X | X |
 | Admin | View, approve, and disapprove requests for KB role (PD) | X | 
