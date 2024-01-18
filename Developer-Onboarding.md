@@ -49,7 +49,7 @@ What issues to work on:
     - Events schema redesign
     - Documentation (structure and content)
     - Deployment to AWS
-    - Local self-sufficient setup (not relying on external services like cognito)
+    - Local self-sufficient setup (not relying on external services like cognito and S3)
     - Reference client for the backend
 
 ## Development tools
