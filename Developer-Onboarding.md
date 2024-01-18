@@ -12,6 +12,7 @@ Please post any problems in the slack channel so we can fix/improve the pages. O
 
 1. Project
 
+    - [Slack channel](https://hackforla.slack.com/archives/C02PTACSRJQ) where we have ephemeral project discussions. Permanent discussions should be done in GitHub issues.
     - [Code repository](https://github.com/hackforla/peopledepot/) where we keep the code.
     - [Documentation](https://hackforla.github.io/peopledepot/) where we keep code-related docs. This is synced to the current state of the `main` branch.
     - [Wiki documentation](https://github.com/hackforla/peopledepot/wiki) where we keep project but not code-related documentation.
