@@ -6,13 +6,22 @@ Follow these guides to get started with the project
     - For experienced developers: fork and clone the project, then do [this subsection to run it in docker](https://hackforla.github.io/peopledepot/CONTRIBUTING/#23-build-and-run-using-docker-locally)
 1. [How to authenticate with Cognito and work with the API](https://github.com/hackforla/peopledepot/wiki/Cognito-authentication-workflow-(pre-deployment))
 
-There's other helpful pages in the wiki, such as how to guides, and the resources page, but as much as possible, they're linked below for convenience. Please post any problems in the slack channel so we can fix/improve the pages. Or better yet, help in fixing them yourself.
+Please post any problems in the slack channel so we can fix/improve the pages. Or better yet, help in fixing them yourself.
 
+## Quick links to resources
 
-## Quick links to design resources
+1. Project
 
-- [Entity Relationship Diagram (ERD)](https://lucid.app/lucidchart/ac2f3e81-00d2-4257-b1fc-266d7f0a4cbe/view)
-- [PD: Table and Field definitions](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/) - this spreadsheet has grown beyond its original scope and now contains data that will be imported into the DB.
+    - [Code repository](https://github.com/hackforla/peopledepot/) where we keep the code.
+    - [Documentation](https://hackforla.github.io/peopledepot/) where we keep code-related docs. This is synced to the current state of the `main` branch.
+    - [Wiki documentation](https://github.com/hackforla/peopledepot/wiki) where we keep project but not code-related documentation.
+    - [Project Board](https://github.com/hackforla/peopledepot/projects/1) where we track the project's progress.
+
+1. Design
+
+    - [Entity Relationship Diagram (ERD)](https://lucid.app/lucidchart/ac2f3e81-00d2-4257-b1fc-266d7f0a4cbe/view)
+    - [PD: Table and Field definitions](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/) - this spreadsheet has grown beyond its original scope and now contains data that will be imported into the DB.
+
 ## Work to be done
 
 Currently, we need to build out the database to support the VRMS project, as described in the [temporary roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)
