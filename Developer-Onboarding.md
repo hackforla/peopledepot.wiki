@@ -33,13 +33,23 @@ We need help and have guides to do the following:
 
 What issues to work on:
 
-1. There are [`good first issue`](https://github.com/hackforla/peopledepot/projects/1?card_filter_query=label%3A%22good+first+issue%22) issues in the [Project board][project board]'s Prioritized Backlog. What makes them "easy" is they are generally tables/models/that can stand alone, without relationships to other models.
+1. Model (table) creation
+    1. There are [`good first issue`](https://github.com/hackforla/peopledepot/projects/1?card_filter_query=label%3A%22good+first+issue%22) issues in the [Project board][project board]'s Prioritized Backlog. What makes them "easy" is they are generally tables/models/that can stand alone, without relationships to other models.
 
-1. After finishing one of those, the next issue to work on might be a table/model that relates to your first one. These usually have a single relationship. See the [ERD](https://lucid.app/lucidchart/ac2f3e81-00d2-4257-b1fc-266d7f0a4cbe/view?page=0_0#) to see which one it is. For the `language` model, it would be the `project_language_xref` model.
+    1. After finishing one of those, the next issue to work on might be a table/model that relates to your first one. These usually have a single relationship. See the [ERD](https://lucid.app/lucidchart/ac2f3e81-00d2-4257-b1fc-266d7f0a4cbe/view?page=0_0#) to see which one it is. For the `language` model, it would be the `project_language_xref` model.
 
-1. Another type of model comes with initial data. These are very similar to the `good first issue` issues except for the extra data that need to be coded in. There's a guide on [how to add migration files for initial data](https://hackforla.github.io/peopledepot/how-to/create-initial-data-migrations/) to help in doing that.
+    1. Another type of model comes with initial data. These are very similar to the `good first issue` issues except for the extra data that need to be coded in. There's a guide on [how to add migration files for initial data](https://hackforla.github.io/peopledepot/how-to/create-initial-data-migrations/) to help in doing that.
 
-1. Lastly, there's the rest of the models.
+    1. Lastly, there's the rest of the models.
+
+1. Large groups of issues (epics)
+
+    - Permssions implementation
+    - Events schema redesign
+    - Documentation (structure and content)
+    - Deployment to AWS
+    - Local self-sufficient setup (not relying on external services like cognito)
+    - Reference client for the backend
 
 ## Development tools
 
