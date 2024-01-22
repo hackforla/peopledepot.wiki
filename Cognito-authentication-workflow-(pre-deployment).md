@@ -4,7 +4,6 @@ There's a few manual steps and the login is good for only an hour at a time.
 
 Prerequisites:
 
-- [Cognito login UI](https://hackforla-vrms-dev.auth.us-west-2.amazoncognito.com/login?client_id=3e3bi1ct2ks9rcktrde8v60v3u&response_type=token&scope=openid&redirect_uri=http://localhost:8000/admin)
 - [ModHeader](https://modheader.com/modheader/download) browser extension
 
 Steps:
