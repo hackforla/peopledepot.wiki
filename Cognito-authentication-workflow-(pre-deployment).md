@@ -16,12 +16,12 @@ There's a few manual steps and the login is good for only an hour at a time.
 
    [<img src="https://user-images.githubusercontent.com/1160105/184449537-2a9570a5-6361-48ae-b348-506244d592ac.png" width="500" />](https://user-images.githubusercontent.com/1160105/184449537-2a9570a5-6361-48ae-b348-506244d592ac.png)
 
-1. [Install ModHeader](https://modheader.com/modheader/download) if not already done
+1. Install [ModHeader](https://modheader.com/modheader/download).
 
-1. Open ModHeader.  In Chrome, click on the Puzzle icon in the upper right of the browser to access ModHeader.
+1. Open ModHeader.  If the icon is hidden, click on the Puzzle icon in the upper right of the browser to see it.
 
 
-1. Type the word Bearer and paste the token into [ModHeader](https://docs.modheader.com/using-modheader/introduction) Authorization: Bearer [access_token]
+1. Type the word Bearer and paste the token into [ModHeader](https://docs.modheader.com/using-modheader/introduction) Authorization: Bearer \<access_token\>
 
    [<img src="https://user-images.githubusercontent.com/1160105/184449582-3de548f4-769b-43ac-82b3-06ec2845ead2.png" width="500" />](https://user-images.githubusercontent.com/1160105/184449582-3de548f4-769b-43ac-82b3-06ec2845ead2.png)
 
