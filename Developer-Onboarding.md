@@ -4,7 +4,7 @@ Follow these guides to get started with the project
 
 1. [How to build and run the project](https://hackforla.github.io/peopledepot/CONTRIBUTING/).
     - For experienced developers: fork and clone the project, then do [this subsection to run it in docker](https://hackforla.github.io/peopledepot/CONTRIBUTING/#23-build-and-run-using-docker-locally)
-1. [How to authenticate with Cognito and work with the API](https://github.com/hackforla/peopledepot/wiki/Cognito-authentication-workflow-(pre-deployment))
+1. [How to authenticate with Cognito and work with the API](<https://github.com/hackforla/peopledepot/wiki/Cognito-authentication-workflow-(pre-deployment)>)
 
 Please post any problems in the slack channel so we can fix/improve the pages. Or better yet, help in fixing them yourself.
 
@@ -35,7 +35,8 @@ We need help and have guides to do the following:
 What issues to work on:
 
 1. Model (table) creation
-    1. There are [`good first issue`](https://github.com/hackforla/peopledepot/projects/1?card_filter_query=label%3A%22good+first+issue%22) issues in the [Project board][project board]'s Prioritized Backlog. What makes them "easy" is they are generally tables/models/that can stand alone, without relationships to other models.
+
+    1. There are [`good first issue`](https://github.com/hackforla/peopledepot/projects/1?card_filter_query=label%3A%22good+first+issue%22) issues in the [Project board]'s Prioritized Backlog. What makes them "easy" is they are generally tables/models/that can stand alone, without relationships to other models.
 
     1. After finishing one of those, the next issue to work on might be a table/model that relates to your first one. These usually have a single relationship. See the [ERD](https://lucid.app/lucidchart/ac2f3e81-00d2-4257-b1fc-266d7f0a4cbe/view?page=0_0#) to see which one it is. For the `language` model, it would be the `project_language_xref` model.
 
@@ -58,31 +59,30 @@ For Windows, the best way is to install wsl and vscode in the order suggested [h
 
 1. [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 1. POSIX-style shell (bash is a common one)
-   1. Linux and macOS already come with one
-   1. Windows
-      1. Install wsl or wsl2 with Ubuntu.
-      1. Alternatively, install git with git-bash shell (can work, but not officially supported by this project)
+    1. Linux and macOS already come with one
+    1. Windows
+        1. Install wsl or wsl2 with Ubuntu.
+        1. Alternatively, install git with git-bash shell (can work, but not officially supported by this project)
 1. VS Code (preferred because of the plugins below) or other code editor
-   1. Plugins (for VS Code)
-      1. Remote Development (or at least Remote - Containers) - allows Code to use the environment inside a docker container for discovering code issues. Otherwise, it will think all the django imports are missing.
-      1. Pylance - python language support. Also supports black code formatter if it's installed
-      1. Markdown Preview Enhanced - for previewing markdown, with support for diagrams, including mermaid and plantuml
-      1. ShellCheck - lint for shell scripts
-      1. hadolint - lint for Dockerfile
+    1. Plugins (for VS Code)
+        1. Remote Development (or at least Remote - Containers) - allows Code to use the environment inside a docker container for discovering code issues. Otherwise, it will think all the django imports are missing.
+        1. Pylance - python language support. Also supports black code formatter if it's installed
+        1. Markdown Preview Enhanced - for previewing markdown, with support for diagrams, including mermaid and plantuml
+        1. ShellCheck - lint for shell scripts
+        1. hadolint - lint for Dockerfile
 1. Docker (Docker Engine or Docker Desktop) and docker-compose
 1. ModHeader browser plugin - for setting authentication header
 
 ## Developer learning resources
 
 - Python
-   1. testdriven.io
+    1. testdriven.io
 - Django
-   1. djangoproject.com
-   1. <https://docs.djangoproject.com/en/4.1/intro/tutorial01/>
+    1. djangoproject.com
+    1. <https://docs.djangoproject.com/en/4.1/intro/tutorial01/>
 - Django REST Framework
-   1. django-rest-framework.org
-   1. <https://www.django-rest-framework.org/tutorial/quickstart/>
-   1. <https://www.django-rest-framework.org/tutorial/1-serialization/>
-
+    1. django-rest-framework.org
+    1. <https://www.django-rest-framework.org/tutorial/quickstart/>
+    1. <https://www.django-rest-framework.org/tutorial/1-serialization/>
 
 [project board]: https://github.com/hackforla/peopledepot/projects/1
