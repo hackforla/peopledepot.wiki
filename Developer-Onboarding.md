@@ -44,9 +44,9 @@ What issues to work on:
 
     1. Lastly, there's the rest of the models.
 
-1. Large groups of issues (epics)
+1. Larger issues or groups of issues (epics)
 
-    - Permssions implementation
+    - Permissions implementation
     - Events schema redesign
     - Documentation (structure and content)
     - Deployment to AWS
