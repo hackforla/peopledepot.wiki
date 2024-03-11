@@ -1,8 +1,10 @@
 Through a series of questions Copilot finally produced this code:
+```
 from django.contrib.auth.models import Group as Role
 from django.contrib.contenttypes.models import ContentType
 from django.db import models
 
+# PUT THIS CODE IN MODELS.PY
 class FieldPermission(models.Model):
     role = models.ForeignKey(Role, on_delete=models.CASCADE)
     content_type = models.ForeignKey(ContentType, on_delete=models.CASCADE)
@@ -25,7 +27,7 @@ class PermissionSerializer(serializers.ModelSerializer):
                 if not perms.exists() or not perms.filter(can_view=True).exists():
                     fields.pop(field)
         return fields
-
+```
 
 
 
