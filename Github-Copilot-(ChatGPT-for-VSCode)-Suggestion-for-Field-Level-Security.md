@@ -35,7 +35,7 @@ class PermissionSerializer(serializers.ModelSerializer):
 
 
 
-OLD ANSWER
+# *OLD ANSWER*
 
 ethanstrominger: ( have a Django app.  I want to be able to define model fi security so that an administrator can easily specify for a role what fields can be viewed and can be updated.  Please show detailed code, not just comments with suggestions.If the user is doing a GET request and does not have permission to a field the field should not be included in the response and there should be no error.  If the user is doing a POST or PATCH request and the request includes fields for which the user does not have permissions an error should be raised.
 
