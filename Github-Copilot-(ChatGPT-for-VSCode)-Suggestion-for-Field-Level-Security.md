@@ -1,3 +1,40 @@
+Through a series of questions Copilot finally produced this code:
+from django.contrib.auth.models import Group as Role
+from django.contrib.contenttypes.models import ContentType
+from django.db import models
+
+class FieldPermission(models.Model):
+    role = models.ForeignKey(Role, on_delete=models.CASCADE)
+    content_type = models.ForeignKey(ContentType, on_delete=models.CASCADE)
+    field = models.CharField(max_length=100)
+    can_view = models.BooleanField(default=False)
+    can_edit = models.BooleanField(default=False)
+
+from rest_framework import serializers
+
+class PermissionSerializer(serializers.ModelSerializer):
+    def get_fields(self):
+        fields = super().get_fields()
+        request = self.context.get('request')
+        if request and request.user:
+            roles = request.user.groups.all()
+            model = self.Meta.model
+            content_type = ContentType.objects.get_for_model(model)
+            for field in list(fields.keys()):
+                perms = FieldPermission.objects.filter(role__in=roles, content_type=content_type, field=field)
+                if not perms.exists() or not perms.filter(can_view=True).exists():
+                    fields.pop(field)
+        return fields
+
+
+
+
+
+
+
+
+OLD ANSWER
+
 ethanstrominger: ( have a Django app.  I want to be able to define model fi security so that an administrator can easily specify for a role what fields can be viewed and can be updated.  Please show detailed code, not just comments with suggestions.If the user is doing a GET request and does not have permission to a field the field should not be included in the response and there should be no error.  If the user is doing a POST or PATCH request and the request includes fields for which the user does not have permissions an error should be raised.
 
 GitHub Copilot: To implement this, you can use Django's built-in permissions and groups system. You can create a group for each role, and assign permissions to each group. Then, you can check the permissions of the user's group before returning the fields in a GET request or updating the fields in a POST or PATCH request.
