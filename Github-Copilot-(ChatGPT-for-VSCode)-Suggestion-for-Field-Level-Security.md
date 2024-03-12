@@ -1,10 +1,22 @@
-Through a series of questions Copilot finally produced this code:
-```
+ethanstrominger: I have a Django app. I want to be able to define model fi security so that an administrator can easily specify for a role what fields can be viewed and can be updated. Please show detailed code, not just comments with suggestions.If the user is doing a GET request and does not have permission to a field the field should not be included in the response and there should be no error. If the user is doing a POST or PATCH request and the request includes fields for which the user does not have permissions an error should be raised.  I want to use an adapter for the Django rest framework package.
+
+GitHub Copilot: To implement this, you can create a new model `FieldPermission` that links a `Role` to a `Model` and its `Field`. This model will have permissions for viewing and updating. Then, you can create a custom serializer that checks these permissions and includes/excludes fields accordingly. For POST and PATCH requests, you can override the `validate` method of the serializer to check for field permissions.
+
+Here is a step-by-step plan:
+
+1. Define a `Role` model.
+2. Define a `FieldPermission` model that links a `Role` to a `Model` and its `Field`.
+3. Create a custom serializer that checks these permissions and includes/excludes fields accordingly.
+4. Override the `validate` method of the serializer to check for field permissions.
+
+Here is the code:
+
+USE CODE BELOW WORD "Version 2" 
+```python
 from django.contrib.auth.models import Group as Role
 from django.contrib.contenttypes.models import ContentType
 from django.db import models
 
-# PUT THIS CODE IN MODELS.PY
 class FieldPermission(models.Model):
     role = models.ForeignKey(Role, on_delete=models.CASCADE)
     content_type = models.ForeignKey(ContentType, on_delete=models.CASCADE)
@@ -27,13 +39,65 @@ class PermissionSerializer(serializers.ModelSerializer):
                 if not perms.exists() or not perms.filter(can_view=True).exists():
                     fields.pop(field)
         return fields
+
+    def validate(self, attrs):
+        request = self.context.get('request')
+        if request and request.user:
+            roles = request.user.groups.all()
+            model = self.Meta.model
+            content_type = ContentType.objects.get_for_model(model)
+            for field in attrs.keys():
+                perms = FieldPermission.objects.filter(role__in=roles, content_type=content_type, field=field)
+                if not perms.exists() or not perms.filter(can_edit=True).exists():
+                    raise serializers.ValidationError(f"You don't have permission to edit {field}")
+        return attrs
 ```
 
+You can use `PermissionSerializer` as a base class for your other serializers. Remember to set the `Meta.model` attribute to the correct model.
 
+ethanstrominger: Can you do this without using contenttype?
 
+GitHub Copilot: Yes, you can do this without using `ContentType`. Instead, you can store the model name as a string in the `FieldPermission` model. Here's how you can modify the previous code:
+Version 2
+```python
+from django.contrib.auth.models import Group as Role
+from django.db import models
 
+class FieldPermission(models.Model):
+    role = models.ForeignKey(Role, on_delete=models.CASCADE)
+    model = models.CharField(max_length=100)
+    field = models.CharField(max_length=100)
+    can_view = models.BooleanField(default=False)
+    can_edit = models.BooleanField(default=False)
 
+from rest_framework import serializers
 
+class PermissionSerializer(serializers.ModelSerializer):
+    def get_fields(self):
+        fields = super().get_fields()
+        request = self.context.get('request')
+        if request and request.user:
+            roles = request.user.groups.all()
+            model_name = self.Meta.model.__name__
+            for field in list(fields.keys()):
+                perms = FieldPermission.objects.filter(role__in=roles, model=model_name, field=field)
+                if not perms.exists() or not perms.filter(can_view=True).exists():
+                    fields.pop(field)
+        return fields
+
+    def validate(self, attrs):
+        request = self.context.get('request')
+        if request and request.user:
+            roles = request.user.groups.all()
+            model_name = self.Meta.model.__name__
+            for field in attrs.keys():
+                perms = FieldPermission.objects.filter(role__in=roles, model=model_name, field=field)
+                if not perms.exists() or not perms.filter(can_edit=True).exists():
+                    raise serializers.ValidationError(f"You don't have permission to edit {field}")
+        return attrs
+```
+
+In this code, `model_name` is the name of the model class as a string. This is used to filter the `FieldPermission` objects. The rest of the code is the same as before.
 
 <details>
   <summary>*OLD ANSWER*</summary>
