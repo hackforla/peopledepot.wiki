@@ -1,3 +1,5 @@
+I asked ChatGPT a series of questions to arrive at [Version 2](#version-2) of code suggested by ChatGPT.  
+
 ethanstrominger: I have a Django app. I want to be able to define model fi security so that an administrator can easily specify for a role what fields can be viewed and can be updated. Please show detailed code, not just comments with suggestions.If the user is doing a GET request and does not have permission to a field the field should not be included in the response and there should be no error. If the user is doing a POST or PATCH request and the request includes fields for which the user does not have permissions an error should be raised.  I want to use an adapter for the Django rest framework package.
 
 GitHub Copilot: To implement this, you can create a new model `FieldPermission` that links a `Role` to a `Model` and its `Field`. This model will have permissions for viewing and updating. Then, you can create a custom serializer that checks these permissions and includes/excludes fields accordingly. For POST and PATCH requests, you can override the `validate` method of the serializer to check for field permissions.
@@ -11,7 +13,7 @@ Here is a step-by-step plan:
 
 Here is the code:
 
-USE CODE BELOW WORD "Version 2" 
+USE CODE BELOW [VERSION 2](#version-2) 
 ```python
 from django.contrib.auth.models import Group as Role
 from django.contrib.contenttypes.models import ContentType
@@ -58,7 +60,8 @@ You can use `PermissionSerializer` as a base class for your other serializers. R
 ethanstrominger: Can you do this without using contenttype?
 
 GitHub Copilot: Yes, you can do this without using `ContentType`. Instead, you can store the model name as a string in the `FieldPermission` model. Here's how you can modify the previous code:
-Version 2
+
+# Version 2
 ```python
 from django.contrib.auth.models import Group as Role
 from django.db import models
