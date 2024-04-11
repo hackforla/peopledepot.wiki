@@ -10,3 +10,15 @@ practiceLeadJrProject | Can <ul><li>R some contact info (name, role, slack, phon
 memberProject | <li>Can Read anything related to their role project.  Users are limited to contact info.  (name, role, slack, github handle, linkedin)</li>  Can update their own team status
 memberGeneral | Can see all project open roles and express interest/or withdraw interest in a project's open role if they are in the practice area**should this be practice general?**
 unverifiedUser | A User who has not completed all the pre and onboarding steps
+
+name | permission
+-- | --
+adminGlobal | CRUD anything
+adminVrms | Can R anything and update permissions for users ?? to the level of Admin Brigade ?? **Is this supposed to be any users assigned to VRMS?  If so, how is this different from next?**  
+adminBrigade | CRUD / user or project info assigned to their role brigade
+adminProject | <ul><li>RU / project info associated with role project</li><li>R team member contact info / users assigned to their role project</li><li>Update a users team status / users assigned to their role project</li></ul>
+practiceLeadProject |<ul><li>R contact info / users associated with their project and role practice area </li><li>U projects users team status / users assigned to the role project and practice area</li></ul>
+practiceLeadJrProject | <ul><li>R contact info / users in their role project and practice area</li><li>U user team team status / users assigned to the project and role practice area.</li></ul>
+memberProject | <li>R info / their role project.  Users are limited to contact info.  (name, role, slack, github handle, linkedin)</li>U their own team status
+memberGeneral | <ul><li>R all project open roles</li><li>express interest/or withdraw interest in a project's open role / all roles
+unverifiedUser | A User who has not completed all the pre and onboarding steps
