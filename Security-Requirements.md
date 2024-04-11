@@ -5,8 +5,7 @@ adminVrms | Can R anything and update permissions for users ?? to the level of A
 adminBrigade | Can CRUD anything related to a user or project assigned to their role brigade
 adminProject | Can<ul><li>Read and Update anything related to their assigned role project</li><li>See some team member contact info (name, role, slack, phone if texting ok, github handle, linkedin, preferred email ONLY) *for users assigned to their role project</li><li>Update a users team status</li></ul>
 practiceLeadProject | <ul><li>Can R some team member contact info ONLY (name, role, slack, phone if texting ok, github handle, linkedin, preferred email) related to people in their practice area (must attend lead events).  </li><li>Can update projects ?? **users team status**. Change to: </li></ul>
-practiceLeadJrProject | 
-- Can <ul><li>R some contact info (name, role, slack, phone if texting ok, github handle, linkedin, preferred email)) related to people in their practice area (should attend lead events).</li><li>Can update a users team status.</li></ul>
+practiceLeadJrProject | Can <ul><li>R some contact info (name, role, slack, phone if texting ok, github handle, linkedin, preferred email)) related to people in their practice area (should attend lead events).</li><li>Can update a users team status.</li></ul>
 memberProject | Can Read anything related to their project that is visible including  (name, role, slack, github handle, linkedin).  Can update their own team status
 memberGeneral | Can see all project open roles and express interest/or withdraw interest in a project's open role if they are in the practice area
 unverifiedUser | A User who has not completed all the pre and onboarding steps
