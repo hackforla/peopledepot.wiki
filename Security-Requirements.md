@@ -1,3 +1,4 @@
+Team member: user assigned to a project
 name | permission
 -- | --
 adminGlobal | Can CRUD anything
