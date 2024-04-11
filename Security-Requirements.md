@@ -3,7 +3,6 @@ name | permission
 adminGlobal | Can CRUD anything
 adminVrms | Can R anything and update permissions for users ?? to the level of Admin Brigade ?? **Is this supposed to be any users assigned to VRMS?  If so, how is this different from next?**  
 adminBrigade | Can CRUD anything related to a user or project assigned to their role brigade
-adminBrigade | Can CRUD anything related to a user or project assigned to their e
 adminProject | Can
 <ul>
 <li>Read and Update anything related to their assigned role project</li>
