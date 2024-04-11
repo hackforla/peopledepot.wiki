@@ -3,12 +3,7 @@ name | permission
 adminGlobal | Can CRUD anything
 adminVrms | Can R anything and update permissions for users ?? to the level of Admin Brigade ?? **Is this supposed to be any users assigned to VRMS?  If so, how is this different from next?**  
 adminBrigade | Can CRUD anything related to a user or project assigned to their role brigade
-adminProject | Can
-<ul>
-<li>Read and Update anything related to their assigned role project</li>
-<li>See some team member contact info (name, role, slack, phone if texting ok, github handle, linkedin, preferred email ONLY) *for users assigned to their role project</li>
-<li>Update a users team status</li>
-</ul>
+adminProject | Can<ul><li>Read and Update anything related to their assigned role project</li><li>See some team member contact info (name, role, slack, phone if texting ok, github handle, linkedin, preferred email ONLY) *for users assigned to their role project</li><li>Update a users team status</li></ul>
 practiceLeadProject | 
 - Can R some team member contact info ONLY (name, role, slack, phone if texting ok, github handle, linkedin, preferred email) related to people in their practice area (must attend lead events).  
 - Can update projects ?? **users team status**. Change to: 
