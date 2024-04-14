@@ -1,4 +1,5 @@
-### Solution
+<details>
+<summary>Solution</summary>
 <details>
 <summary>Overview</summary>
 The below solution was derived from a discussion with GitHub Copilot.  For a history of that discussion, see [Appendix](###Appendix).
@@ -107,13 +108,12 @@ GitHub Copilot: Sure, let's break it down:
 
 So, `FieldPermission.objects.filter(model=request.resolver_match.url_name)` is getting all `FieldPermission` objects where the `model` field is the same as the name of the URL pattern that was matched for the current request. This would be used to get all field permissions that apply to the model being accessed in the current request.
 </details>
-
+</details>
 <details>
 <summary>Appendix - Chat History</summary>
 <details>
 <summary>Overview</summary>
 Below is the history of a "discussion" between ethanstrominger and GitHub Copilot (vscode extension that uses ChatGPT4).  The history may be instructive on how GitHub Copilot discussions can evolve.
-
 
 There were two different discussions.  The first discussion did not mention that the security was for an API server.  Review from Fang Liu indicated this and a new discussion was initiated with GitHub Copilot
 </details>
