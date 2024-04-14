@@ -13,9 +13,7 @@ Here's a step-by-step plan:
 4. In the middleware, if the request is a GET request, remove the fields the user doesn't have permission to view from the response.
 5. If the request is a POST or PATCH request, raise an error if the request includes fields the user doesn't have permission to update.
 
-from django.db import models
-from django.contrib.auth.models import Group
-from django.core.exceptions import PermissionDenied
+</details>
 
 <details>
 <summary>models.py</summary>
