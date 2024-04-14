@@ -32,6 +32,6 @@ Resources and Links
 - [PeopleDepot @ Figma](https://www.figma.com/file/4wbRoHbXpzrTF6gsJgUpKv/People-Depot?node-id=0%3A1&t=lEfgPEwCiFZElFjg-0)
 
 Security Requirements, Test Cases, and Technical Design
-- [Functional Security Requirements]https://github.com/hackforla/peopledepot/wiki/Functional-Security-Requirements].  Derived from [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312) 
+- [Functional Security Requirements](https://github.com/hackforla/peopledepot/wiki/Functional-Security-Requirements).  Derived from [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312) 
 - [Test Cases] - pending, see [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312)
-- 
+- [Security: Field Level Proposal (using Github Copilot](https://github.com/hackforla/peopledepot/wiki/Security:-Field-Level-Proposal-(using-Github-Copilot))
