@@ -30,3 +30,7 @@ Resources and Links
 - [Other related data](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#other-data)
 - [Stakeholder's that will use People Depot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)
 - [PeopleDepot @ Figma](https://www.figma.com/file/4wbRoHbXpzrTF6gsJgUpKv/People-Depot?node-id=0%3A1&t=lEfgPEwCiFZElFjg-0)
+
+Security Requirements and Design
+- [Functional Security Requirements]https://github.com/hackforla/peopledepot/wiki/Functional-Security-Requirements]
+- [Test Cases] - pending, see https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312
