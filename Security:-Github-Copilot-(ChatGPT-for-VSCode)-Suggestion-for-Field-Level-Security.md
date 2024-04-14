@@ -1,13 +1,14 @@
 <details>
-Overview
+<summary>
+<Appendix - Chat History>
+</summary>
 
-Below is the result of a "discussion" between ethanstrominger and GitHub Copilot (vscode extension that uses ChatGPT4)
+Below is the history of a "discussion" between ethanstrominger and GitHub Copilot (vscode extension that uses ChatGPT4).  The history may be instructive on how GitHub Copilot discussions can evolve.
 
-There are two versions of the questions.  The first version did not mention that the security was for an API server.  Review from Fang Liu indicated this and a new discussion was initiated with GitHub Copilot
+There were two different discussions.  The first discussion did not mention that the security was for an API server.  Review from Fang Liu indicated this and a new discussion was initiated with GitHub Copilot
 
-<summary>*OLD ANSWER*</summary>
 
-ethanstrominger: ( have a Django app.  I want to be able to define model fi security so that an administrator can easily specify for a role what fields can be viewed and can be updated.  Please show detailed code, not just comments with suggestions.If the user is doing a GET request and does not have permission to a field the field should not be included in the response and there should be no error.  If the user is doing a POST or PATCH request and the request includes fields for which the user does not have permissions an error should be raised.
+ethanstrominger: I have a Django app.  I want to be able to define model fi security so that an administrator can easily specify for a role what fields can be viewed and can be updated.  Please show detailed code, not just comments with suggestions.If the user is doing a GET request and does not have permission to a field the field should not be included in the response and there should be no error.  If the user is doing a POST or PATCH request and the request includes fields for which the user does not have permissions an error should be raised.
 
 GitHub Copilot: To implement this, you can use Django's built-in permissions and groups system. You can create a group for each role, and assign permissions to each group. Then, you can check the permissions of the user's group before returning the fields in a GET request or updating the fields in a POST or PATCH request.
 
