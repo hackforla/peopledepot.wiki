@@ -1,6 +1,7 @@
 [Appendix](#Appendix)
 <details>
 <summary>Solution</summary>
+[Appendix](#Appendix)
 <details>
 <summary>Overview</summary>
 The below solution was derived from a discussion with GitHub Copilot.  For a history of that discussion, see [Appendix](#Appendix)
