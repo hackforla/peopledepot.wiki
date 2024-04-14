@@ -2,7 +2,7 @@
 <summary>Solution</summary>
 <details>
 <summary>Overview</summary>
-The below solution was derived from a discussion with GitHub Copilot.  For a history of that discussion, see [Appendix](###Appendix).
+The below solution was derived from a discussion with GitHub Copilot.  For a history of that discussion, see [Appendix](#Appendix).
 
 To implement this, you can use Django's built-in permissions and groups system. You can create a group for each role, and assign permissions to each group. Then, you can check the permissions of the user's group before returning the fields in a GET request or updating the fields in a POST or PATCH request.
 
