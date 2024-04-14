@@ -1,3 +1,23 @@
+### Solution
+The below solution was derived from a discussion with GitHub Copilot.  For a history of that discussion, see [Appendix](###Appendix).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Appendix
 <details>
 <summary>Appendix - Chat History</summary>
 <details>
