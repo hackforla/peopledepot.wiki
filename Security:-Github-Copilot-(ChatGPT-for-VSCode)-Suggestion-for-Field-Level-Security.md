@@ -59,6 +59,8 @@ class FieldPermission(models.Model):
 
 <details>
 <summary>file: middleware.py</summary>
+<details>
+<summary>Code</summary>
 
 ```python
 from django.core.exceptions import PermissionDenied
@@ -82,6 +84,18 @@ class FieldPermissionMiddleware:
         response = self.get_response(request)
         return response
 ```
+</details>
+<details>
+<summary>Explanation of: FieldPermission.objects.filter(model=request.resolver_match.url_name)</summary>
+
+GitHub Copilot: Sure, let's break it down:
+
+- `FieldPermission.objects.filter(...)`: This is a Django QuerySet method that returns a new QuerySet containing objects that match the given lookup parameters.
+
+- `model=request.resolver_match.url_name`: This is the lookup parameter for the filter. `request.resolver_match.url_name` is the name of the URL pattern that was matched for the current request. This line is filtering the `FieldPermission` objects to get those whose `model` field matches the name of the URL pattern.
+
+So, `FieldPermission.objects.filter(model=request.resolver_match.url_name)` is getting all `FieldPermission` objects where the `model` field is the same as the name of the URL pattern that was matched for the current request. This would be used to get all field permissions that apply to the model being accessed in the current request.
+</details>
 
 </details>
 
@@ -97,18 +111,6 @@ MIDDLEWARE = [
 ]
 ```
 
-</details>
-<details>
-<summary>Explanation</summary>
-Explanation of: FieldPermission.objects.filter(model=request.resolver_match.url_name)
-
-GitHub Copilot: Sure, let's break it down:
-
-- `FieldPermission.objects.filter(...)`: This is a Django QuerySet method that returns a new QuerySet containing objects that match the given lookup parameters.
-
-- `model=request.resolver_match.url_name`: This is the lookup parameter for the filter. `request.resolver_match.url_name` is the name of the URL pattern that was matched for the current request. This line is filtering the `FieldPermission` objects to get those whose `model` field matches the name of the URL pattern.
-
-So, `FieldPermission.objects.filter(model=request.resolver_match.url_name)` is getting all `FieldPermission` objects where the `model` field is the same as the name of the URL pattern that was matched for the current request. This would be used to get all field permissions that apply to the model being accessed in the current request.
 </details>
 </details>
 <details>
