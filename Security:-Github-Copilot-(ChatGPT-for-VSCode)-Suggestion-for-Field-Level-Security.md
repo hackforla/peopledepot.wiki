@@ -19,6 +19,7 @@ Here's a step-by-step plan:
 <details>
 <summary>file: models.py</summary>
 Add to models.py:
+
 ```python
 from django.db import models
 from django.contrib.auth.models import Group
