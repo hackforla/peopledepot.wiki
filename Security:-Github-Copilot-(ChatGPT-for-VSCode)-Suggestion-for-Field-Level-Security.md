@@ -81,6 +81,7 @@ class FieldPermissionMiddleware:
         response = self.get_response(request)
         return response
 ```
+
 </details>
 
 <details>
