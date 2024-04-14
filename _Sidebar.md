@@ -34,6 +34,6 @@ Draft
 - [Stakeholder's that will use People Depot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)
 
 Security Requirements, Test Cases, and Technical Design
-- [Functional Security Requirements]https://github.com/hackforla/peopledepot/wiki/Functional-Security-Requirements].  Derived from [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312) 
+- [Security: Functional Requirements](https://github.com/hackforla/peopledepot/wiki/Security:-Functional-Requirements).  Derived from [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312) 
 - [Test Cases] - pending, see [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312)
 - 
