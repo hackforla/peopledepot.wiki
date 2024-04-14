@@ -1,7 +1,9 @@
 ### Solution
+<details>
+<summary>Overview</summary>
 The below solution was derived from a discussion with GitHub Copilot.  For a history of that discussion, see [Appendix](###Appendix).
 
-GitHub Copilot: To implement this, you can use Django's built-in permissions and groups system. You can create a group for each role, and assign permissions to each group. Then, you can check the permissions of the user's group before returning the fields in a GET request or updating the fields in a POST or PATCH request.
+To implement this, you can use Django's built-in permissions and groups system. You can create a group for each role, and assign permissions to each group. Then, you can check the permissions of the user's group before returning the fields in a GET request or updating the fields in a POST or PATCH request.
 
 Here's a step-by-step plan:
 
@@ -53,9 +55,9 @@ class FieldPermission(models.Model):
             self.group.permissions.remove(edit_permission)
         super().save(*args, **kwargs)
 ```
-</detail>
+</details>
 
-<detail>
+<details>
 <summary>file: middleware.py</summary>
 
 ```python
@@ -82,7 +84,7 @@ class FieldPermissionMiddleware:
 ```
 </details>
 
-<detail>
+<details>
 <summary>file: settings.py</summary>
 You need to add `FieldPermissionMiddleware` to your `MIDDLEWARE` setting in your Django settings file.
 
@@ -95,7 +97,7 @@ MIDDLEWARE = [
 ```
 
 
-<detail>
+<details>
 <summary>Explanation</summary>
 Explanation of: FieldPermission.objects.filter(model=request.resolver_match.url_name)
 
@@ -106,7 +108,7 @@ GitHub Copilot: Sure, let's break it down:
 - `model=request.resolver_match.url_name`: This is the lookup parameter for the filter. `request.resolver_match.url_name` is the name of the URL pattern that was matched for the current request. This line is filtering the `FieldPermission` objects to get those whose `model` field matches the name of the URL pattern.
 
 So, `FieldPermission.objects.filter(model=request.resolver_match.url_name)` is getting all `FieldPermission` objects where the `model` field is the same as the name of the URL pattern that was matched for the current request. This would be used to get all field permissions that apply to the model being accessed in the current request.
-</detail>
+</details>
 
 ethanstrominger asked GitHub copilot a series of questions to arrive at [Version 2](#version-2) of code suggested by ChatGPT.  I did this 
 
