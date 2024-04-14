@@ -1,7 +1,5 @@
 <details>
-<summary>
-<Appendix - Chat History>
-</summary>
+<summary>Appendix - Chat History</summary>
 
 Below is the history of a "discussion" between ethanstrominger and GitHub Copilot (vscode extension that uses ChatGPT4).  The history may be instructive on how GitHub Copilot discussions can evolve.
 
