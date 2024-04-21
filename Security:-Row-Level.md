@@ -5,11 +5,11 @@ ethanstrominger: ethanstrominger: ethanstrominger: I want to implement security 
 
 Given the following tables:
 
-PracticeArea
-Project
-User: includes name and contact info
-Role
-RoleAssignment - foreign keys to Project, User, and Role
+- PracticeArea
+- Project
+- User: includes name and contact info
+- Role
+- RoleAssignment - foreign keys to Project, User, and Role
 
 I want to create APIs to fetch user name of users and another API to fetch name and contact info of users.
 
