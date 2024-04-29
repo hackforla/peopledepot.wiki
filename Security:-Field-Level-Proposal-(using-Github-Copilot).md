@@ -294,9 +294,11 @@ MIDDLEWARE = [
 
 Please replace `'myapp'` with your actual app name.
 
-ethanstrominger: Can you explain this line?  ieldPermission.objects.filter(model=request.resolver_match.url_name)
+#### ethanstrominger
+Can you explain this line?  ieldPermission.objects.filter(model=request.resolver_match.url_name)
 
-GitHub Copilot: Sure, let's break it down:
+#### GitHub Copilot
+Sure, let's break it down:
 
 - `FieldPermission.objects.filter(...)`: This is a Django QuerySet method that returns a new QuerySet containing objects that match the given lookup parameters.
 
@@ -304,11 +306,14 @@ GitHub Copilot: Sure, let's break it down:
 
 So, `FieldPermission.objects.filter(model=request.resolver_match.url_name)` is getting all `FieldPermission` objects where the `model` field is the same as the name of the URL pattern that was matched for the current request. This would be used to get all field permissions that apply to the model being accessed in the current request.
 
+---
 ethanstrominger asked GitHub copilot a series of questions to arrive at [Version 2](#version-2) of code suggested by ChatGPT.  I did this 
 
-ethanstrominger: I have a Django app. I want to be able to define model fi security so that an administrator can easily specify for a role what fields can be viewed and can be updated. Please show detailed code, not just comments with suggestions.If the user is doing a GET request and does not have permission to a field the field should not be included in the response and there should be no error. If the user is doing a POST or PATCH request and the request includes fields for which the user does not have permissions an error should be raised.  I want to use an adapter for the Django rest framework package.
+#### ethanstrominger
+I have a Django app. I want to be able to define model fi security so that an administrator can easily specify for a role what fields can be viewed and can be updated. Please show detailed code, not just comments with suggestions.If the user is doing a GET request and does not have permission to a field the field should not be included in the response and there should be no error. If the user is doing a POST or PATCH request and the request includes fields for which the user does not have permissions an error should be raised.  I want to use an adapter for the Django rest framework package.
 
-GitHub Copilot: To implement this, you can create a new model `FieldPermission` that links a `Role` to a `Model` and its `Field`. This model will have permissions for viewing and updating. Then, you can create a custom serializer that checks these permissions and includes/excludes fields accordingly. For POST and PATCH requests, you can override the `validate` method of the serializer to check for field permissions.
+#### GitHub Copilot
+To implement this, you can create a new model `FieldPermission` that links a `Role` to a `Model` and its `Field`. This model will have permissions for viewing and updating. Then, you can create a custom serializer that checks these permissions and includes/excludes fields accordingly. For POST and PATCH requests, you can override the `validate` method of the serializer to check for field permissions.
 
 Here is a step-by-step plan:
 
