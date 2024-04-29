@@ -363,9 +363,11 @@ class PermissionSerializer(serializers.ModelSerializer):
 
 You can use `PermissionSerializer` as a base class for your other serializers. Remember to set the `Meta.model` attribute to the correct model.
 
-ethanstrominger: Can you do this without using contenttype?
+#### ethanstrominger
+Can you do this without using contenttype?
 
-GitHub Copilot: Yes, you can do this without using `ContentType`. Instead, you can store the model name as a string in the `FieldPermission` model. Here's how you can modify the previous code:
+#### GitHub Copilot
+Yes, you can do this without using `ContentType`. Instead, you can store the model name as a string in the `FieldPermission` model. Here's how you can modify the previous code:
 
 # Version 2
 ```python
