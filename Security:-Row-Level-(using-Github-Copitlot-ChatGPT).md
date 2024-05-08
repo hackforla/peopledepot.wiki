@@ -1,3 +1,4 @@
+<details><summary>Conversation with Github Copilot</summary>
 <details>
 <summary>Read API</summary>
 ethanstrominger: Given the following tables:
@@ -662,4 +663,5 @@ class UserAdmin(admin.ModelAdmin):
         if request.user.is_admin:
             return [(None, {'fields
 
+</details>
 </details>
