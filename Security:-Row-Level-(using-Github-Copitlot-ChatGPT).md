@@ -1,6 +1,6 @@
 <details><summary>Conversation with Github Copilot</summary>
 <details>
-<summary>Read API</summary>
+<summary>- Read API</summary>
 ethanstrominger: Given the following tables:
 - PracticeArea
 - Project
