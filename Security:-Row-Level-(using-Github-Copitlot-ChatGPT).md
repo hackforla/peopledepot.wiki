@@ -1,5 +1,5 @@
 <details>
-<summary>Github Copilot discussion</summary>
+<summary>Github Copilot/ChatGPT discussion</summary>
 
 ethanstrominger: ethanstrominger: ethanstrominger: I want to implement security in a Django API server.
 
