@@ -58,22 +58,18 @@ Here is the step-by-step plan:
 5. Customize the Django admin to use the same permission checks as the API.
 
 Here is the code:
-
 ```python
+# constants.py
+# Define constants for field names
+FIELDS_ALL = ['name', 'contact_info', 'roleassignments']
+FIELDS_BASIC = ['name', 'roleassignments']
+
 # models.py
 from django.db import models
 from django.contrib.auth.models import AbstractUser
 
-class User(AbstractUser):
-    # Additional field for User model
-    contact_info = models.TextField()
-
 class Role(models.Model):
     # Role model with a name field
-    name = models.CharField(max_length=255)
-
-class Project(models.Model):
-    # Project model with a name field
     name = models.CharField(max_length=255)
 
 class RoleAssignment(models.Model):
@@ -99,13 +95,13 @@ class UserBasicSerializer(serializers.ModelSerializer):
     # Serializer for basic user info
     class Meta:
         model = User
-        fields = ['name', 'roleassignments']
+        fields = FIELDS_BASIC
 
 class UserContactSerializer(serializers.ModelSerializer):
     # Serializer for user info including contact info
     class Meta:
         model = User
-        fields = ['name', 'contact_info', 'roleassignments']
+        fields = FIELDS_ALL
 
 # views.py
 from rest_framework import viewsets
@@ -137,9 +133,7 @@ class UserContactViewSet(viewsets.ModelViewSet):
 # admin.py
 from django.contrib import admin
 
-# Define constants for field names
-FIELDS_ALL = ['name', 'contact_info', 'roleassignments']
-FIELDS_BASIC = ['name', 'roleassignments']
+
 
 class UserAdmin(admin.ModelAdmin):
     # Custom UserAdmin to control what info is displayed based on requester's roles
