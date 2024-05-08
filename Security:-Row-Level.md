@@ -4,7 +4,7 @@
 ethanstrominger: ethanstrominger: ethanstrominger: I want to implement security in a Django API server.
 
 Given the following tables:
-
+ChatGPT
 - PracticeArea
 - Project
 - User: includes name and contact info
