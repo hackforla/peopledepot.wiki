@@ -102,7 +102,9 @@ class UserSerializer(serializers.ModelSerializer):
     class Meta:
         model = User
         # The fields are determined by the get_fields function
-        fields = lambda serializer: get_fields(serializer.context['request'].user, serializer.instance)
+        request_user = serializer.context['user']
+        user_to_serialize = serializer.instance
+        fields = lambda serializer: get_fields(request_user, user_to_serialize)
 ```
 </details>
 <details>
