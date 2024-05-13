@@ -145,7 +145,7 @@ Finally, we register the `User` model with the `UserAdmin` admin model. This tel
 </details>
 </details>
 <details>
-<Summary>Delete, update, create APIs
+<summary>Delete, update, create APIs</summary>
 For the delete API only requesters who are super users can delete a user.
 
 If user is doing an update, the following restrictions apply:
