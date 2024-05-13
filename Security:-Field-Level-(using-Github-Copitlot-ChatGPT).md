@@ -144,6 +144,100 @@ In the `get_fieldsets` method, we call the `get_fields` function we defined earl
 Finally, we register the `User` model with the `UserAdmin` admin model. This tells Django to use `UserAdmin` when displaying the `User` model in the admin site.
 </details>
 </details>
+<details>
+<Summary>Delete, update, create APIs
+For the delete API only requesters who are super users can delete a user.
+
+If user is doing an update, the following restrictions apply:
+- requesters that are a super user can update all fields.  The request should only include allowed fields
+- requesters with a role assignment of adminProject can update non-sensitive info for users if the project for the adminProject role assignment for the requester matches the project of a role assignment for the user
+- otherwise, update is not allowed
+
+
+Requester must have a role assignment where role name = adminProject and the project for that role assignment matches the project of one of the user's role assignment.  Can you also reuse code for this restriction in the serializer?
+
+If requester is doing an update, the following restrictions apply:
+- requesters that are a super user can update all fields.  The request should only include allowed fields
+- requesters with a role assignment of adminProject can update all info for users if the project for the adminProject role assignment for the requester matches the project of a role assignment for the user
+- otherwise, create is not allowed
+
+
+
+Same restrictions for creating a user.
+
+===================================
+```python
+from rest_framework import views, permissions, status
+from rest_framework.response import Response
+
+# This function checks if the authenticated user has a 'adminProject' role for the same project as the user object.
+def has_admin_project_role_for_same_project(requester, user):
+    requester_projects = Project.objects.filter(roleassignment__user=requester, roleassignment__role__name='adminProject')
+    return user.roleassignment_set.filter(project__in=requester_projects).exists()
+
+# This is the main view for handling User objects.
+class UserView(views.APIView):
+    permission_classes = [permissions.IsAuthenticated, IsVerified]
+
+    # This method returns the fields that the authenticated user is allowed to update or create.
+    def get_allowed_fields(self):
+        if self.request.user.is_superuser:
+            return ['name', 'github_handle', 'slack_handle', 'email', 'phone', 'texting_ok']
+        elif has_admin_project_role_for_same_project(self.request.user, self.get_object()):
+            return ['name', 'github_handle', 'slack_handle']
+        else:
+            return []
+
+    # This method checks if the request includes any fields that are not allowed.
+    def check_allowed_fields(self, request, allowed_fields):
+        for field in request.data.keys():
+            if field not in allowed_fields:
+                return False, Response({'detail': f'Field {field} is not allowed. Allowed fields include {allowed_fields}'}, status=status.HTTP_400_BAD_REQUEST)
+        return True, None
+
+    # This method handles the creation of a new User object.
+    def create(self, request, format=None):
+        allowed_fields = self.get_allowed_fields()
+        if not allowed_fields:
+            return Response(status=status.HTTP_403_FORBIDDEN)
+        is_allowed, response = self.check_allowed_fields(request, allowed_fields)
+        if not is_allowed:
+            return response
+        user = User()
+        for field, value in request.data.items():
+            if field in allowed_fields:
+                setattr(user, field, value)
+        user.save()
+        return Response(UserSerializer(user).data)
+
+    # This method handles the updating of an existing User object.
+    def update(self, request, pk, format=None):
+        user = self.get_object(pk)
+        allowed_fields = self.get_allowed_fields()
+        if not allowed_fields:
+            return Response(status=status.HTTP_403_FORBIDDEN)
+        is_allowed, response = self.check_allowed_fields(request, allowed_fields)
+        if not is_allowed:
+            return response
+        for field, value in request.data.items():
+            if field in allowed_fields:
+                setattr(user, field, value)
+        user.save()
+        return Response(UserSerializer(user).data)
+
+    # This method handles the deletion of a User object.
+    def delete(self, request, pk, format=None):
+        user = self.get_object(pk)
+        if not has_admin_project_role_for_same_project(self.request.user, user):
+            return Response(status=status.HTTP_403_FORBIDDEN)
+        user.delete()
+        return Response(status=status.HTTP_204_NO_CONTENT)
+```
+
+In the `create` and `update` methods, we first get the allowed fields for the authenticated user. If there are no allowed fields, we return a 403 Forbidden response. We then check if the request includes any fields that are not allowed. If it does, we return a 400 Bad Request response with an error message that includes the list of allowed fields. If all the keys are in the allowed fields, we create or update the user. We use `setattr` to set the value of each field, and then we save the user. After creating or updating the user, we return the serialized user data.
+
+In the `delete` method, we first check if the authenticated user has a 'adminProject' role for the same project as the user object. If they do not, we return a 403 Forbidden response. If they do, we delete the user and return a 204 No Content response.
+</details>
 </details>
 <details>
 <summary>Github Copilot/ChatGPT 4.0 Discussion</summary>
