@@ -123,8 +123,9 @@ The `UserSerializer` class is a serializer for the `User` model. It uses the `ge
 
 The `UserView` class is a view that returns a list of all users. It uses the `IsVerified` permission class to restrict access to only authenticated and verified users. It gets all users, serializes the data using `UserSerializer`, and returns the serialized data.
 </details>
+</details>
 <details>
-<summary>Django Admin</summary>
+<summary>Django Admin for Read</summary>
 To enforce the same field and permission restrictions in Django admin, you can override the `get_fieldsets` methods in the admin model. 
 
 Here's the Python code:
@@ -142,6 +143,7 @@ admin.site.register(User, UserAdmin)
 In the `get_fieldsets` method, we call the `get_fields` function we defined earlier, passing in the authenticated user and the user object being displayed. This function returns the fields that the authenticated user is allowed to see for the user object. We then return a list of fieldsets, where each fieldset is a tuple of a name and a dictionary. The dictionary has a 'fields' key, which maps to the list of fields.
 
 Finally, we register the `User` model with the `UserAdmin` admin model. This tells Django to use `UserAdmin` when displaying the `User` model in the admin site.
+</details>
 </details>
 </details>
 <details>
