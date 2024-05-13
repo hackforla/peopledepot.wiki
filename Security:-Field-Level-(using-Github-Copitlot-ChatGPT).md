@@ -65,13 +65,13 @@ class IsVerified(permissions.BasePermission):
 
 ```python
 # Standalone function to determine fields
-def get_fields(request_user, user):
+def get_fields(request_user, selected_user):
     # If the requester is a global admin, they can see all fields
     if request_user.is_superuser:
         return ['name', 'github_handle', 'slack_handle', 'email', 'phone', 'texting_ok']
     # If the requester is a project admin, they can see all fields for users associated with their projects
     elif request_user.roleassignment_set.filter(role__name='adminProject'):
-        projects = Project.objects.filter(roleassignment__user=request_user, roleassignment__role__name='adminProject')
+        projects = Project.objects.filter(roleassignment__user=selected_user, roleassignment__role__name='adminProject')
         if user.roleassignment_set.filter(project__in=projects).exists():
             return ['name', 'github_handle', 'slack_handle', 'email', 'phone', 'texting_ok']
     # If the requester has a role in a project, they can see non-sensitive info for users associated with their projects
@@ -79,6 +79,18 @@ def get_fields(request_user, user):
         return ['name', 'github_handle', 'slack_handle']
     # If none of the above conditions are met, no fields are displayed
     return []
+
+def has_admin_project_role(self, request_user):
+    # This method checks if the requester has a 'adminProject' role assignment.
+    # RoleAssignment.objects.filter(user=request_user, role__name='adminProject') gets all the 'adminProject' role assignments for the requester.
+    # .exists() checks if there is at least one such role assignment.
+    return RoleAssignment.objects.filter(user=request_user, role__name='adminProject').exists()
+
+# This function checks if the authenticated user has a 'adminProject' role for the same project as the user object.
+def has_admin_project_role_for_same_project(requester, user):
+    requester_projects = Project.objects.filter(roleassignment__user=requester, roleassignment__role__name='adminProject')
+    return user.roleassignment_set.filter(project__in=requester_projects).exists()
+
 ```
 </details>
 <details>
@@ -170,11 +182,6 @@ Same restrictions for creating a user.
 from rest_framework import views, permissions, status
 from rest_framework.response import Response
 
-# This function checks if the authenticated user has a 'adminProject' role for the same project as the user object.
-def has_admin_project_role_for_same_project(requester, user):
-    requester_projects = Project.objects.filter(roleassignment__user=requester, roleassignment__role__name='adminProject')
-    return user.roleassignment_set.filter(project__in=requester_projects).exists()
-
 # This is the main view for handling User objects.
 class UserView(views.APIView):
     permission_classes = [permissions.IsAuthenticated, IsVerified]
@@ -240,51 +247,8 @@ In the `delete` method, we first check if the authenticated user has a 'adminPro
 </details>
 <details>
 <summary>Django Admin for Create, Update, Delete</summary>
-ethanstrominger: How do I impose the same restrictions for Django admin?
 
-GitHub Copilot: To impose the same restrictions in Django admin, you can override the `get_queryset`, `has_add_permission`, `has_change_permission`, and `has_delete_permission` methods in your `ModelAdmin` subclass. Here's an example:
-
-```python
-from django.contrib import admin
-from .models import User, Project, RoleAssignment
-
-class UserAdmin(admin.ModelAdmin):
-    def get_queryset(self, request):
-        qs = super().get_queryset(request)
-        if request.user.is_superuser:
-            return qs
-        return qs.filter(roleassignment__project__in=Project.objects.filter(roleassignment__user=request.user, roleassignment__role__name='adminProject'))
-
-    def has_add_permission(self, request):
-        return request.user.is_superuser or RoleAssignment.objects.filter(user=request.user, role__name='adminProject').exists()
-
-    def has_change_permission(self, request, obj=None):
-        if request.user.is_superuser:
-            return True
-        if obj is None:
-            return True
-        return obj.roleassignment_set.filter(project__in=Project.objects.filter(roleassignment__user=request.user, roleassignment__role__name='adminProject')).exists()
-
-    def has_delete_permission(self, request, obj=None):
-        if request.user.is_superuser:
-            return True
-        if obj is None:
-            return False
-        return obj.roleassignment_set.filter(project__in=Project.objects.filter(roleassignment__user=request.user, roleassignment__role__name='adminProject')).exists()
-
-admin.site.register(User, UserAdmin)
-```
-
-In the `get_queryset` method, we filter the users that the admin can see. If the admin is a superuser, they can see all users. Otherwise, they can only see users who have a 'adminProject' role for the same project as the admin.
-
-In the `has_add_permission` method, we allow the admin to add a user if they are a superuser or if they have a 'adminProject' role.
-
-In the `has_change_permission` and `has_delete_permission` methods, we allow the admin to change or delete a user if they are a superuser or if they have a 'adminProject' role for the same project as the user. If `obj` is `None`, that means the permissions are being checked for the change or delete view itself, not for a specific object. In that case, we return `True` for `has_change_permission` and `False` for `has_delete_permission`.
-
-ethanstrominger: Can you share code for obj.roleassignment_set.filter(project__in=Project.objects.filter(roleassignment__user=request.user, roleassignment__role__name='adminProject')).exists() and add comments to code?    Also, can you share code between has_add_permision and has_change_permission/has_add_permission for the roleassignment filter?  Please comment code.
-
-
-GitHub Copilot: Sure, here's the code for `obj.roleassignment_set.filter(project__in=Project.objects.filter(roleassignment__user=request.user, roleassignment__role__name='adminProject')).exists()` with comments:
+In the `has_change_permission` and `has_delete_permission` methods, we allow the admin to change or delete a user if they are a superuser or if they have a 'adminProject' role for the same project as the user. If `obj` is `None`, that means the permissions are being checked for the change or delete view itself, not for a specific object. In that case, 
 
 ```python
 # This line of code checks if the user object (obj) has a role assignment for a project that the requester also has a 'adminProject' role assignment for.
@@ -293,6 +257,7 @@ GitHub Copilot: Sure, here's the code for `obj.roleassignment_set.filter(project
 # project__in=Project.objects.filter(...) filters these role assignments to only include those where the project is one of the projects that the requester has a 'adminProject' role assignment for.
 # .exists() checks if there is at least one such role assignment.
 
+# utils.py
 has_same_project_admin_role = obj.roleassignment_set.filter(
     project__in=Project.objects.filter(
         roleassignment__user=request.user, 
@@ -303,19 +268,10 @@ has_same_project_admin_role = obj.roleassignment_set.filter(
 
 To share code between `has_add_permission` and `has_change_permission`/`has_delete_permission`, you can create a helper method that checks if the requester has a 'adminProject' role assignment:
 
-```python
-def has_admin_project_role(self, request):
-    # This method checks if the requester has a 'adminProject' role assignment.
-    # RoleAssignment.objects.filter(user=request.user, role__name='adminProject') gets all the 'adminProject' role assignments for the requester.
-    # .exists() checks if there is at least one such role assignment.
-    return RoleAssignment.objects.filter(user=request.user, role__name='adminProject').exists()
-```
-
-Then you can use this method in `has_add_permission`, `has_change_permission`, and `has_delete_permission`:
-
+`
 ```python
 def has_add_permission(self, request):
-    return request.user.is_superuser or self.has_admin_project_role(request)
+    return request.user.is_superuser or self.has_admin_project_role(request.user)
 
 def has_change_permission(self, request, obj=None):
     if request.user.is_superuser:
@@ -352,17 +308,7 @@ ethanstrominger: This coude should be shared: obj.roleassignment_set.filter(
      self.has_admin_project call is redundant in has_change_permission and has_delete as the role assignment check already does this.  I also want to share code where possible with the code for the add, update, and delete restrictions.  Please provide comments.
 
 GitHub Copilot: Sure, you can create a helper method that checks if the user object has a 'adminProject' role assignment for the same project as the requester. This method can be used in `has_change_permission`, `has_delete_permission`, and the `create`, `update`, and `delete` methods in the `UserView` class.
-
-Here's the helper method:
-
-```python
-def has_admin_project_role_for_same_project(requester, user):
-    # This function checks if the authenticated user has a 'adminProject' role for the same project as the user object.
-    # requester_projects = Project.objects.filter(roleassignment__user=requester, roleassignment__role__name='adminProject') gets all the projects that the requester has a 'adminProject' role assignment for.
-    # user.roleassignment_set.filter(project__in=requester_projects).exists() checks if the user object has a role assignment for at least one of these projects.
-    requester_projects = Project.objects.filter(roleassignment__user=requester, roleassignment__role__name='adminProject')
-    return user.roleassignment_set.filter(project__in=requester_projects).exists()
-```
+``
 
 Then you can use this method in `has_change_permission` and `has_delete_permission`:
 
@@ -659,6 +605,8 @@ class RoleAssignment(models.Model):
     project = models.ForeignKey(Project, on_delete=models.CASCADE)
     user = models.ForeignKey(User, on_delete=models.CASCADE)
     role = models.ForeignKey(Role, on_delete=models.CASCADE)
+
+# utils.py
 
 # Custom permission class
 class IsVerified(permissions.BasePermission):
