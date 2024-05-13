@@ -47,19 +47,23 @@ class RoleAssignment(models.Model):
     project = models.ForeignKey(Project, on_delete=models.CASCADE)
     user = models.ForeignKey(User, on_delete=models.CASCADE)
     role = models.ForeignKey(Role, on_delete=models.CASCADE)
+```
 </details>
 <details>
 <summary> .   - permissions.py</summary>
 
+```python
 # Custom permission class
 class IsVerified(permissions.BasePermission):
     # This method checks if the requester is verified
     def has_permission(self, request, view):
         return request.user and request.user.verified
-
+```
 </details>
 <details>
 <summary> .   - utils.py</summary>
+
+```python
 # Standalone function to determine fields
 def get_fields(request_user, user):
     # If the requester is a global admin, they can see all fields
@@ -75,20 +79,24 @@ def get_fields(request_user, user):
         return ['name', 'github_handle', 'slack_handle']
     # If none of the above conditions are met, no fields are displayed
     return []
+```
 </details>
 <details>
 <summary> .   - serializers.py</summary>
 
+```python
 # Serializer
 class UserSerializer(serializers.ModelSerializer):
     class Meta:
         model = User
         # The fields are determined by the get_fields function
         fields = lambda serializer: get_fields(serializer.context['request'].user, serializer.instance)
+```
 </details>
 <details>
 <summary> .   - views.py</summary>
 
+```python
 # View
 class UserView(views.APIView):
     # Only authenticated and verified users can access this view
