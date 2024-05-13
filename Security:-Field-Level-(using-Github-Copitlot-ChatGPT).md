@@ -144,7 +144,6 @@ In the `get_fieldsets` method, we call the `get_fields` function we defined earl
 
 Finally, we register the `User` model with the `UserAdmin` admin model. This tells Django to use `UserAdmin` when displaying the `User` model in the admin site.
 </details>
-</details>
 <details>
 <summary>Delete, update, create APIs</summary>
 For the delete API only requesters who are super users can delete a user.
@@ -238,7 +237,6 @@ class UserView(views.APIView):
 In the `create` and `update` methods, we first get the allowed fields for the authenticated user. If there are no allowed fields, we return a 403 Forbidden response. We then check if the request includes any fields that are not allowed. If it does, we return a 400 Bad Request response with an error message that includes the list of allowed fields. If all the keys are in the allowed fields, we create or update the user. We use `setattr` to set the value of each field, and then we save the user. After creating or updating the user, we return the serialized user data.
 
 In the `delete` method, we first check if the authenticated user has a 'adminProject' role for the same project as the user object. If they do not, we return a 403 Forbidden response. If they do, we delete the user and return a 204 No Content response.
-</details>
 </details>
 </details>
 <details>
