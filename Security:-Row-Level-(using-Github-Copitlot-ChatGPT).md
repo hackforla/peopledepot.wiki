@@ -12,22 +12,18 @@ ethanstrominger: Given the following tables:
 
 Read API
 
-I want to create APIs to fetch user name of users and another API to fetch name and contact info of users.
+I want to create APIs to fetch user name of users and another API to fetch name and contact info of users.  Non-sensitive information is user name, Slack and Github handle, and role assignments.  Sensitive information is email, phone number, and texting ok.
 
 Requirements are as follows:
-- global admin can see user name, contact info, and all role assignments for everybody
-- a requester who is a project admin can see user name, contact info, and all role assignments for all users associated with the project(s) for which the requester is also a project admin
-- a requester can see user name, contact info, and all role assignments for all users associated with the project(s) for which the requester has an associated role
+- global admin can see all information for everybody
+- a requester can see all information for users associated with the project(s) for which the requester is also a project admin
+- a requester can see non-sensitive info for all users associated with the project(s) for which the requester has an associated role
 
 Here is an example.  Fred is a global admin.  John has a role assignment for project A and role adminProject.  Mary and Lou have role assignments for project A and role viewer.  Linda has a role assignment for project B and role viewer.  
 - users api
-`  - Fred can see name and role assignments for everybody.
-  - John should be able to see name and role assignments for everybody. 
-  - Mary and Lou should be able to see name for everyone assigned to the same project (John, Mary, and Lou)
-- users/contact api
-  - Fred can see name, email, and role assignments for everybody
-  - John can see name, email, and contact info for users on his project(s)
-  - Mary and Lou can see no users since they are not project admin for any project 
+`  - Fred can see all information for everybody.
+  - John can see all information for Mary and Lou who are on project A and non sensitive information for Linda who is on project B.
+  - Mary, Lou, and John should be able to see non sensitive information for everybody
 
 The same rules should apply for Django admin.  Email should be hidden if logged in user does not have privilege to see contact info.
 
@@ -61,8 +57,8 @@ Here is the code:
 ```python
 # constants.py
 # Define constants for field names
-FIELDS_ALL = ['name', 'contact_info', 'roleassignments']
-FIELDS_BASIC = ['name', 'roleassignments']
+FIELDS_BASIC = ['name', 'slackId', 'githubHandle', 'roleassignments']
+FIELDS_ALL = FIELDS_BASIC + ['email', 'phone', 'text_ok']
 
 # models.py
 from django.db import models
@@ -97,7 +93,7 @@ class UserBasicSerializer(serializers.ModelSerializer):
         model = User
         fields = FIELDS_BASIC
 
-class UserContactSerializer(serializers.ModelSerializer):
+class UserAllInfoSerializer(serializers.ModelSerializer):
     # Serializer for user info including contact info
     class Meta:
         model = User
@@ -118,9 +114,9 @@ class UserBasicViewSet(viewsets.ModelViewSet):
         user_projects = RoleAssignment.objects.filter(user=self.request.user).values_list('project', flat=True)
         return User.objects.filter(roleassignments__project__in=user_projects)
 
-class UserContactViewSet(viewsets.ModelViewSet):
+class UserAllInfoViewSet(viewsets.ModelViewSet):
     # ViewSet for /users/contact endpoint
-    serializer_class = UserContactSerializer
+    serializer_class = UserAllInfoSerializer
     permission_classes = [IsAdminOrProjectAdmin]
 
     def get_queryset(self):
@@ -156,12 +152,12 @@ admin.site.register(User, UserAdmin)
 # urls.py
 from django.urls import path, include
 from rest_framework.routers import DefaultRouter
-from .views import UserBasicViewSet, UserContactViewSet
+from .views import UserBasicViewSet, UserAllInfoViewSet
 
 router = DefaultRouter()
 # Register the ViewSets with the router
 router.register(r'users/basic', UserBasicViewSet)
-router.register(r'users/contact', UserContactViewSet)
+router.register(r'users/contact', UserAllInfoViewSet)
 
 urlpatterns = [
     # Include the router's URLs in the urlpatterns
@@ -274,7 +270,7 @@ class UserBasicSerializer(serializers.ModelSerializer):
         model = User
         fields = ['name', 'roleassignments']
 
-class UserContactSerializer(serializers.ModelSerializer):
+class UserAllInfoSerializer(serializers.ModelSerializer):
     class Meta:
         model = User
         fields = ['name', 'contact_info', 'roleassignments']
@@ -287,9 +283,9 @@ class UserBasicViewSet(viewsets.ModelViewSet):
     serializer_class = UserBasicSerializer
     permission_classes = [IsAdminOrProjectAdmin]
 
-class UserContactViewSet(viewsets.ModelViewSet):
+class UserAllInfoViewSet(viewsets.ModelViewSet):
     queryset = User.objects.all()
-    serializer_class = UserContactSerializer
+    serializer_class = UserAllInfoSerializer
     permission_classes = [IsAdminOrProjectAdmin]
 
 # admin.py
@@ -322,18 +318,18 @@ GitHub Copilot: Sure, here is the code for `urls.py`:
 # urls.py
 from django.urls import path, include
 from rest_framework.routers import DefaultRouter
-from .views import UserBasicViewSet, UserContactViewSet
+from .views import UserBasicViewSet, UserAllInfoViewSet
 
 router = DefaultRouter()
 router.register(r'users/basic', UserBasicViewSet)
-router.register(r'users/contact', UserContactViewSet)
+router.register(r'users/contact', UserAllInfoViewSet)
 
 urlpatterns = [
     path('', include(router.urls)),
 ]
 ```
 
-In this code, we are using Django Rest Framework's `DefaultRouter` to automatically generate the URL routes for our views. We register our `UserBasicViewSet` and `UserContactViewSet` with the router, which will create routes for all the standard actions (list, create, retrieve, update, delete). The `include(router.urls)` line then includes all these routes in our URL configuration.
+In this code, we are using Django Rest Framework's `DefaultRouter` to automatically generate the URL routes for our views. We register our `UserBasicViewSet` and `UserAllInfoViewSet` with the router, which will create routes for all the standard actions (list, create, retrieve, update, delete). The `include(router.urls)` line then includes all these routes in our URL configuration.
 
 ethanstrominger: This criteria is not satisfied:   /users/basic shows user roles for users that have a role assignment where project matches one of the role assignments of the requester
 
@@ -463,7 +459,7 @@ class UserBasicSerializer(serializers.ModelSerializer):
         model = User
         fields = ['name', 'roleassignments']
 
-class UserContactSerializer(serializers.ModelSerializer):
+class UserAllInfoSerializer(serializers.ModelSerializer):
     # Serializer for user info including contact info
     class Meta:
         model = User
@@ -484,9 +480,9 @@ class UserBasicViewSet(viewsets.ModelViewSet):
         user_projects = RoleAssignment.objects.filter(user=self.request.user).values_list('project', flat=True)
         return User.objects.filter(roleassignments__project__in=user_projects)
 
-class UserContactViewSet(viewsets.ModelViewSet):
+class UserAllInfoViewSet(viewsets.ModelViewSet):
     # ViewSet for /users/contact endpoint
-    serializer_class = UserContactSerializer
+    serializer_class = UserAllInfoSerializer
     permission_classes = [IsAdminOrProjectAdmin]
 
     def get_queryset(self):
@@ -524,12 +520,12 @@ admin.site.register(User, UserAdmin)
 # urls.py
 from django.urls import path, include
 from rest_framework.routers import DefaultRouter
-from .views import UserBasicViewSet, UserContactViewSet
+from .views import UserBasicViewSet, UserAllInfoViewSet
 
 router = DefaultRouter()
 # Register the ViewSets with the router
 router.register(r'users/basic', UserBasicViewSet)
-router.register(r'users/contact', UserContactViewSet)
+router.register(r'users/contact', UserAllInfoViewSet)
 
 urlpatterns = [
     # Include the router's URLs in the urlpatterns
