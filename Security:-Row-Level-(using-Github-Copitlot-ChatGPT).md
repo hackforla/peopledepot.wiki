@@ -3,7 +3,7 @@
 <details>
 <summary>. - Read API</summary>
 
-ethanstrominger: ethanstrominger: Given the following tables:
+Given the following tables:
 - PracticeArea
 - Project
 - User: includes name, github handle, Slack handle, email, phone, texting ok, and verified which is a boolean
@@ -17,39 +17,22 @@ I want to create APIs to fetch user name of users and another API to fetch name 
 Requirements are as follows:
 - global admin can see all information for everybody
 - a requester can see all information for users associated with the project(s) for which the requester is also a project admin
-- a requester can see non-sensitive info for all users if they have been verified
+- a requester can see non-sensitive info for all users if the requester has been verified
 
 I want the query for determining what rows are returned to be in a stand alone function so that Django Admin can use it and it is easier to modify.  I want the code for determining what fields are to be displayed in a stand alone function so that Django admin can use it and it is easier to modify.
 
-Please add useful comments in the code and explain the code.
-
-GitHub Copilot: To implement this, we will use Django's ORM to create the models and Django Rest Framework (DRF) to create the APIs. We will create two standalone functions: one for determining the rows to be returned and another for determining the fields to be displayed.
-
-Here is the pseudocode:
-
-1. Define the models for PracticeArea, Project, User, Role, and RoleAssignment.
-2. Create a function `get_queryset` that takes a user as input and returns a queryset of users based on the requirements.
-3. Create a function `get_fields` that takes a user as input and returns a list of fields to be displayed based on the requirements.
-4. Create a serializer `UserSerializer` that uses `get_fields` to determine the fields to be displayed.
-5. Create a view `UserView` that uses `get_queryset` to determine the queryset and `UserSerializer` to serialize the data.
-6. Register the view with a URL in urls.py.
-
-Here is the Python code:
+<details>
+<summary> .   - models.py</summary>
 
 ```python
 from django.db import models
 from rest_framework import serializers, views, permissions
 from rest_framework.response import Response
 
-# Define the models
-class PracticeArea(models.Model):
-    pass
-
-class Project(models.Model):
-    pass
 
 class Role(models.Model):
-    pass
+    # Add fields as needed
+    name = models.CharField(max_length=100)
 
 class User(models.Model):
     name = models.CharField(max_length=100)
@@ -64,192 +47,9 @@ class RoleAssignment(models.Model):
     project = models.ForeignKey(Project, on_delete=models.CASCADE)
     user = models.ForeignKey(User, on_delete=models.CASCADE)
     role = models.ForeignKey(Role, on_delete=models.CASCADE)
-
-# Standalone function to determine queryset
-def get_queryset(request_user):
-    if request_user.is_superuser:  # global admin
-        return User.objects.all()
-    elif request_user.roleassignment_set.filter(role__name='admin'):  # project admin
-        projects = Project.objects.filter(roleassignment__user=request_user, roleassignment__role__name='admin')
-        return User.objects.filter(roleassignment__project__in=projects)
-    else:  # other users
-        return User.objects.filter(verified=True)
-
-# Standalone function to determine fields
-def get_fields(request_user):
-    if request_user.is_superuser or request_user.roleassignment_set.filter(role__name='admin'):
-        return ['name', 'github_handle', 'slack_handle', 'email', 'phone', 'texting_ok']
-    else:
-        return ['name', 'github_handle', 'slack_handle']
-
-# Serializer
-class UserSerializer(serializers.ModelSerializer):
-    class Meta:
-        model = User
-        fields = get_fields
-
-# View
-class UserView(views.APIView):
-    permission_classes = [permissions.IsAuthenticated]
-
-    def get(self, request):
-        queryset = get_queryset(request.user)
-        serializer = UserSerializer(queryset, many=True)
-        return Response(serializer.data)
-```
-
-In `urls.py`, you would add:
-
-```python
-from django.urls import path
-from .views import UserView
-
-urlpatterns = [
-    path('users/', UserView.as_view(), name='user-list'),
-]
-```
-
-This code creates the necessary models, standalone functions, serializer, and view. The `get_queryset` function determines which users to return based on the requester's role, and the `get_fields` function determines which fields to display. The `UserSerializer` uses `get_fields` to determine the fields, and the `UserView` uses `get_queryset` to determine the queryset. The view is then registered with a URL.
-
-ethanstrominger: Query in get_fields is not correct.  Requester must have a role assignment of adminProject and the project for that role assignment must match a role assignment for the user being displayed.
-
-GitHub Copilot: You're right, I apologize for the oversight. We need to adjust the `get_queryset` and `get_fields` functions to account for the project-specific admin role. 
-
-Here's the corrected pseudocode:
-
-1. In `get_queryset`, if the requester is a project admin, get the projects where the requester has a 'project admin' role. Then, return users who have a role assignment in any of these projects.
-2. In `get_fields`, if the requester is a project admin, get the projects where the requester has a 'project admin' role. If the user being displayed has a role assignment in any of these projects, display all fields. Otherwise, display only non-sensitive fields.
-
-Here's the corrected Python code:
-
-```python
-# Standalone function to determine queryset
-def get_queryset(request_user):
-    if request_user.is_superuser:  # global admin
-        return User.objects.all()
-    elif request_user.roleassignment_set.filter(role__name='adminProject'):  # project admin
-        projects = Project.objects.filter(roleassignment__user=request_user, roleassignment__role__name='adminProject')
-        return User.objects.filter(roleassignment__project__in=projects)
-    else:  # other users
-        return User.objects.filter(roleassignment__project__in=Project.objects.filter(roleassignment__user=request_user))
-
-# Standalone function to determine fields
-def get_fields(request_user, user):
-    if request_user.is_superuser:  # global admin
-        return ['name', 'github_handle', 'slack_handle', 'email', 'phone', 'texting_ok']
-    elif request_user.roleassignment_set.filter(role__name='adminProject'):  # project admin
-        projects = Project.objects.filter(roleassignment__user=request_user, roleassignment__role__name='adminProject')
-        if user.roleassignment_set.filter(project__in=projects).exists():
-            return ['name', 'github_handle', 'slack_handle', 'email', 'phone', 'texting_ok']
-    return ['name', 'github_handle', 'slack_handle']
-
-# Serializer
-class UserSerializer(serializers.ModelSerializer):
-    class Meta:
-        model = User
-        fields = lambda serializer: get_fields(serializer.context['request'].user, serializer.instance)
-```
-
-In the `get_queryset` function, we now filter the projects where the requester has a 'project admin' role. We then return users who have a role assignment in any of these projects. In the `get_fields` function, we do the same, but we also check if the user being displayed has a role assignment in any of these projects. If they do, we display all fields. Otherwise, we display only non-sensitive fields. The `fields` option in the `UserSerializer` now uses a lambda function to call `get_fields` with the correct arguments.
-
-ethanstrominger: No restrictions are required for query that gets users.  DOes this mean we do notneed get_queryset?
-
-GitHub Copilot: Yes, you're correct. If there are no restrictions on which users can be fetched, then we don't need the `get_queryset` function. We can simply use `User.objects.all()` directly in the view to get all users. However, we still need the `get_fields` function to determine which fields to display based on the requester's role and their association with the user being displayed.
-
-Here's the updated Python code:
-
-```python
-# Standalone function to determine fields
-def get_fields(request_user, user):
-    if request_user.is_superuser:  # global admin
-        return ['name', 'github_handle', 'slack_handle', 'email', 'phone', 'texting_ok']
-    elif request_user.roleassignment_set.filter(role__name='adminProject'):  # project admin
-        projects = Project.objects.filter(roleassignment__user=request_user, roleassignment__role__name='adminProject')
-        if user.roleassignment_set.filter(project__in=projects).exists():
-            return ['name', 'github_handle', 'slack_handle', 'email', 'phone', 'texting_ok']
-    elif user.roleassignment_set.filter(project__in=Project.objects.filter(roleassignment__user=request_user)).exists():
-        return ['name', 'github_handle', 'slack_handle']
-    return []
-
-# Serializer
-class UserSerializer(serializers.ModelSerializer):
-    class Meta:
-        model = User
-        fields = lambda serializer: get_fields(serializer.context['request'].user, serializer.instance)
-
-# View
-class UserView(views.APIView):
-    permission_classes = [permissions.IsAuthenticated]
-
-    def get(self, request):
-        queryset = User.objects.all()
-        serializer = UserSerializer(queryset, many=True)
-        return Response(serializer.data)
-```
-
-In the `get_fields` function, we added a new condition to check if the user being displayed has a role assignment in any project where the requester also has a role assignment. If they do, we display the non-sensitive fields. The `UserView` now directly uses `User.objects.all()` to get all users.
-
-ethanstrominger: The UserView should be restricted to cases where the requester has been verified.
-
-GitHub Copilot: To restrict the `UserView` to only verified requesters, we can add a custom permission class. This class will override the `has_permission` method to check if the requester is verified.
-
-Here's the updated Python code:
-
-```python
-from rest_framework import permissions
-
-# Custom permission class
-class IsVerified(permissions.BasePermission):
-    def has_permission(self, request, view):
-        return request.user and request.user.verified
-
-# View
-class UserView(views.APIView):
-    permission_classes = [permissions.IsAuthenticated, IsVerified]
-
-    def get(self, request):
-        queryset = User.objects.all()
-        serializer = UserSerializer(queryset, many=True)
-        return Response(serializer.data)
-```
-
-In the `IsVerified` class, the `has_permission` method returns `True` if the requester is authenticated and verified, and `False` otherwise. The `UserView` now uses this permission class in addition to `IsAuthenticated`, so only authenticated and verified users can access the view.
-
-ethanstrominger: Can you display all the code you suggested below, include comments, and explain.
-
-GitHub Copilot: Sure, here's the complete code with comments and explanations:
-
-```python
-from django.db import models
-from rest_framework import serializers, views, permissions
-from rest_framework.response import Response
-
-# Define the models
-class PracticeArea(models.Model):
-    # Add fields as needed
-    pass
-
-class Project(models.Model):
-    # Add fields as needed
-    pass
-
-class Role(models.Model):
-    # Add fields as needed
-    pass
-
-class User(models.Model):
-    name = models.CharField(max_length=100)
-    github_handle = models.CharField(max_length=100)
-    slack_handle = models.CharField(max_length=100)
-    email = models.EmailField()
-    phone = models.CharField(max_length=20)
-    texting_ok = models.BooleanField()
-    verified = models.BooleanField()
-
-class RoleAssignment(models.Model):
-    project = models.ForeignKey(Project, on_delete=models.CASCADE)
-    user = models.ForeignKey(User, on_delete=models.CASCADE)
-    role = models.ForeignKey(Role, on_delete=models.CASCADE)
+</details>
+<details>
+<summary> .   - permissions.py</summary>
 
 # Custom permission class
 class IsVerified(permissions.BasePermission):
@@ -257,6 +57,9 @@ class IsVerified(permissions.BasePermission):
     def has_permission(self, request, view):
         return request.user and request.user.verified
 
+</details>
+<details>
+<summary> .   - utils.py</summary>
 # Standalone function to determine fields
 def get_fields(request_user, user):
     # If the requester is a global admin, they can see all fields
@@ -272,6 +75,9 @@ def get_fields(request_user, user):
         return ['name', 'github_handle', 'slack_handle']
     # If none of the above conditions are met, no fields are displayed
     return []
+</details>
+<details>
+<summary> .   - serializers.py</summary>
 
 # Serializer
 class UserSerializer(serializers.ModelSerializer):
@@ -279,6 +85,9 @@ class UserSerializer(serializers.ModelSerializer):
         model = User
         # The fields are determined by the get_fields function
         fields = lambda serializer: get_fields(serializer.context['request'].user, serializer.instance)
+</details>
+<details>
+<summary> .   - views.py</summary>
 
 # View
 class UserView(views.APIView):
@@ -323,7 +132,7 @@ class UserAdmin(admin.ModelAdmin):
 
 admin.site.register(User, UserAdmin)
 ```
-
+</details>
 In the `get_queryset` method, we call the `get_queryset` function we defined earlier, passing in the authenticated user. This function returns the queryset of users that the authenticated user is allowed to see.
 
 In the `get_fieldsets` method, we call the `get_fields` function we defined earlier, passing in the authenticated user and the user object being displayed. This function returns the fields that the authenticated user is allowed to see for the user object. We then return a list of fieldsets, where each fieldset is a tuple of a name and a dictionary. The dictionary has a 'fields' key, which maps to the list of fields.
