@@ -1,16 +1,16 @@
 <details>
 <summary>Solution</summary>
 <details>
-<summary>. - Read API</summary>
+<summary>.-- Read API</summary>
 
+<details>
+<summary>Requirements</summary>
 Given the following tables:
 - PracticeArea
 - Project
 - User: includes name, github handle, Slack handle, email, phone, texting ok, and verified which is a boolean
 - Role
 - RoleAssignment - foreign keys to Project, User, and Role
-
-Read API
 
 I want to create APIs to fetch user name of users and another API to fetch name and contact info of users.  Non-sensitive information is user name, Slack and Github handle, and role assignments.  Sensitive information is email, phone number, and texting ok.
 
@@ -19,8 +19,8 @@ Requirements are as follows:
 - a requester can see all information for users associated with the project(s) for which the requester is also a project admin
 - a requester can see non-sensitive info for all users if the requester has been verified
 
-I want the query for determining what rows are returned to be in a stand alone function so that Django Admin can use it and it is easier to modify.  I want the code for determining what fields are to be displayed in a stand alone function so that Django admin can use it and it is easier to modify.
-
+I want the code for determining what fields are to be displayed in a stand alone function so that Django admin can use it and it is easier to modify.
+</details>
 <details>
 <summary> .   - models.py</summary>
 
@@ -110,7 +110,9 @@ class UserView(views.APIView):
         # Return the serialized data
         return Response(serializer.data)
 ```
-
+</details>
+<details>
+<summary>Explanation</summary>
 This code first defines the models for `PracticeArea`, `Project`, `User`, `Role`, and `RoleAssignment`. The `User` model includes fields for name, GitHub handle, Slack handle, email, phone number, texting ok, and verified.
 
 The `IsVerified` class is a custom permission class that checks if the requester is verified. It overrides the `has_permission` method of the `BasePermission` class.
@@ -120,10 +122,10 @@ The `get_fields` function determines which fields to display based on the reques
 The `UserSerializer` class is a serializer for the `User` model. It uses the `get_fields` function to determine the fields to display.
 
 The `UserView` class is a view that returns a list of all users. It uses the `IsVerified` permission class to restrict access to only authenticated and verified users. It gets all users, serializes the data using `UserSerializer`, and returns the serialized data.
-
-ethanstrominger: How do you enforce same field and permission restrictions in Django admin?
-
-GitHub Copilot: To enforce the same field and permission restrictions in Django admin, you can override the `get_queryset` and `get_fieldsets` methods in the admin model. 
+</details>
+<details>
+<summary>Django Admin</summary>
+To enforce the same field and permission restrictions in Django admin, you can override the `get_fieldsets` methods in the admin model. 
 
 Here's the Python code:
 
@@ -140,12 +142,13 @@ class UserAdmin(admin.ModelAdmin):
 
 admin.site.register(User, UserAdmin)
 ```
-</details>
 In the `get_queryset` method, we call the `get_queryset` function we defined earlier, passing in the authenticated user. This function returns the queryset of users that the authenticated user is allowed to see.
 
 In the `get_fieldsets` method, we call the `get_fields` function we defined earlier, passing in the authenticated user and the user object being displayed. This function returns the fields that the authenticated user is allowed to see for the user object. We then return a list of fieldsets, where each fieldset is a tuple of a name and a dictionary. The dictionary has a 'fields' key, which maps to the list of fields.
 
-Finally, we register the `User` model with the `UserAdmin` admin model. This tells Django to use `UserAdmin` when displaying the `User` model in the admin site.</details>
+Finally, we register the `User` model with the `UserAdmin` admin model. This tells Django to use `UserAdmin` when displaying the `User` model in the admin site.
+</details>
+</details>
 </details>
 <details>
 <summary>Github Copilot/ChatGPT 4.0 Discussion</summary>
