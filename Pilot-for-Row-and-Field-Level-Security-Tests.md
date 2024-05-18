@@ -56,9 +56,9 @@ memberProject | Can read basic user info for users on the same project. Cannot u
 
 - Garry AG is admin global
   - [ ] Gary can see all info for all users
+
 - Newbie has no roles
-  - [ ] Newbie can see all data for themselves
-  - [ ] Newbie can't see other information
+  - [ ] Newbie can't see ant data
 
 ### Tasks
 - [ ] Write script to populate test data
