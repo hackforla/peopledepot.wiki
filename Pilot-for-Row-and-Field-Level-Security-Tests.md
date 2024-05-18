@@ -24,21 +24,8 @@ memberProject | Can read basic user info for users on the same project. Cannot u
 - Garry AG is admin global
 - Newbie has no roles
 
-<a name="view-tests-anchor"></a>
-a
-b
-c
-d
-e
-f
-g
-h
 
-
-
-
-
-### View Tests
+### <a name="xxx"/>View Tests
 - website project
   - Wanda  AP is an adminProject for website
     - [ ] Wanda can see all info for website team members (Wanda, Zani, Winona, and Wally)
