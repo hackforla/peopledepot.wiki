@@ -13,12 +13,12 @@ memberProject | Can read basic user info for users on the same project. Cannot u
 
 - website project
   - Wanda  AP is an adminProject for website.
-  - Zani is an adminProject for website (and MemberProject for peopledepot)
+  - Zani is a member Project for website (and teamProject for website)
   - Winona MP is a memberProject for website.
   - Wally MP is a memberProject for website
 - people depot project
   - Patrick AP is an AdminProject for people depot
-  - Zani is a MemberProject for people depot (and adminProject for website)
+  - Zani is an adminProject for people depot (and memberProject for website)
   - Patti MP is a member project for people depot
   - Perry MP is a member project for people depot
 - Garry AG is admin global
@@ -28,15 +28,31 @@ memberProject | Can read basic user info for users on the same project. Cannot u
 ### <a name="view-test-section"/>View Tests
 - website project
   - Wanda  AP is an adminProject for website
-    - [ ] Wanda can see all info for website team members (Wanda, Zani, Winona, and Wally)
-    - [ ] Wanda cannot see users who are only assigned to people depot (Patrick and Patti)
-  - Zani is an adminProject for website (and MemberProject for peopledepot)
-    - [ ] Zani can see all info for website team members (Zani, Winona, and Wally)
-    - [ ] Zani can see basic info for people depot team members (Patrick and Patti)
-  - Winona MP is a memberProject for website 
-    - [ ] Winona can see basic info for website team members (Wanda, Zani, Winona, and Wally) 
-    - [ ] Winona can't see sensitive info for website team members (Wanda, Zani, Winona, and Wally)
-    - [ ] Wanda can't see users who are only assigned to people depot (Patrick and Patti) 
+    - /user api
+      - [ ] Wanda can see all info for website team members Zani and Wally
+      - [ ] Wanda cannot see user Patrick who is only assigned to people depot
+    - /user/<uuid> and /user/username=<username>
+      - [ ] should get all info for Winona who is on same team
+      - [ ] should not get Patrick who is on a different team
+  - Zani is an adminProject for people depot (and MemberProject for website)
+    - /user api
+      - [ ] Zani can see all info for people depot team member Patrick
+      - [ ] Zani can see basic info for website team member Wally
+      - [ ] Zani should not see sensitive info for website team member Wally
+    - /user/<uuid> and /user/username=<username>
+      - [ ] Zani can see all info for people depot team member Patrick
+      - [ ] Zani can see basic info for website team member Wally
+      - [ ] Zani should not see sensitive info for website team member Wally
+  - Winona MP is a memberProject for website
+    - /user 
+      - [ ] Winona can see basic info for website team members (Wally) 
+      - [ ] Winona can't see sensitive info for website team members, including herself (Winona, Wally)
+      - [ ] Winona can't see users who are only assigned to people depot (Patti) 
+    - /user/<uuid> and /user/username=<username>
+      - [ ] Winona can see basic info for website team members (Wally) 
+      - [ ] Winona can't see sensitive info for website team members, including herself (Winona, Wally)
+      - [ ] Winona can't see users who are only assigned to people depot (Patti) 
+
 
 - Garry AG is admin global
   - [ ] Gary can see all info for all users
