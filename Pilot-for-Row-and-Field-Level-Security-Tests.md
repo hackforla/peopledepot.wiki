@@ -25,7 +25,7 @@ memberProject | Can read basic user info for users on the same project. Cannot u
 - Newbie has no roles
 
 
-### <a name="xxx"/>View Tests
+### <a name="view-test-section"/>View Tests
 - website project
   - Wanda  AP is an adminProject for website
     - [ ] Wanda can see all info for website team members (Wanda, Zani, Winona, and Wally)
@@ -45,4 +45,5 @@ memberProject | Can read basic user info for users on the same project. Cannot u
   - [ ] Newbie can't see other information
 
 ### Tasks
-- [ ] Write tests 
+- [ ] Write View Tests specified in Wiki
+- 
