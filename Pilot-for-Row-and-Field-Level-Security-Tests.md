@@ -25,6 +25,7 @@ memberProject | Can read basic user info for users on the same project. Cannot u
 - Newbie has no roles
 
 <a>view-tests</a>
+
 ### View Tests
 - website project
   - Wanda  AP is an adminProject for website
