@@ -45,5 +45,6 @@ memberProject | Can read basic user info for users on the same project. Cannot u
   - [ ] Newbie can't see other information
 
 ### Tasks
-- [ ] Write View Tests specified in Wiki
-- 
+- [ ] Write script to populate test data
+- [ ] Write View Tests specified in [Wiki](https://github.com/hackforla/peopledepot/wiki/Pilot-for-Row-and-Field-Level-Security-Tests)
+- [ ] Implement
