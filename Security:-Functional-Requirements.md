@@ -1,71 +1,59 @@
 ## Functional Security Requirements
 
-### unverifiedUser
+### System Fields
+The following fields are not updateable:
 
-1. Update any user information for themselves
-    - name
-    - phone
-    - texting_ok
-    - email
+For a list of updateable fields, see:
 
-### memberGeneral
+All users can view and update iany fields about themselves uaing /me
 
-1. same as unverifiedUser
+### Unverified User (Flag)
+- View User: Only themselves
+- Update User: Only themselves
+- Create: No
+- Delete: No
+- Assign Project Role: No
+- De-assign Project Role: No
 
-### memberProject
+### Verified User (General Member?)
 
-1. See the names of the other team members and their
-    - name practice area (tells you if they are a designer, researcher, PM, etc.)
-    - permission type (tells you their role on the team)
-- Converse:
-  - Cannot see name, practice area, and permission_type
+Same as unverified user:
+- View User: Only themselves
+- Update User: Only themselves
+- Create: No
+- Delete: No
+- Assign Permission: No
+- De-assign Permission: No
 
-### practiceLeadProject
+Additionally
+- Request: Additionally, can request to be assigned a role to a project - how??
 
-1. See a roster for their project team and practice area only
-    - name
-    - practice_area
-    - permission_type
-    - contact_info
-      - phone
-      - texting_ok
-      - email
-Converse:
-    - cannot see contact info for users outside any of their project team / practice areas
-    - cannot see any info for users outside of their project
-1. Add team members to their project / practice area
-Converse:
-   - cannot add team members to a different project / practice area they are not assigned
-1. Add / promote any team member for the project to their project / practice area
-   - cannot add team members to the project / practice area for different project / practice areas
-1. Remove a user in their practice area / project area from project / practice area
-Converse:
-   - Cannot remove a team member from a different project / practice area 
 
-### adminProject
+### Project Member
 
-1. Add any user with any practice_area to project
-1. Remove any user with any practice_area from project
-1. Demote any user with any practice_are on project
-1. Promote any user with any practice_are on project
-1. See any user on project and all their details: See the following information for all project 1 (website) team members. User 7 (Ralph) should not show up as he is in the project 2 (People Depot).
-    - name
-    - practice_area
-    - permission_type
-    - phone
-    - texting_ok
-    - email
+- View User: All fields for all users on the same project
+- Update User: Only themselves
+- Create: No
+- Delete: No
+- Assign Privilege: No
+- De-assign Privilege: Only temselves
 
-### adminBrigade
+### Project Practice Area Lead
 
-1. Look up any user and see their permission history:  Look up user 4 (Alice) and see her organization history
-   1. 2023-11-01 onboarded with practice_area 3 (research)
-    1. 2023-12-01 joined project 1 (website) as a projectMember with practice_area 3 (research)
-    1. 2023-12-30 became practiceLeadProject (research) on project 1 (website)
-1. Update a user's email address: Update user 2 (Sarah)'s email address from sarah@something908.com to sarah-hfla@something908.com. This test works for the following fields
-    - name
-    - phone
-    - texting_ok
-1. Lookup and update any project data: Update people depot name with a new name, PeopleDepot.
+- View User: All fields for all users on the same project
+- Update User: All fields for all users on the same project and practice area for which they are a lead
+- Create: No
+- Delete: No
+- Assign Permission: Can assign any user to the project and practice area for which tye are a lead, even users not on their project??
+- De-assign Project: Can de-assign any user that is assigned to the project and practice area for which they are a lead 
 
-We will not be testing updating the practice_area for a user, since it involves revoking all permission associated with the current practice_area.  Additionally, we have yet to discuss how people can be in multiple practice areas.  This is all out of scope for the current FLS testing
+### Project Admin (or Project Lead??)
+- View User: All fields for all users on the same project
+- Update User: All fields for all users on the same project for which they are an admin
+- Create: No
+- Delete: No
+- Assign Permission: Can assign any user to the project and practice area for which they are a lead, even users not on their project??. For assigning a user, they can see username, first name, and last name of all users??.
+- De-assign Permission: Can de-assign any user that is assigned to the project and practice area for which they are a lead 
+
+### Global Admin
+Can do everyting, including create and delete or de-activate.
