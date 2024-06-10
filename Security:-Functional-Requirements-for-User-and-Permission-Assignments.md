@@ -2,16 +2,13 @@
 
 ### Field Categorization
 Fields for user fall into three categories: system, global admin update, and other.  For a list of these fields, see [Appendix A](#userfields).
-
-System fields are derived either at the time of updating or creating a record and are not directly updateable.
-
-Global admin update fields are fields that only a global admin can update.
-
-Non-privileged field is any other field.
+- System fields are derived either at the time of updating or creating a record and are not directly updateable.
+- Global admin update fields are fields that only a global admin can update.
+- Non-privileged field is any other field.
 
 
 ### Unverified User (Flag)
-- View User: Only non-privileged fields for themselves
+- View User: All fields for themselves
 - Update User: Only non-privileged fields for themselves
 - Create: No
 - Delete: No
@@ -21,8 +18,8 @@ Non-privileged field is any other field.
 ### Verified User (General Member?)
 
 Same as unverified user:
-- View User: Only non-privileged fields for themselves
-- Update User: Only themselves
+- View User: All fields for themselves
+- Update User: Only non-privileged fields for themselves
 - Create: No
 - Delete: No
 - Assign Permission: No
