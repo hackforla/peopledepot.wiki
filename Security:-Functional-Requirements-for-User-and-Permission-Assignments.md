@@ -97,7 +97,7 @@ slack_id
 phone
 texting_ok
 time_zone
-
+```
 <a name="viewassignuser"></a>
 
 ### Appendix B - View Users to Assign Permission
