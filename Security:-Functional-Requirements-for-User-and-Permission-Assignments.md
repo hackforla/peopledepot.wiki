@@ -80,8 +80,8 @@ is_staff (has pd menu access)
 is_verified
 username
 
-Other
-=====
+Non-privileged fields
+=====================
 email
 first_name
 last_name
