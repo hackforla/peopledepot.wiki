@@ -44,7 +44,7 @@ Additionally
 - Update User: All fields for all users on the same project and practice area for which they are a lead
 - Create: No
 - Delete: No
-- Assign Permission: Can assign any user to the project and practice area for which tye are a lead, even users not on their project??
+- Assign Permission: Can assign any user to the project and practice area for which tye are a lead, even users not on their project??.  See Appendix B for more details on user list.
 - De-assign Project: Can de-assign any user that is assigned to the project and practice area for which they are a lead 
 
 ### Project Admin (or Project Lead??)
@@ -52,13 +52,13 @@ Additionally
 - Update User: All fields for all users on the same project for which they are an admin
 - Create: No
 - Delete: No
-- Assign Permission: Can assign any user to the project and practice area for which they are a lead, even users not on their project??. For assigning a user, they can see username, first name, and last name of all users??.
+- Assign Permission: Can assign any active user to the project and practice area for which they are a lead, even users not on their project?.
 - De-assign Permission: Can de-assign any user that is assigned to the project and practice area for which they are a lead 
 
 ### Global Admin
-Can do everyting, including create and delete or de-activate.
+Can do everything, including create, update, delete and de-activate users , and assign or deassign any permission.
 
-### Appendix - User fields
+### Appendix A - User fields
 ```
 System
 ======
@@ -72,6 +72,7 @@ Global Admin Update
 is_superuser (global admin)
 is_active
 is_staff (has pd menu access)
+is_verified
 username
 
 Other
@@ -91,3 +92,6 @@ slack_id
 phone
 texting_ok
 time_zone
+
+### Appendix B - View Users to Assign Permission
+Users that can assign user permissions can see first name, last name, user name, and permission assignments for all active users.
