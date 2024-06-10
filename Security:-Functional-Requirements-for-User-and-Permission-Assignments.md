@@ -61,7 +61,7 @@ Additionally
 ### Global Admin
 Can do everything, including create, update, delete and de-activate users , and assign or deassign any permission.  Can update all fields except cannot directly update system fields.
 
-<a>userfields</a>
+<a name="userfields"></a>
 
 ### Appendix A - User fields
 ```
@@ -98,7 +98,7 @@ phone
 texting_ok
 time_zone
 
-<a>viewassignuser</a>
+<a name="viewassignuser"></a>
 
 ### Appendix B - View Users to Assign Permission
 Users that can assign user permissions can see first name, last name, user name, and permission assignments for all active users.
