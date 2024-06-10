@@ -11,7 +11,7 @@ Non-privileged field is any other field.
 
 
 ### Unverified User (Flag)
-- View User: Only themselves
+- View User: Only non-privileged fields for themselves
 - Update User: Only non-privileged fields for themselves
 - Create: No
 - Delete: No
