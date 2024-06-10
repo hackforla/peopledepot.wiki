@@ -1,15 +1,15 @@
 ## Functional Security Requirements
 
 ### Field Categorization
-Fields for user fall into three categories: system, global admin update, and other.  For a list of these fields, see [Appendix A](#userfields).
+Fields for user fall into three categories: system, update privileged, and other.  For a list of these fields, see [Appendix A](#userfields).
 - System fields are derived either at the time of updating or creating a record and are not directly updateable.
-- Global admin update fields are fields that only a global admin can update.
-- Non-privileged field is any other field.
+- Update privileged fields are fields that only a global admin can update.
+- Non-privileged fields are any other field.
 
 
 ### Unverified User (Flag)
 - View User: All fields for themselves
-- Update User: Only non-privileged fields for themselves
+- Update User: Only non-update privileged fields for themselves
 - Create: No
 - Delete: No
 - Assign Project Role: No
@@ -17,31 +17,23 @@ Fields for user fall into three categories: system, global admin update, and oth
 
 ### Verified User (General Member?)
 
-Same as unverified user:
-- View User: All fields for themselves
-- Update User: Only non-privileged fields for themselves
-- Create: No
-- Delete: No
-- Assign Permission: No
-- De-assign Permission: No
-
-Additionally
+Same as unverified user plus:
 - Request: Additionally, can request to be assigned a role to a project - how??
 
 
 ### Project Member
 
 - View User: All fields for all users on the same project
-- Update User: Only non-privileged fields for themselves
+- Update User: Only non-update privileged fields for themselves
 - Create: No
 - Delete: No
 - Assign Privilege: No
-- De-assign Privilege: Only temselves
+- De-assign Privilege: Only themselves
 
 ### Project Practice Area Lead
 
 - View User: All fields for all users on the same project
-- Update User: Non-privileged fields for all users on the same project and practice area for which they are a lead
+- Update User: Non-update privileged fields for all users on the same project and practice area for which they are a lead
 - Create: No
 - Delete: No
 - Assign Permission: Can assign any user to the project and practice area for which tye are a lead, even users not on their project.  See [Appendix B](#viewassignuser) for more details on user list.
@@ -49,7 +41,7 @@ Additionally
 
 ### Project Admin (or Project Lead??)
 - View User: All fields for all users on the same project
-- Update User: All non-privileged fields for all users on the same project for which they are an admin
+- Update User: All non-update privileged fields for all users on the same project for which they are an admin
 - Create: No
 - Delete: No
 - Assign Permission: Can assign any active user to the project and practice area for which they are a lead, even users not on their project.  See [Appendix B](#viewassignuser) for more details on user list.
@@ -59,7 +51,6 @@ Additionally
 Can do everything, including create, update, delete and de-activate users , and assign or deassign any permission.  Can update all fields except cannot directly update system fields.
 
 <a name="userfields"></a>
-
 ### Appendix A - User fields
 ```
 System
@@ -96,6 +87,5 @@ texting_ok
 time_zone
 ```
 <a name="viewassignuser"></a>
-
 ### Appendix B - View Users to Assign Permission
 Users that can assign user permissions can see first name, last name, user name, and permission assignments for all active users.
