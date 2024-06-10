@@ -1,11 +1,13 @@
 ## Functional Security Requirements
 
-### System Fields
-The following fields are not updateable:
+### Field Categorization
+Fields for user fall into three categories: system, global admin update, and other.  For a list of these fields, see [Appendix A](#userfields).
 
-For a list of updateable fields, see:
+System fields are derived either at the time of updating or creating a record and are not directly updateable.
 
-All users can view and update iany fields about themselves uaing /me
+Global admin update fields are fields that only a global admin can update.
+
+Other is any other field.
 
 ### Unverified User (Flag)
 - View User: Only themselves
@@ -58,6 +60,7 @@ Additionally
 ### Global Admin
 Can do everything, including create, update, delete and de-activate users , and assign or deassign any permission.
 
+<a>userfields</a>
 ### Appendix A - User fields
 ```
 System
