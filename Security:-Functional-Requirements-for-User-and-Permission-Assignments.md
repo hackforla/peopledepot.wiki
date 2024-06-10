@@ -47,7 +47,7 @@ Additionally
 - Update User: Non-privileged fields for all users on the same project and practice area for which they are a lead
 - Create: No
 - Delete: No
-- Assign Permission: Can assign any user to the project and practice area for which tye are a lead, even users not on their project??.  See [Appendix B](#viewassignuser) for more details on user list.
+- Assign Permission: Can assign any user to the project and practice area for which tye are a lead, even users not on their project.  See [Appendix B](#viewassignuser) for more details on user list.
 - De-assign Project: Can de-assign any user that is assigned to the project and practice area for which they are a lead 
 
 ### Project Admin (or Project Lead??)
@@ -55,7 +55,7 @@ Additionally
 - Update User: All non-privileged fields for all users on the same project for which they are an admin
 - Create: No
 - Delete: No
-- Assign Permission: Can assign any active user to the project and practice area for which they are a lead, even users not on their project?.
+- Assign Permission: Can assign any active user to the project and practice area for which they are a lead, even users not on their project.  See [Appendix B](#viewassignuser) for more details on user list.
 - De-assign Permission: Can de-assign any user that is assigned to the project and practice area for which they are a lead 
 
 ### Global Admin
