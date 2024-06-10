@@ -57,3 +57,37 @@ Additionally
 
 ### Global Admin
 Can do everyting, including create and delete or de-activate.
+
+### Appendix - User fields
+```
+System
+======
+last_login
+uuid
+created_at
+updated_at
+
+Global Admin Update
+===================
+is_superuser (global admin)
+is_active
+is_staff (has pd menu access)
+username
+
+Other
+=====
+email
+first_name
+last_name
+gmail
+preferred_email
+current_job_title
+target_job_title
+current_skills
+target_skills
+linkedin_account
+github_handle
+slack_id
+phone
+texting_ok
+time_zone
