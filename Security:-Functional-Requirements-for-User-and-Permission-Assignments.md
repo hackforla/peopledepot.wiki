@@ -7,11 +7,12 @@ System fields are derived either at the time of updating or creating a record an
 
 Global admin update fields are fields that only a global admin can update.
 
-Other is any other field.
+Non-privileged field is any other field.
+
 
 ### Unverified User (Flag)
 - View User: Only themselves
-- Update User: Only themselves
+- Update User: Only non-privileged fields for themselves
 - Create: No
 - Delete: No
 - Assign Project Role: No
@@ -20,7 +21,7 @@ Other is any other field.
 ### Verified User (General Member?)
 
 Same as unverified user:
-- View User: Only themselves
+- View User: Only non-privileged fields for themselves
 - Update User: Only themselves
 - Create: No
 - Delete: No
@@ -34,7 +35,7 @@ Additionally
 ### Project Member
 
 - View User: All fields for all users on the same project
-- Update User: Only themselves
+- Update User: Only non-privileged fields for themselves
 - Create: No
 - Delete: No
 - Assign Privilege: No
@@ -43,22 +44,22 @@ Additionally
 ### Project Practice Area Lead
 
 - View User: All fields for all users on the same project
-- Update User: All fields for all users on the same project and practice area for which they are a lead
+- Update User: Non-privileged fields for all users on the same project and practice area for which they are a lead
 - Create: No
 - Delete: No
-- Assign Permission: Can assign any user to the project and practice area for which tye are a lead, even users not on their project??.  See Appendix B for more details on user list.
+- Assign Permission: Can assign any user to the project and practice area for which tye are a lead, even users not on their project??.  See [Appendix B](#viewassignuser) for more details on user list.
 - De-assign Project: Can de-assign any user that is assigned to the project and practice area for which they are a lead 
 
 ### Project Admin (or Project Lead??)
 - View User: All fields for all users on the same project
-- Update User: All fields for all users on the same project for which they are an admin
+- Update User: All non-privileged fields for all users on the same project for which they are an admin
 - Create: No
 - Delete: No
 - Assign Permission: Can assign any active user to the project and practice area for which they are a lead, even users not on their project?.
 - De-assign Permission: Can de-assign any user that is assigned to the project and practice area for which they are a lead 
 
 ### Global Admin
-Can do everything, including create, update, delete and de-activate users , and assign or deassign any permission.
+Can do everything, including create, update, delete and de-activate users , and assign or deassign any permission.  Can update all fields except cannot directly update system fields.
 
 <a>userfields</a>
 ### Appendix A - User fields
@@ -96,5 +97,6 @@ phone
 texting_ok
 time_zone
 
+<a>viewassignuser</a>
 ### Appendix B - View Users to Assign Permission
 Users that can assign user permissions can see first name, last name, user name, and permission assignments for all active users.
