@@ -9,21 +9,19 @@ Fields for user fall into three categories: system, update privileged, and other
 
 ### Unverified User (Flag)
 - View User: All user fields for themselves
-- Update User: Only non-update privileged fields for themselves
-- Create: No
+- Update User: Only non-update privileged fields for themselves ?? correct based on discussion
+- Create: Yes, for themselves only
 - Delete: No
 - Assign Project Role: No
 - De-assign Project Role: No
 
 ### Verified User (General Member?)
-
-Same as unverified user plus:
-- Request: Additionally, can request to be assigned a role to a project - how??
-
+- Same as unverified user
+- Note: Other systems will use this to grant access
 
 ### Project Member
 
-- View User: All fields for all users on the same project
+- View User: All fields for all users on the same project - corrected
 - Update User: Only non-update privileged fields for themselves
 - Create: No
 - Delete: No
@@ -71,21 +69,21 @@ username
 cognito_username
 current_job_title
 target_job_title
-current_skills
-target_skills
+intake_skills (previously current_skills)
+intake_target_skills (previously target_skills)
 gmail
-
-Fields that global admin and self can update
-============================================
-phone
-texting_ok
+*current_skills
+*target_skills
++*phone
++*texting_ok
 
 Practice View (or self or higher)
 =================================
-gmail
-preferred_email
-phone
+*gmail
+*preferred_email
+*phone
 texting_ok
+
 
 Non-privileged fields
 =====================
@@ -95,6 +93,8 @@ linkedin_account
 github_handle
 slack_id
 time_zone
+current_skills
+target_skills
 ```
 <a name="viewassignuser"></a>
 ### Appendix B - View Users to Assign Permission
