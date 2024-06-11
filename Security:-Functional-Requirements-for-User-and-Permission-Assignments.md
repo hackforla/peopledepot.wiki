@@ -9,7 +9,7 @@ Fields for user fall into three categories: system, update privileged, and other
 
 ### Unverified User (Flag)
 - View User: All user fields for themselves
-- Update User: Only non-update privileged fields for themselves ?? correct based on discussion
+- Update User: Only non-update privileged fields for themselves and fields with a +
 - Create: Yes, for themselves only
 - Delete: No
 - Assign Project Role: No
@@ -17,10 +17,9 @@ Fields for user fall into three categories: system, update privileged, and other
 
 ### Verified User (General Member?)
 - Same as unverified user
-- Note: Other systems will use this to grant access
+- Note: Other systems will use this to grant access.  User will use email to request to be assigned to a project, which is part of VRMS.
 
 ### Project Member
-
 - View User: All fields for all users on the same project - corrected
 - Update User: Only non-update privileged fields for themselves
 - Create: No
@@ -29,7 +28,6 @@ Fields for user fall into three categories: system, update privileged, and other
 - De-assign Privilege: Only themselves
 
 ### Project Practice Area Lead
-
 - View User: All fields for all users on the same project
 - Update User: Non-update privileged fields for all users on the same project and practice area for which they are a lead
 - Create: No
@@ -37,7 +35,7 @@ Fields for user fall into three categories: system, update privileged, and other
 - Assign Permission: Can assign any user to the project and practice area for which tye are a lead, even users not on their project.  See [Appendix B](#viewassignuser) for more details on user list.
 - De-assign Project: Can de-assign any user that is assigned to the project and practice area for which they are a lead 
 
-### Project Admin (or Project Lead??)
+### Project Admin
 - View User: All fields for all users on the same project
 - Update User: All non-update privileged fields for all users on the same project for which they are an admin
 - Create: No
@@ -50,17 +48,14 @@ Can do everything, including create, update, delete and de-activate users , and 
 
 <a name="userfields"></a>
 ### Appendix A - User fields
-```
-System
-======
-last_login
-uuid
-created_at
-updated_at
 
+#### System
+- last_login
+- uuid
+- created_at
+- updated_at
 
-Global Admin Update
-===================
+#### Global Admin Update
 is_superuser (global admin)
 is_active
 is_staff (has pd menu access)
@@ -71,22 +66,33 @@ current_job_title
 target_job_title
 intake_skills (previously current_skills)
 intake_target_skills (previously target_skills)
-gmail
-*current_skills
-*target_skills
-+*phone
-+*texting_ok
 
+#### Fields global admin and user can update for self 
+current_skills
+target_skills
+
+#### Fields users can specify when created but cannot update:
+- intake_skills (previously current_skills)
+- intake_target_skills (previously target_skills)
+
+<a name="practiceview"></a>
 Practice View (or self or higher)
-=================================
+
+- gmail
+- preferred_email
+- phone
+- texting_ok
+
+#### Fields that global admin and users can update themselves:
+current_skills
+target_skills
+*phone
+*texting_ok
 *gmail
 *preferred_email
-*phone
-texting_ok
-
++non-priviledged fields
 
 Non-privileged fields
-=====================
 first_name
 last_name
 linkedin_account
