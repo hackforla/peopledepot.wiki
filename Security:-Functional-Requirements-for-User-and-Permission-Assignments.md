@@ -4,11 +4,11 @@
 Fields for user fall into three categories: system, update privileged, and other.  For a list of these fields, see [Appendix A](#userfields).
 - System fields are derived either at the time of updating or creating a record and are not directly updateable.
 - Update privileged fields are fields that only a global admin can update.
-- Non-privileged fields are any other field.
+- Other fields are any other field.
 
 
 ### Unverified User (Flag)
-- View User: All fields for themselves
+- View User: All user fields for themselves
 - Update User: Only non-update privileged fields for themselves
 - Create: No
 - Delete: No
@@ -60,6 +60,7 @@ uuid
 created_at
 updated_at
 
+
 Global Admin Update
 ===================
 is_superuser (global admin)
@@ -67,23 +68,32 @@ is_active
 is_staff (has pd menu access)
 is_verified
 username
-
-Non-privileged fields
-=====================
-email
-first_name
-last_name
-gmail
-preferred_email
+cognito_username
 current_job_title
 target_job_title
 current_skills
 target_skills
+gmail
+
+Fields that global admin and self can update
+============================================
+phone
+texting_ok
+
+Practice View (or self or higher)
+=================================
+gmail
+preferred_email
+phone
+texting_ok
+
+Non-privileged fields
+=====================
+first_name
+last_name
 linkedin_account
 github_handle
 slack_id
-phone
-texting_ok
 time_zone
 ```
 <a name="viewassignuser"></a>
