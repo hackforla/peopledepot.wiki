@@ -35,3 +35,14 @@ Security Requirements, Test Cases, and Technical Design
 - [Functional Security Requirements](https://github.com/hackforla/peopledepot/wiki/Functional-Security-Requirements).  Derived from [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312) 
 - [Test Cases] - pending, see [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312)
 - [Security: Field Level Proposal (using Github Copilot](https://github.com/hackforla/peopledepot/wiki/Security:-Field-Level-Proposal-(using-Github-Copilot))
+
+***
+
+To add from old Project Board/Start Here?
+
+- [Resources](https://github.com/hackforla/peopledepot/projects/1#card-85293006)
+- [Meetings](https://github.com/hackforla/peopledepot/projects/1#card-85292856)
+- [PeopleDepot Team Meeting Agenda](https://github.com/hackforla/peopledepot/projects/1#card-86884180)
+- [PeopleDepot PM Meeting Agenda and Minutes](https://github.com/hackforla/peopledepot/projects/1#card-85281275)
+- [Quick Links (Questions)](https://github.com/hackforla/peopledepot/projects/1#card-92670458)
+- [Quick Links (Issues)](https://github.com/hackforla/peopledepot/projects/1#card-90097201)
