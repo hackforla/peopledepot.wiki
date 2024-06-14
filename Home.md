@@ -44,9 +44,8 @@
 ### Work Resources and Links
 
 - [Requirements for PeopleDepot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)
-- [PeopleDepot Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields)
+- [PeopleDepot ERD, Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields)
 - [PeopleDepot API Endpoints](https://github.com/hackforla/peopledepot/wiki/API-Endpoints)
-- [PeopleDepot ERD, Table/Field definitions](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links)
 - [Stakeholders that will use PeopleDepot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)
 - [PeopleDepot @ Figma](https://www.figma.com/file/4wbRoHbXpzrTF6gsJgUpKv/People-Depot?node-id=0%3A1&t=lEfgPEwCiFZElFjg-0)
 
