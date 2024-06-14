@@ -3,7 +3,6 @@
 ### Project Resources
 
 - [Project Documentation](https://hackforla.github.io/peopledepot/)
-- [Project Wiki](https://github.com/hackforla/peopledepot/wiki)
 - [Links to Resources (ERD, Table/Field definitions, etc.)](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links)
 - [Quick Roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)
 
