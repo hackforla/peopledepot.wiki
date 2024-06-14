@@ -15,9 +15,9 @@
 
 ### Quick Links 
 #### Questions
-- Ready for Architect
-- Ready for Dev Lead
-- Ready for Product
+- [Ready for Architect](https://github.com/orgs/hackforla/projects/61/views/1?filterQuery=status%3A%22Questions%2FReview%22+label%3A%22ready+for+architect%22+-status%3Adone)
+- [Ready for Dev Lead](https://github.com/orgs/hackforla/projects/61/views/1?filterQuery=status%3A%22Questions%2FReview%22+label%3A%22ready+for+dev+lead%22+-status%3Adone)
+- [Ready for Product](https://github.com/orgs/hackforla/projects/61/views/1?filterQuery=status%3A%22Questions%2FReview%22+label%3A%22ready+for+product%22+-status%3Adone)
 #### Issues
 - Backend
 - Ready for Architect
