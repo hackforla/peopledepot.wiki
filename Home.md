@@ -3,7 +3,6 @@
 ### Project Resources
 
 - [Project Documentation](https://hackforla.github.io/peopledepot/)
-- [Links to Resources (ERD, Table/Field definitions, etc.)](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links)
 - [Quick Roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)
 
 ### Meetings
@@ -47,6 +46,7 @@
 - [Requirements for People Depot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)
 - [People Depot Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields)
 - [People Depot API Endpoints](https://github.com/hackforla/peopledepot/wiki/API-Endpoints)
+- [ERD, Table/Field definitions](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links)
 - [Other related data](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#other-data)
 - [Stakeholders that will use People Depot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)
 - [PeopleDepot @ Figma](https://www.figma.com/file/4wbRoHbXpzrTF6gsJgUpKv/People-Depot?node-id=0%3A1&t=lEfgPEwCiFZElFjg-0)
