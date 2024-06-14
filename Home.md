@@ -11,7 +11,7 @@
 - [PeopleDepot Team Meeting Agenda](https://github.com/hackforla/peopledepot/issues/103)
 #### PeopleDepot PM Meeting
 - Mondays, 2pm-3pm PST
-- [People Depot PM Meeting Agenda](https://github.com/hackforla/peopledepot/issues/28)
+- [PeopleDepot PM Meeting Agenda](https://github.com/hackforla/peopledepot/issues/28)
 
 ### Quick Links 
 #### Questions
@@ -43,12 +43,11 @@
 
 ### Work Resources and Links
 
-- [Requirements for People Depot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)
-- [People Depot Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields)
-- [People Depot API Endpoints](https://github.com/hackforla/peopledepot/wiki/API-Endpoints)
-- [ERD, Table/Field definitions](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links)
-- [Other related data](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#other-data)
-- [Stakeholders that will use People Depot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)
+- [Requirements for PeopleDepot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)
+- [PeopleDepot Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields)
+- [PeopleDepot API Endpoints](https://github.com/hackforla/peopledepot/wiki/API-Endpoints)
+- [PeopleDepot ERD, Table/Field definitions](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links)
+- [Stakeholders that will use PeopleDepot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)
 - [PeopleDepot @ Figma](https://www.figma.com/file/4wbRoHbXpzrTF6gsJgUpKv/People-Depot?node-id=0%3A1&t=lEfgPEwCiFZElFjg-0)
 
 ### Security Requirements, Test Cases, and Technical Design
