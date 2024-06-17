@@ -38,7 +38,7 @@
 ### Contributing Guides
 
 - [How to add a Create Table issue](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)
-- [How to add a new model](https://github.com/hackforla/peopledepot/blob/main/docs/how-to/add-model-and-api-endpoints.md)
+- [How to add a new model](https://hackforla.github.io/peopledepot/how-to/add-model-and-api-endpoints/)
 - [Autogenerating seed data from spreadsheet](https://github.com/fyliu/peopledepot/blob/development/docs/how-to/create-initial-data-migrations.md) (temporarily hosted in a fork)
 
 ### Work Resources and Links
