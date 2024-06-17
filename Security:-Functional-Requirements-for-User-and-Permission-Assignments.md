@@ -93,14 +93,14 @@ target_skills
 +non-priviledged fields
 
 Non-privileged fields
-first_name
-last_name
-linkedin_account
-github_handle
-slack_id
-time_zone
-current_skills
-target_skills
+- first_name
+- last_name
+- linkedin_account
+- github_handle
+- slack_id
+- time_zone
+- current_skills
+- target_skills
 ```
 <a name="viewassignuser"></a>
 ### Appendix B - View Users to Assign Permission
