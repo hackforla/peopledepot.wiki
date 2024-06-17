@@ -84,13 +84,13 @@ Practice View (or self or higher)
 - texting_ok
 
 #### Fields that global admin and users can update themselves:
-current_skills
-target_skills
-*phone
-*texting_ok
-*gmail
-*preferred_email
-+non-priviledged fields
+- current_skills
+- target_skills
+- *phone
+- *texting_ok
+- *gmail
+- *preferred_email
+- +non-priviledged fields
 
 Non-privileged fields
 - first_name
