@@ -76,17 +76,17 @@ For Windows, the best way is to install wsl and vscode in the order suggested [h
 ## Developer learning resources
 
 - Python
-    1. [DjangoGirls Python Intro](https://tutorial.djangogirls.org/en/python_introduction/)
-    1. [testdriven.io Python Guides](https://testdriven.io/guides/complete-python/)
-    1. [Architecture Patterns with Python](https://www.cosmicpython.com/book/preface.html)
-    1. [Test-Driven Development with Python](http://www.obeythetestinggoat.com/)
+    1. Very basic intro - [DjangoGirls Python Intro](https://tutorial.djangogirls.org/en/python_introduction/)
+    1. Best practices - [testdriven.io Python Guides](https://testdriven.io/guides/complete-python/)
+    1. Software architecture - [Architecture Patterns with Python](https://www.cosmicpython.com/book/preface.html)
+    1. TDD and Django - [Test-Driven Development with Python](http://www.obeythetestinggoat.com/)
 - Django (just the models, not the templates)
-    1. [DjangoGirls Django Tutorial](https://tutorial.djangogirls.org/en/django_start_project/)
-    1. [djangoproject.com tutorials](https://docs.djangoproject.com/en/4.1/intro/tutorial01/)
-    1. [Hacksoft's Django style guide](https://github.com/HackSoftware/Django-Styleguide)
+    1. Very basic intro - [DjangoGirls Django Tutorial](https://tutorial.djangogirls.org/en/django_start_project/)
+    1. Official tutorial - [djangoproject.com tutorials](https://docs.djangoproject.com/en/4.1/intro/tutorial01/)
+    1. Best practices - [Hacksoft's Django style guide](https://github.com/HackSoftware/Django-Styleguide)
 - Django REST Framework
-    1. [django-rest-framework.org tutorials](https://www.django-rest-framework.org/tutorial/1-serialization/)
-    1. [Hacksoft's Django style guide APIs and Serializers](https://github.com/HackSoftware/Django-Styleguide?tab=readme-ov-file#apis--serializers)
+    1. Official project tutorial - [django-rest-framework.org tutorials](https://www.django-rest-framework.org/tutorial/1-serialization/)
+    1. Best practices [Hacksoft's Django style guide APIs and Serializers](https://github.com/HackSoftware/Django-Styleguide?tab=readme-ov-file#apis--serializers)
 
 [project board]: https://github.com/orgs/hackforla/projects/61/
 [ERD]: https://lucid.app/lucidchart/ac2f3e81-00d2-4257-b1fc-266d7f0a4cbe/view
