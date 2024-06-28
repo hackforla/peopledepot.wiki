@@ -2,7 +2,7 @@
 
 ### Project Resources
 
-- [Project Documentation](https://hackforla.github.io/peopledepot/)
+- [Software Project Documentation](https://hackforla.github.io/peopledepot/)
 - [Quick Roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)
 
 ### Meetings
@@ -33,7 +33,7 @@
 
 ### Usage guides
 
-- [How to authenticate with cognito (pre-deployment for local development)](<https://github.com/hackforla/peopledepot/wiki/Cognito-authentication-workflow-(pre-deployment)>)
+- [How to authenticate with cognito (pre-deployment for local development)](<https://github.com/hackforla/peopledepot/wiki/Cognito-authentication-workflow-(pre-deployment)>)🚚
 
 ### Contributing Guides
 
