@@ -86,7 +86,7 @@ For Windows, the best way is to install wsl and vscode in the order suggested [h
     1. Best practices - [Hacksoft's Django style guide](https://github.com/HackSoftware/Django-Styleguide)
 - Django REST Framework
     1. Official project tutorial - [django-rest-framework.org tutorials](https://www.django-rest-framework.org/tutorial/1-serialization/)
-    1. Best practices [Hacksoft's Django style guide APIs and Serializers](https://github.com/HackSoftware/Django-Styleguide?tab=readme-ov-file#apis--serializers)
+    1. Best practices - [Hacksoft's Django style guide APIs and Serializers](https://github.com/HackSoftware/Django-Styleguide?tab=readme-ov-file#apis--serializers)
 
 [project board]: https://github.com/orgs/hackforla/projects/61/
 [ERD]: https://lucid.app/lucidchart/ac2f3e81-00d2-4257-b1fc-266d7f0a4cbe/view
