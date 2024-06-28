@@ -43,7 +43,7 @@
 
 ### Work Resources and Links
 
-- [Requirements for PeopleDepot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)
+- [Requirements for PeopleDepot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)☑️
 - [PeopleDepot ERD, Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields)☑️
 - [PeopleDepot API Endpoints](https://github.com/hackforla/peopledepot/wiki/API-Endpoints)🚚
 - [Stakeholders that will use PeopleDepot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)☑️
