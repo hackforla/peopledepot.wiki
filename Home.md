@@ -3,7 +3,7 @@
 ### Project Resources
 
 - [Software Project Documentation](https://hackforla.github.io/peopledepot/)
-- [Quick Roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)
+- [Quick Roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)☑️
 
 ### Meetings
 #### PeopleDepot Team Meeting
@@ -27,9 +27,9 @@
 
 ### Onboarding
 
-- [All Team Members General Onboarding ](https://github.com/hackforla/peopledepot/wiki/Onboarding-All-Team-Members)
-- [Developer Onboarding](https://github.com/hackforla/peopledepot/wiki/Developer-Onboarding)
-- [Product Onboarding](https://github.com/hackforla/peopledepot/wiki/Onboarding-Product)
+- [All Team Members General Onboarding ](https://github.com/hackforla/peopledepot/wiki/Onboarding-All-Team-Members)☑️
+- [Developer Onboarding](https://github.com/hackforla/peopledepot/wiki/Developer-Onboarding)☑️
+- [Product Onboarding](https://github.com/hackforla/peopledepot/wiki/Onboarding-Product)☑️
 
 ### Usage guides
 
@@ -37,16 +37,16 @@
 
 ### Contributing Guides
 
-- [How to add a Create Table issue](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)
+- [How to add a Create Table issue](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)☑️
 - [How to add a new model](https://hackforla.github.io/peopledepot/how-to/add-model-and-api-endpoints/)
 - [How to add a migration for initial data from spreadsheet](https://hackforla.github.io/peopledepot/how-to/create-initial-data-migrations/)
 
 ### Work Resources and Links
 
 - [Requirements for PeopleDepot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)
-- [PeopleDepot ERD, Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields)
+- [PeopleDepot ERD, Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields)☑️
 - [PeopleDepot API Endpoints](https://github.com/hackforla/peopledepot/wiki/API-Endpoints)🚚
-- [Stakeholders that will use PeopleDepot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)
+- [Stakeholders that will use PeopleDepot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)☑️
 - [PeopleDepot @ Figma](https://www.figma.com/file/4wbRoHbXpzrTF6gsJgUpKv/People-Depot?node-id=0%3A1&t=lEfgPEwCiFZElFjg-0)
 
 ### Security Requirements, Test Cases, and Technical Design
