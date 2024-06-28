@@ -27,7 +27,7 @@ Draft
 
 [Resources and Links](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links)☑️
 
-- [Requirements for People Depot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)
+- [Requirements for People Depot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)☑️
 - [People Depot Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields)☑️
 - [People Depot API Endpoints](https://github.com/hackforla/peopledepot/wiki/API-Endpoints)🚚
 - [Other related data](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#other-data)☑️
