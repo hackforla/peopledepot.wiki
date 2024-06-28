@@ -77,13 +77,14 @@ For Windows, the best way is to install wsl and vscode in the order suggested [h
 
 - Python
     1. testdriven.io
+    1. [Architecture Patterns with Python](https://www.cosmicpython.com/book/preface.html)
+    1. [Test-Driven Development with Python](http://www.obeythetestinggoat.com/)
 - Django
-    1. djangoproject.com
-    1. <https://docs.djangoproject.com/en/4.1/intro/tutorial01/>
+    1. [djangoproject tutorials][(https://docs.djangoproject.com/en/4.1/intro/tutorial01/)
+    1. [Hacksoft's Django style guide](https://github.com/HackSoftware/Django-Styleguide)
 - Django REST Framework
-    1. django-rest-framework.org
-    1. <https://www.django-rest-framework.org/tutorial/quickstart/>
-    1. <https://www.django-rest-framework.org/tutorial/1-serialization/>
+    1. [django-rest-framework.org tutorials ](https://www.django-rest-framework.org/tutorial/1-serialization/)
+    1. [Hacksoft's Django style guide APIs and Serializers](https://github.com/HackSoftware/Django-Styleguide?tab=readme-ov-file#apis--serializers)
 
 [project board]: https://github.com/orgs/hackforla/projects/61/
 [ERD]: https://lucid.app/lucidchart/ac2f3e81-00d2-4257-b1fc-266d7f0a4cbe/view
