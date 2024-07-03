@@ -31,15 +31,10 @@
 - [Developer Onboarding](https://github.com/hackforla/peopledepot/wiki/Developer-Onboarding)☑️
 - [Product Onboarding](https://github.com/hackforla/peopledepot/wiki/Onboarding-Product)☑️
 
-### Usage guides
+### Guides
 
 - [How to authenticate with cognito (pre-deployment for local development)](<https://github.com/hackforla/peopledepot/wiki/Cognito-authentication-workflow-(pre-deployment)>)🚚
-
-### Contributing Guides
-
 - [How to add a Create Table issue](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)☑️
-- [How to add a new model](https://hackforla.github.io/peopledepot/how-to/add-model-and-api-endpoints/)
-- [How to add a migration for initial data from spreadsheet](https://hackforla.github.io/peopledepot/how-to/create-initial-data-migrations/)
 
 ### Work Resources and Links
 
