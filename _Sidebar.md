@@ -6,9 +6,9 @@ Click Pages above to see all documentation in alphabetic order.  The below list 
 
 Onboarding
 
-- [All Team Members General Onboarding ](https://github.com/hackforla/peopledepot/wiki/Onboarding-All-Team-Members)☑️
-- [Developer Onboarding](https://github.com/hackforla/peopledepot/wiki/Developer-Onboarding)☑️
-- [Product Onboarding](https://github.com/hackforla/peopledepot/wiki/Onboarding-Product)☑️
+- [Onboarding & offboarding all non-Product team members](https://github.com/hackforla/peopledepot/wiki/Onboarding-and-Offboarding-All-Non%E2%80%90Product-Team-Members)☑️
+- [Onboarding & offboarding Product team members](https://github.com/hackforla/peopledepot/wiki/Onboarding-Product)☑️
+- [Additional technical onboarding for Developers](https://github.com/hackforla/peopledepot/wiki/Technical-Onboarding-for-Developers)☑️
 
 Guides
 
