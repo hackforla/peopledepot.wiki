@@ -27,7 +27,7 @@
 
 ### Onboarding and Offboarding
 
-- [Onboard or offboard new team members](https://github.com/hackforla/peopledepot/wiki/Onboarding-and-Offboarding-New-Team-Members)☑️
+- [Onboard or offboard non-Product team members](https://github.com/hackforla/peopledepot/wiki/Onboarding-and-Offboarding-Non%E2%80%90Product-Team-Members)☑️
 - [Additional technical onboarding for Developers](https://github.com/hackforla/peopledepot/wiki/Technical-Onboarding-for-Developers)☑️
 
 ### Guides
