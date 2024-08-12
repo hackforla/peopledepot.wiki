@@ -25,10 +25,10 @@
 - [Ready for Product](https://github.com/orgs/hackforla/projects/61/views/1?filterQuery=status%3A%22New+Issue+Review%22+label%3A%22ready+for+product%22+-status%3Adone+)
 - [New issues that don't belong (without 'draft' or 'ready for X' labels)](https://github.com/orgs/hackforla/projects/61/views/1?filterQuery=status%3A%22New+Issue+Review%22+-label%3A%22draft%22+-label%3A%22ready+for*%22+-status%3Adone+)
 
-### Onboarding
+### Onboarding and Offboarding
 
-- [All Team Members General Onboarding ](https://github.com/hackforla/peopledepot/wiki/Onboarding-All-Team-Members)☑️
-- [Developer Onboarding](https://github.com/hackforla/peopledepot/wiki/Developer-Onboarding)☑️
+- [Onboarding & Offboarding All Non-Product Team Members](https://github.com/hackforla/peopledepot/wiki/Onboarding-and-Offboarding-All-Non%E2%80%90Product-Team-Members)☑️
+- [Technical Onboarding for All Dev Team Members](https://github.com/hackforla/peopledepot/wiki/Technical-Onboarding-for-Developers)☑️
 - [Product Onboarding](https://github.com/hackforla/peopledepot/wiki/Onboarding-Product)☑️
 
 ### Guides
