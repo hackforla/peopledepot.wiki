@@ -1,4 +1,4 @@
-## Getting started
+### Getting started
 
 Follow these guides to get started with the project
 
@@ -8,7 +8,7 @@ Follow these guides to get started with the project
 
 Please post any problems in the slack channel so we can fix/improve the pages. Or better yet, help in fixing them yourself.
 
-## Quick links to resources
+### Quick links to resources
 
 1. Project
 
@@ -23,7 +23,7 @@ Please post any problems in the slack channel so we can fix/improve the pages. O
     - [Entity Relationship Diagram (ERD)][ERD]
     - [PD: Table and Field definitions](https://docs.google.com/spreadsheets/d/1x_zZ8JLS2hO-zG0jUocOJmX16jh-DF5dccrd_OEGNZ0/) - this spreadsheet has grown beyond its original scope and now contains data that will be imported into the DB.
 
-## Work to be done
+### Work to be done
 
 Currently, we need to build out the database to support the VRMS project, as described in the [temporary roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)
 
@@ -53,7 +53,7 @@ What issues to work on:
     - Local self-sufficient setup (not relying on external services like cognito and S3)
     - Reference client for the backend
 
-## Development tools
+### Development tools
 
 For Windows, the best way is to install wsl and vscode in the order suggested [here](https://code.visualstudio.com/docs/remote/wsl). Then install git from wsl.
 
@@ -73,7 +73,7 @@ For Windows, the best way is to install wsl and vscode in the order suggested [h
 1. Docker (Docker Engine or Docker Desktop) and docker-compose
 1. ModHeader browser plugin - for setting authentication header
 
-## Developer learning resources
+### Developer learning resources
 
 - Python
     1. Very basic intro - [DjangoGirls Python Intro](https://tutorial.djangogirls.org/en/python_introduction/)
