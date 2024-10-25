@@ -1,7 +1,7 @@
 # Ideas that should be made into issues
 1. We need to discuss [CRUD](https://github.com/hackforla/peopledepot/wiki/CRUD-and-Permissions-on-People-Depot) wiki page (Bonnie made it) and how it interacts with the notes Fang has added under this section `"**Documentation** is the "frontend" of PeopleDepot.`
 
-1. We need to create a **guide for adding new models** to the code. Step by step
+1. ~~We need to create a **guide for adding new models** to the code. Step by step~~
 	+ make an example for seeding data into the database. This would go into the guide for adding models
 	+ documentation and examples
 
@@ -30,7 +30,7 @@
 	+ We need to split the Dockerfile and requirements into dev and prod. The testing stuff shouldn't go into the production build.
 	+ Maybe we can delay deployment if VRMS can use PeopleDepot locally. Can run VRMS in a separate container alongside peopledepot
 
-1. We need to set up **pre-commit hooks** to run the pre-commit script for each commit. It lints, formats, clean builds, and tests the code.
+1. ~~We need to set up **pre-commit hooks** to run the pre-commit script for each commit. It lints, formats, clean builds, and tests the code.~~
 
 1. I would like for us to use **conventional commits** in this project. It's industry standard or feels like it's going to be. One advantage is it takes care of incrementing versions for us when used with gh actions. It also helps with release notes.
 	+ document and create examples
@@ -40,7 +40,7 @@
 	+ Guides that outline the steps to do certain things, like the "create new model" guide for our contributing section
 	+ API doc in OpenAPI using drf-spectacular which is generated from the code
 	+ Reference doc that describes the components in a logical way. This is analogous to integration testing vs unit testing (API doc)
-	+ use sphinx which is the most mature system for python, uses rST
+	+ ~~use sphinx which is the most mature system for python, uses rST~~ We've decided to use MkDocs
 		* mkdocs is another system, it came later with less complete features but is currently the most popular, uses md
 		* Of our 2 biggest dependencies, djangoproject.com uses sphinx while django-restframework.org uses mkdocs
 	+ use either mermaid or plantUML for diagrams. They're both text markups that work well with git.
