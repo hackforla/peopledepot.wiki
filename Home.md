@@ -2,7 +2,7 @@
 
 ### Project Resources
 
-- [History of PeopleDepot]
+- [Project History](https://github.com/hackforla/peopledepot/wiki/Project-History)
 - [Software Project Documentation](https://hackforla.github.io/peopledepot/)
 - [Quick Roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)☑️
 
