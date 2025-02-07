@@ -14,8 +14,11 @@
 - [Quick Roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)☑️
 - [Decision Records](https://github.com/hackforla/peopledepot/wiki/Decision-Records)☑️
 
-### Guides
+### How to Guides
+- [Technical onboarding info for Developers](https://github.com/hackforla/peopledepot/wiki/Technical-Onboarding-for-Developers)☑️
 - [How to add a Create Table issue](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)☑️
+- [How to onboard or offboard Product team members](https://github.com/hackforla/peopledepot/wiki/Onboarding-&-Offboarding-Product-Project-Management-team-members)☑️
+- [How to onboard or offboard non-Product team members](https://github.com/hackforla/peopledepot/wiki/Onboarding-and-Offboarding-Non%E2%80%90Product-Team-Members)☑️
 
 ### Meetings
 #### PeopleDepot Team Meeting
@@ -34,11 +37,6 @@
 - [Ready for Database Architect](https://github.com/orgs/hackforla/projects/61/views/1?filterQuery=status%3A%22Questions%2FReview%22+label%3A%22ready+for+architect%22+-status%3Adone)
 - [Ready for Dev Lead](https://github.com/orgs/hackforla/projects/61/views/1?filterQuery=status%3A%22Questions%2FReview%22+label%3A%22ready+for+dev+lead%22+-status%3Adone)
 - [Ready for Product](https://github.com/orgs/hackforla/projects/61/views/1?filterQuery=status%3A%22Questions%2FReview%22+label%3A%22ready+for+product%22+-status%3Adone)
-
-### How to onboard and offboard team members
-- [Onboard or offboard Product team members](https://github.com/hackforla/peopledepot/wiki/Onboarding-&-Offboarding-Product-Project-Management-team-members)☑️
-- [Onboard or offboard non-Product team members](https://github.com/hackforla/peopledepot/wiki/Onboarding-and-Offboarding-Non%E2%80%90Product-Team-Members)☑️
-- [Technical onboarding info for Developers](https://github.com/hackforla/peopledepot/wiki/Technical-Onboarding-for-Developers)☑️
 
 ### Security Requirements, Test Cases, and Technical Design
 - [Functional Security Requirements](https://github.com/hackforla/peopledepot/wiki/Functional-Security-Requirements).  Derived from [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312) 
