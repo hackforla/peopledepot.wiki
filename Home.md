@@ -7,7 +7,6 @@
 
 ### Project Resources
 - **[Software Project Documentation in MkDocs](https://hackforla.github.io/peopledepot/)**
-
 - [Technical onboarding info for Developers](https://github.com/hackforla/peopledepot/wiki/Technical-Onboarding-for-Developers)☑️
 - [Requirements for PeopleDepot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)☑️
 - [PeopleDepot ERD, Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields)☑️
