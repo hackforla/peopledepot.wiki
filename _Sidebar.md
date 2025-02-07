@@ -3,8 +3,16 @@ The following list organizes the documentation and excludes some less critical d
 
 [Home](https://github.com/hackforla/peopledepot/wiki/)
 
-[Quick Roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)☑️
+### About PeopleDepot
+- [Project History](https://github.com/hackforla/peopledepot/wiki/Project-History)
+- [Stakeholders that will use PeopleDepot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)☑️
 
+### Project Resources
+- **[Software Project Documentation in MkDocs](https://hackforla.github.io/peopledepot/)**
+- [Requirements for PeopleDepot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)☑️
+- [PeopleDepot ERD, Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields)☑️
+- [PeopleDepot @ Figma](https://www.figma.com/file/4wbRoHbXpzrTF6gsJgUpKv/People-Depot?node-id=0%3A1&t=lEfgPEwCiFZElFjg-0)
+- [Quick Roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)☑️
 Onboarding
 
 - [Onboarding & offboarding all non-Product team members](https://github.com/hackforla/peopledepot/wiki/Onboarding-and-Offboarding-Non%E2%80%90Product-Team-Members)☑️
