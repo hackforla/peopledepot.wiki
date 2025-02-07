@@ -10,6 +10,7 @@
 - [PeopleDepot ERD, Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields)☑️
 - [PeopleDepot @ Figma](https://www.figma.com/file/4wbRoHbXpzrTF6gsJgUpKv/People-Depot?node-id=0%3A1&t=lEfgPEwCiFZElFjg-0)
 - [Quick Roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)☑️
+- [Decision Records](https://github.com/hackforla/peopledepot/wiki/Decision-Records)☑️
 
 ### Meetings
 #### PeopleDepot Team Meeting
