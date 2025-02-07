@@ -7,6 +7,7 @@ The following list organizes the documentation and excludes some less critical d
 ### About PeopleDepot
 - [Project History](https://github.com/hackforla/peopledepot/wiki/Project-History)
 - [Stakeholders that will use PeopleDepot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)☑️
+- [How Knowledgebase will use People Depot](https://github.com/hackforla/peopledepot/wiki/How-Knowledgebase-will-use-People-Depot) - draft
 
 ### Project Resources
 - **[Software Project Documentation in MkDocs](https://hackforla.github.io/peopledepot/)**
