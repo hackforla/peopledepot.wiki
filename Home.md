@@ -3,6 +3,7 @@
 ### About PeopleDepot
 - [Project History](https://github.com/hackforla/peopledepot/wiki/Project-History)
 - [Stakeholders that will use PeopleDepot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)☑️
+- [How Knowledgebase will use People Depot](https://github.com/hackforla/peopledepot/wiki/How-Knowledgebase-will-use-People-Depot) - draft version
 
 ### Project Resources
 - **[Software Project Documentation in MkDocs](https://hackforla.github.io/peopledepot/)**
@@ -11,6 +12,9 @@
 - [PeopleDepot @ Figma](https://www.figma.com/file/4wbRoHbXpzrTF6gsJgUpKv/People-Depot?node-id=0%3A1&t=lEfgPEwCiFZElFjg-0)
 - [Quick Roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)☑️
 - [Decision Records](https://github.com/hackforla/peopledepot/wiki/Decision-Records)☑️
+
+### Guides
+- [How to add a Create Table issue](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)☑️
 
 ### Meetings
 #### PeopleDepot Team Meeting
@@ -37,13 +41,7 @@
 - [Onboard or offboard Product team members](https://github.com/hackforla/peopledepot/wiki/Onboarding-&-Offboarding-Product-Project-Management-team-members)☑️
 - [Additional technical onboarding for Developers](https://github.com/hackforla/peopledepot/wiki/Technical-Onboarding-for-Developers)☑️
 
-### Guides
-- [How to add a Create Table issue](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)☑️
-
 ### Security Requirements, Test Cases, and Technical Design
 - [Functional Security Requirements](https://github.com/hackforla/peopledepot/wiki/Functional-Security-Requirements).  Derived from [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312) 
 - [Test Cases] - pending, see [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312)
 - [Security: Field Level Proposal (using Github Copilot](https://github.com/hackforla/peopledepot/wiki/Security:-Field-Level-Proposal-(using-Github-Copilot))
-
-### Draft
-- [How-Knowledgebase-will-use-People-Depot](https://github.com/hackforla/peopledepot/wiki/How-Knowledgebase-will-use-People-Depot)
