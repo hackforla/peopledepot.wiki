@@ -6,8 +6,9 @@
 - [How Knowledgebase will use People Depot](https://github.com/hackforla/peopledepot/wiki/How-Knowledgebase-will-use-People-Depot) - draft version
 
 ### Project Resources
-- [Technical onboarding info for Developers](https://github.com/hackforla/peopledepot/wiki/Technical-Onboarding-for-Developers)☑️
 - **[Software Project Documentation in MkDocs](https://hackforla.github.io/peopledepot/)**
+
+- [Technical onboarding info for Developers](https://github.com/hackforla/peopledepot/wiki/Technical-Onboarding-for-Developers)☑️
 - [Requirements for PeopleDepot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)☑️
 - [PeopleDepot ERD, Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields)☑️
 - [PeopleDepot @ Figma](https://www.figma.com/file/4wbRoHbXpzrTF6gsJgUpKv/People-Depot?node-id=0%3A1&t=lEfgPEwCiFZElFjg-0)
