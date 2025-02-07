@@ -1,4 +1,5 @@
-Click Pages above to see all documentation in alphabetic order.  The below list organizes the documentation and excludes some less critical documentation.
+Click Pages above to see ALL Wiki documentation in alphabetic order.  
+The following list organizes the documentation and excludes some less critical documentation.
 
 [Home](https://github.com/hackforla/peopledepot/wiki/)
 
@@ -24,7 +25,8 @@ Draft
 - [Requirements for People Depot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)☑️
 - [People Depot Tables and Fields](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#table--fields)☑️
 - [Other related data](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#other-data)☑️
-- [Stakeholder's that will use People Depot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)☑️
+- [Stakeholders that will use People Depot](https://github.com/hackforla/peopledepot/wiki/Resources-and-Links#stakeholders)☑️
+- [Decision Records](https://github.com/hackforla/peopledepot/wiki/Decision-Records)
 
 Security Requirements, Test Cases, and Technical Design
 - [Security: Functional Requirements](https://github.com/hackforla/peopledepot/wiki/Security:-Functional-Requirements).  Derived from [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312) 
