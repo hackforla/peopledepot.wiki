@@ -19,8 +19,7 @@
 
 ### Meetings
 #### PeopleDepot Team Meeting
-- Thursdays, 5pm-6pm PST
-- [PeopleDepot Team Meeting Agenda](https://github.com/hackforla/peopledepot/issues/103)
+- Thursdays, 5pm-6pm PST - [PeopleDepot Team Meeting Agenda](https://github.com/hackforla/peopledepot/issues/103)
 #### PeopleDepot PM Meeting
 - Mondays, 2pm-3pm PST
 - [PeopleDepot PM Meeting Agenda](https://github.com/hackforla/peopledepot/issues/28)
