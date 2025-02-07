@@ -1,7 +1,8 @@
 Click Pages above to see ALL Wiki documentation in alphabetic order.  
+
 The following list organizes the documentation and excludes some less critical documentation.
 
-[Home](https://github.com/hackforla/peopledepot/wiki/)
+### [Home](https://github.com/hackforla/peopledepot/wiki/)
 
 ### About PeopleDepot
 - [Project History](https://github.com/hackforla/peopledepot/wiki/Project-History)
