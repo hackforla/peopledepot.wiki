@@ -16,11 +16,6 @@
 ### Guides
 - [How to add a Create Table issue](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)☑️
 
-### Security Requirements, Test Cases, and Technical Design
-- [Functional Security Requirements](https://github.com/hackforla/peopledepot/wiki/Functional-Security-Requirements).  Derived from [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312) 
-- [Test Cases] - pending, see [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312)
-- [Security: Field Level Proposal (using Github Copilot](https://github.com/hackforla/peopledepot/wiki/Security:-Field-Level-Proposal-(using-Github-Copilot))
-
 ### Meetings
 #### PeopleDepot Team Meeting
 - Thursdays, 5pm-6pm PST
@@ -45,3 +40,8 @@
 - [Onboard or offboard non-Product team members](https://github.com/hackforla/peopledepot/wiki/Onboarding-and-Offboarding-Non%E2%80%90Product-Team-Members)☑️
 - [Onboard or offboard Product team members](https://github.com/hackforla/peopledepot/wiki/Onboarding-&-Offboarding-Product-Project-Management-team-members)☑️
 - [Additional technical onboarding for Developers](https://github.com/hackforla/peopledepot/wiki/Technical-Onboarding-for-Developers)☑️
+
+### Security Requirements, Test Cases, and Technical Design
+- [Functional Security Requirements](https://github.com/hackforla/peopledepot/wiki/Functional-Security-Requirements).  Derived from [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312) 
+- [Test Cases] - pending, see [Test Cases in Issue #150](https://github.com/hackforla/peopledepot/issues/150#issuecomment-2043688312)
+- [Security: Field Level Proposal (using Github Copilot](https://github.com/hackforla/peopledepot/wiki/Security:-Field-Level-Proposal-(using-Github-Copilot))
