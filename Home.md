@@ -21,8 +21,10 @@
 - [How to onboard or offboard non-Product team members](https://github.com/hackforla/peopledepot/wiki/Onboarding-and-Offboarding-Non%E2%80%90Product-Team-Members)☑️
 
 ### Meetings
-#### PeopleDepot Team Meeting
-- Thursdays, 5pm-6pm PST - [PeopleDepot Team Meeting Agenda](https://github.com/hackforla/peopledepot/issues/103)
+#### PeopleDepot All Team Meeting
+- Every Thursday except 1st Thursday of the month, 5pm-6pm PST - [PeopleDepot Team Meeting Agenda for 2025](https://github.com/hackforla/peopledepot/issues/461)
+#### PeopleDepot Leads Meeting
+- 1st Thursday of the month, 5pm-6pm PST - [PeopleDepot Team Meeting Agenda for 2025](https://github.com/hackforla/peopledepot/issues/461)
 #### PeopleDepot PM Meeting
 - Mondays, 2pm-3pm PST - [PeopleDepot PM Meeting Agenda](https://github.com/hackforla/peopledepot/issues/28)
 
