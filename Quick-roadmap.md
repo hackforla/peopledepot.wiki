@@ -24,7 +24,7 @@
 
 1. **local development for VRMS**. We need to set up a way for VRMS to use PeopleDepot for development locally. This probably requires making a new docker-compose.yml that starts the VRMS container alongside the PeopleDepot ones and connects them.
    - local cognito mock so it doesn't need the internet
-      - https://github.com/insomenia/cognito-mock
+      - ~~https://github.com/insomenia/cognito-mock~~ doesn't exist anymore, and it only had the password option, which doesn't fulfill our needs. I don't see anything on GitHub that would do what we need, so a fully locally setup is a dead end. A local PD server can connect to our development user pool on AWS, however.
 
 1. We need to **deploy** a dev and maybe even staging environment soon for VRMS. They are currently migrating from v3 to v4 which is supposed to use PeopleDepot for the backend, but we're not ready yet. I hope we can get this done in 2 months, say mid-October.
 	+ We need to split the Dockerfile and requirements into dev and prod. The testing stuff shouldn't go into the production build.
