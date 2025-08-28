@@ -96,8 +96,7 @@
 - GitHub issue to [Onboard & Offboard: Product](https://github.com/hackforla/peopledepot/issues/33)
 
 - [Hack 4 LA Onboarding Self-Test for SWE and Backend Developers](https://docs.google.com/presentation/d/1RUQk4mOrv4G1fja_D3GMWMtCyCqsdj64fNPlrIDJhxg/edit?pli=1#slide=id.g114a9db5138_0_0)
-- [PeopleDepot Wiki Developer Onboarding page](https://github.com/hackforla/peopledepot/wiki/Developer-Onboarding)
-- [Additional technical onboarding for Developers](https://github.com/hackforla/peopledepot/wiki/Technical-Onboarding-for-Developers)
+- [Technical Onboarding for Developers](https://github.com/hackforla/peopledepot/wiki/Technical-Onboarding-for-Developers)
 
 - [1password.com](https://1password.com/) - however, you will need to ask # admin to send an invite ([see above](https://github.com/hackforla/peopledepot/wiki/Onboarding-Non%E2%80%90Product-Team-Members/_edit#1-add-them-to-the-peopledepot-1password-vault))
 
