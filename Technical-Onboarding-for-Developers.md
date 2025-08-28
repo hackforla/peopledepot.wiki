@@ -53,6 +53,12 @@ What issues to work on:
     - Local self-sufficient setup (not relying on external services like cognito and S3)
     - Reference client for the backend
 
+#### Issue workflow
+
+1. Assign the issue to yourself and move it to "In progress" column.
+1. Follow the steps in the issue description to complete the issue.
+1. Make sure to comment your ETA and Availability when you first assign yourself.
+
 ### Development tools
 
 For Windows, the best way is to install wsl and vscode in the order suggested [here](https://code.visualstudio.com/docs/remote/wsl). Then install git from wsl.
