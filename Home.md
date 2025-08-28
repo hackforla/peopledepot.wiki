@@ -6,6 +6,7 @@
 - [How Knowledgebase will use People Depot](https://github.com/hackforla/peopledepot/wiki/How-Knowledgebase-will-use-People-Depot) - draft version
 
 ### Project Resources
+- [Joining the repository team](../Joining-the-repository-team)
 - **[Software Project Documentation in MkDocs](https://hackforla.github.io/peopledepot/)**
 - [Technical onboarding info for Developers](https://github.com/hackforla/peopledepot/wiki/Technical-Onboarding-for-Developers)☑️
 - [Requirements for PeopleDepot V1](https://github.com/hackforla/peopledepot/wiki/Requirements-for-People-Depot-V1)☑️
