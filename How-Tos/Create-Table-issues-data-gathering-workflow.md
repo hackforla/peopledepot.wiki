@@ -30,19 +30,18 @@
 
    ![Record associated tables](https://user-images.githubusercontent.com/1160105/184472829-700be668-5917-4beb-81e3-27dc7eceeb56.png)
 
-1. Manually compare data fields with [ERD][ERD] and check off fields in the issue
+1. Manually compare data fields with [ERD][erd] and check off fields in the issue
 
    1. Note any fields that exists only in the ERD
 
    ![Examine data fields circled](https://user-images.githubusercontent.com/1160105/184559927-120f0c64-58dc-481b-ade1-34dda3078de4.png)
 
-1. Manually compare associated table with [ERD][ERD] and check off tables in the issue
+1. Manually compare associated table with [ERD][erd] and check off tables in the issue
 
    1. You will have to **visually trace** all the lines connecting the table to another table. These are the related tables. Sometimes there's no line but there's a FK for the data field, which means it's still a relationship. Please make a note of these since it is missing a line connecting it to the other table.
 
       1. There are 4 related tables for permission. 3 of the FK (Foreign Keys) reference the same user table.
          ![2022-09-07 12 58 01 lucid app 22d7f662de93](https://user-images.githubusercontent.com/1160105/188991609-308775df-63aa-477d-97bf-90134daf174c.png)
-
 
       1. See also how permission_type has 1-to-many relationships with permission and permission_history. Same for the role table. Think of the cross end as a "1", and the chicken feet end as "many".
          ![2022-09-07 14 53 24 lucid app 5eddaf669c49](https://user-images.githubusercontent.com/1160105/188991621-dc8cad27-a570-447f-9607-2fa5d607811b.png)
@@ -51,4 +50,4 @@
 
    ![Examine associated tables circled](https://user-images.githubusercontent.com/1160105/184559938-9ea6a467-884f-4bce-84a4-43ed56774cdc.png)
 
-[ERD]: https://lucid.app/lucidchart/ac2f3e81-00d2-4257-b1fc-266d7f0a4cbe/view?page=0_0#
+[erd]: https://dbdiagram.io/d/People-Depot-Schema-ERD-68917d4edd90d178656e4061
