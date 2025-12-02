@@ -23,9 +23,9 @@
 
 ### Meetings
 #### PeopleDepot All Team Meeting
-- Every Thursday except 1st Thursday of the month, 5pm-6pm PST - [PeopleDepot Team Meeting Agenda for 2025](https://github.com/hackforla/peopledepot/issues/461)
+- Every Thursday except 1st Thursday of the month, 5pm-6pm PST - [PD: 2026 Team Meeting Agenda](https://github.com/hackforla/peopledepot/issues/592)
 #### PeopleDepot Leads Meeting
-- 1st Thursday of the month, 5pm-6pm PST - [PeopleDepot Team Meeting Agenda for 2025](https://github.com/hackforla/peopledepot/issues/461)
+- 1st Thursday of the month, 5pm-6pm PST - [PD: 2026 Team Meeting Agenda](https://github.com/hackforla/peopledepot/issues/592)
 #### PeopleDepot PM Meeting
 - Mondays, 2pm-3pm PST - [PeopleDepot PM Meeting Agenda](https://github.com/hackforla/peopledepot/issues/28)
 
