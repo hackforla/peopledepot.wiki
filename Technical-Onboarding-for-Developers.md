@@ -2,8 +2,8 @@
 
 Follow these guides to get started with the project
 
-1. [How to build and run the project](https://hackforla.github.io/peopledepot/CONTRIBUTING/).
-   - For experienced developers: fork and clone the project, then do [this subsection to run it in docker](https://hackforla.github.io/peopledepot/CONTRIBUTING/#23-build-and-run-using-docker-locally)
+1. [How to build and run the project](https://hackforla.github.io/peopledepot/contributing/).
+   - For experienced developers: fork and clone the project, then do [this subsection to run it in docker](https://hackforla.github.io/peopledepot/contributing/#23-build-and-run-using-docker-locally)
 1. [How to authenticate with Cognito and work with the API](<https://github.com/hackforla/peopledepot/wiki/Cognito-authentication-workflow-(pre-deployment)>)
 
 Please post any problems in the slack channel so we can fix/improve the pages. Or better yet, help in fixing them yourself.
