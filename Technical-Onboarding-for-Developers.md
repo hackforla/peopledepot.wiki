@@ -3,8 +3,8 @@
 Follow these guides to get started with the project
 
 1. [How to build and run the project](https://hackforla.github.io/peopledepot/contributing/).
-   - For experienced developers: fork and clone the project, then do [this subsection to run it in docker](https://hackforla.github.io/peopledepot/contributing/#23-build-and-run-using-docker-locally)
-1. [How to authenticate with Cognito and work with the API](<https://github.com/hackforla/peopledepot/wiki/Cognito-authentication-workflow-(pre-deployment)>)
+   - For experienced developers: fork and clone the project, then do [this subsection to run it in docker](https://hackforla.github.io/peopledepot/contributing/onboarding/dev_environment/#build-and-run-using-docker-locally)
+1. [How to authenticate with Cognito and work with the API](https://hackforla.github.io/peopledepot/howto/authenticate_cognito/)
 
 Please post any problems in the slack channel so we can fix/improve the pages. Or better yet, help in fixing them yourself.
 
@@ -30,7 +30,7 @@ Currently, we need to build out the database to support the VRMS project, as des
 We need help and have guides to do the following:
 
 1. [~~Create issues for creating new tables~~](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)
-1. [Write code to create models and API endpoints](https://hackforla.github.io/peopledepot/how-to/add-model-and-api-endpoints/)
+1. [Write code to create models and API endpoints](https://hackforla.github.io/peopledepot/contributing/howto/add-model-and-api-endpoints/)
 
 What issues to work on:
 
@@ -40,7 +40,7 @@ What issues to work on:
 
    1. After finishing one of those, the next issue to work on might be a table/model that relates to your first one. These usually have a single relationship. See the [ERD][erd] to see which one it is. For the `language` model, it would be the `project_language_xref` model.
 
-   1. Another type of model comes with initial data. These are very similar to the `good first issue` issues except for the extra data that need to be coded in. There's a guide on [how to add migration files for initial data](https://hackforla.github.io/peopledepot/how-to/create-initial-data-migrations/) to help in doing that.
+   1. Another type of model comes with initial data. These are very similar to the `good first issue` issues except for the extra data that need to be coded in. There's a guide on [how to add migration files for initial data](https://hackforla.github.io/peopledepot/contributing/howto/create-initial-data-migrations/) to help in doing that.
 
    1. Lastly, there's the rest of the models.
 
