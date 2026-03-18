@@ -42,16 +42,24 @@ What issues to work on:
 
    1. Another type of model comes with initial data. These are very similar to the `good first issue` issues except for the extra data that need to be coded in. There's a guide on [how to add migration files for initial data](https://hackforla.github.io/peopledepot/contributing/howto/create-initial-data-migrations/) to help in doing that.
 
-   1. Lastly, there's the rest of the models.
+   1. There's the rest of the models.
+
+   1. Some models need to be updated for uniformity across the schema.
 
 1. Larger issues or groups of issues (epics)
 
    - Permissions implementation
    - Events schema redesign
+      - actively worked on now
    - Documentation (structure and content)
+      - ongoing
    - Deployment to AWS
+      - dev instance is deployed using the Django server. It needs to be using gunicorn and whitenoise, for example.
    - Local self-sufficient setup (not relying on external services like cognito and S3)
-   - Reference client for the backend
+      - not sure if it's possible
+   - Reference clients for the backend
+      - Django client - for projects that might keep some data in their own Django backends
+      - node client - for projects that might keep some data in node.
 
 #### Issue workflow
 
