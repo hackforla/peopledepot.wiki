@@ -48,18 +48,38 @@ What issues to work on:
 
 1. Larger issues or groups of issues (epics)
 
-   - Permissions implementation
-   - Events schema redesign
-      - actively worked on now
-   - Documentation (structure and content)
-      - ongoing
-   - Deployment to AWS
-      - dev instance is deployed using the Django server. It needs to be using gunicorn and whitenoise, for example.
-   - Local self-sufficient setup (not relying on external services like cognito and S3)
-      - not sure if it's possible
-   - Reference clients for the backend
-      - Django client - for projects that might keep some data in their own Django backends
-      - node client - for projects that might keep some data in node.
+   - <details><summary>Permissions implementation</summary>
+
+        - org-level permissions
+        - project-level permissions
+
+     </details>
+
+   - <details><summary>Event schema redesign</summary>
+
+        - events defined as rrules, with logic for modifying and cancelling events and single occurrences
+     </details>
+
+   - <details><summary>Documentation (structure and content)</summary>
+
+        - split into descriptions, how-to guides, and references
+     </details>
+
+   - <details><summary>Deployment to AWS</summary>
+
+        - we have the a deployed dev environment on incubator
+           - need to make it serve static files using whitenoise
+     </details>
+
+   - <details><summary>Local self-sufficient setup (not relying on external services like cognito and S3)</summary>
+
+        - this might not be practical, since the local cognito service doesn't support jwt authentication
+     </details>
+
+   - <details><summary>Reference client for the backend</summary>
+
+        - we're working on the django one
+     </details>
 
 #### Issue workflow
 
