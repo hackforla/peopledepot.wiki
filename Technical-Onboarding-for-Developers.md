@@ -25,11 +25,11 @@ Please post any problems in the slack channel so we can fix/improve the pages. O
 
 ### Work to be done
 
-Currently, we need to build out the database to support the VRMS project, as described in the [temporary roadmap](https://github.com/hackforla/peopledepot/wiki/Quick-roadmap)
+Currently, we need to build out the database to support the VRMS project, as described in the [temporary roadmap](Quick-roadmap)
 
 We need help and have guides to do the following:
 
-1. [~~Create issues for creating new tables~~](https://github.com/hackforla/peopledepot/wiki/Create-Table-issues-data-gathering-workflow)
+1. [~~Create issues for creating new tables~~](How-Tos/Create-Table-issues-data-gathering-workflow)
 1. [Write code to create models and API endpoints](https://hackforla.github.io/peopledepot/contributing/howto/add-model-and-api-endpoints/)
 
 What issues to work on:

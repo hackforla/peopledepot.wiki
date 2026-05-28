@@ -9,7 +9,7 @@
 
 ### Api Endpoints
 
-- [API Endpoint Info](https://github.com/hackforla/peopledepot/wiki/API-Endpoints)
+- [API Endpoint Info](API-Endpoints)
 
 ## Other Data
 

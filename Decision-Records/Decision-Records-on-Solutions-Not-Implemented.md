@@ -1,11 +1,11 @@
 ## Instructions
 
-- The title of the page should start with `DR:`. For example, see [DR: Use automated API client generator to create language specific libraries](https://github.com/hackforla/peopledepot/wiki/DR:-Use-automated-API-client-generator-to-create-language-specific-libraries).
+- The title of the page should start with `DR:`. For example, see [DR: Use automated API client generator to create language specific libraries](Adopted/DR:-Use-automated-API-client-generator-to-create-language-specific-libraries).
 
 ## Template
 
 ```text
-This is a record in the [Decision Records on Solutions Not Implemented](https://github.com/hackforla/peopledepot/wiki/Decision-Records-on-Solutions-Not-Implemented).
+This is a record in the [Decision Records on Solutions Not Implemented](Decision-Records-on-Solutions-Not-Implemented).
 
 #### Issue
 #### Problem Statement

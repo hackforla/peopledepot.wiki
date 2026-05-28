@@ -1,4 +1,4 @@
-This is a record in the [Decision Records on Solutions Adopted](https://github.com/hackforla/peopledepot/wiki/Decision-Records-on-Solutions-Adopted).
+This is a record in the [Decision Records on Solutions Adopted](Decision-Records-on-Solutions-Adopted).
 
 ## Issue
 
