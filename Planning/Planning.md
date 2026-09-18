@@ -1,3 +1,5 @@
-This area contains features that are not yet implemented. The descriptions will eventually be moved to MkDocs documentation as they're implemented.
+This areas are being actively-worked on and so are not yet stable enough to be included in the MkDocs documentation.
 
 - [Events](Events)
+- [History](History)
+- [Permissions](Permissions)

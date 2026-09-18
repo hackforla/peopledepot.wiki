@@ -1,0 +1,1 @@
+We have field-level permissions and not just row-level. It's also more relationship-based than role-based. The relationships are to the project and to the organization. Global permission is role-based.
