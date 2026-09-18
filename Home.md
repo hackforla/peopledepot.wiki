@@ -10,7 +10,7 @@
 
 - [Joining the repository team](Joining-the-repository-team)
 - **[Software Project Documentation in MkDocs](https://hackforla.github.io/peopledepot/)**
-- ⚠️Planning area for software system
+- ⚠️[Planning area for software system](System-Design-Planning)
 - [Technical onboarding info for Developers](Technical-Onboarding-for-Developers)☑️
 - [Requirements for PeopleDepot V1](Requirements-for-People-Depot-V1)☑️
 - [PeopleDepot ERD, Tables and Fields](Resources-and-Links#table--fields)☑️
